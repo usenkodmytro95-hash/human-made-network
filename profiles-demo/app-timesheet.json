@@ -1,0 +1,10 @@
+{
+  "group": "family",
+  "server": "http://127.0.0.1:7101",
+  "app": "d3dd82d6420e",
+  "token": "a72ebaeda500194dd78750451186ed183bdac2df9f003a8e8bc5b640e7acab85",
+  "identity": {
+    "nick": "app:d3dd82d6420e",
+    "secret_hex": "e0c182ee3238c5dbb607041271d147097960549deca1258a669a305d5fd08fa1"
+  }
+}

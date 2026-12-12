@@ -1,0 +1,28 @@
+[
+  {
+    "info": {
+      "id": "d3dd82d6420e",
+      "name": "Табель",
+      "perms": {
+        "chat_post": true,
+        "forms": true,
+        "channel": true
+      },
+      "key": "d3dd82d6420e33bdda88498d9631757fe27572024ad64ea1ab62cbae6e69542d",
+      "x25519": "65f34c3468f76889b84dd9f41522d8bf87f9b488aab131513cb0422fa15e935a",
+      "quota_mb": 10,
+      "traffic_mb_day": 50,
+      "enabled": true,
+      "created_by": "anna",
+      "created": 1797100572,
+      "used_bytes": 0,
+      "traffic_today": 0,
+      "page": false,
+      "pages": [],
+      "people": []
+    },
+    "token_hash": "14440fad86b62ce7469f29e856a9477c082875222396c5e5c7e9cf6c2382a03f",
+    "day": 0,
+    "keys": []
+  }
+]

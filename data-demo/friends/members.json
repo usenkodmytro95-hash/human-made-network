@@ -1,0 +1,12 @@
+[
+  {
+    "nick": "vera",
+    "key": "241443534ee513ae31ff5014e392493e20f3800f6c5d59414bcf66bac83af023",
+    "proof": "0f21660f7f054b391f061387135ec4c2397d2b2d0e202de800d2baad6e660dadb4aa3c96a6a9b4c4c8e48cc1e59554aea040146865c792257e3b69aa51027609"
+  },
+  {
+    "nick": "dina",
+    "key": "8e51b279aeda425fac0e9b6baf08d1ed940eabc4a519ea789b77c2642e7084e1",
+    "proof": "4ad8f7299d2cefca8a621d0e1fd71e5dfcd5cea152fd0e71666a0394439a3203d53ae5c3a22aa9ce2ccae4ef3cffb4ecd1b3338fd5b49508f7d4dd65f1b60b05"
+  }
+]

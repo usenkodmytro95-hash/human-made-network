@@ -1,0 +1,16 @@
+{
+  "boris": {
+    "invite": false,
+    "remove": false,
+    "create_groups": true,
+    "delete_groups": false,
+    "store_private": true
+  },
+  "gleb": {
+    "invite": false,
+    "remove": false,
+    "create_groups": true,
+    "delete_groups": false,
+    "store_private": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "blocked": [],
+  "hub": "http://127.0.0.1:7000",
+  "id": {
+    "nick": "vera",
+    "secret_hex": "b110e028b96198378338f38d0c42f9019a9ea00960f674717ddf9cec9c108a4e"
+  },
+  "server": "http://127.0.0.1:7102"
+}

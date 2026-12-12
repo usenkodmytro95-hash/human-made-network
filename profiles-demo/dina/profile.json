@@ -1,0 +1,9 @@
+{
+  "blocked": [],
+  "hub": "http://127.0.0.1:7000",
+  "id": {
+    "nick": "dina",
+    "secret_hex": "ca9d954e0a4e40d2449aff92276fe9e912c92b196f019c59579f08bfdf446d77"
+  },
+  "server": "http://127.0.0.1:7102"
+}

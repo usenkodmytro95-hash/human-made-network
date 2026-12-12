@@ -1,0 +1,9 @@
+{
+  "blocked": [],
+  "hub": "http://127.0.0.1:7000",
+  "id": {
+    "nick": "boris",
+    "secret_hex": "72f5c0d224a2f1c3058ec0e0a95b40fcf5fffae1476a736ef705bd8ba116a28a"
+  },
+  "server": "http://127.0.0.1:7101"
+}

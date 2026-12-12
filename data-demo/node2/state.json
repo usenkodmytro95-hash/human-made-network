@@ -1,0 +1,446 @@
+{
+  "seen_sigs": {
+    "039646a3d4519b6f211271dcfbc58ea4a0b1a8d6caf77a4850e1d78e8caae5e0ebcfadc01d5f36d29ae2686d8d1e4d84ff2f3f1dd021406fbdb8a21343d19408": 1797100574,
+    "074668f16693367646ca6c1a84d35d2be0015d080cfc0910fd97b4b682dd5690fdbd197d6f716af6b928df49c1914c9c3409a0ac7a9c71cfe9398f6eab521a00": 1797100565,
+    "0fe71505bd7deedacbb202055ba5cec42fbb10e4f0d3115e9a29274d82ce25734926cbf1d833dbddf136ac4acc95a4aba6412e0e174eabf0ca94981ef611290b": 1797100565,
+    "1950a871318376602bafdb8fb3fe0c06c56884f224b5602adb8e348daf141ddcc22763267a1d99af048cc09aa9b1e50dbf8018f2c426d7c4a93def748e11cf0a": 1797100572,
+    "1a0f9d957dd04285730a01f57a7ce6ed466629eafecf0954ddcc94e68c86cf75fc0835321216251649f36ce615f5857e14911988314db0820a707f34517f4606": 1797100565,
+    "1c6a915f3512e7f9618e6d9a6cf1d0a86f1c21bbe29bd19a48f96212b0d005eb77b32ccb8719893e8646a99f1e3954e9b6b5400d195d0949e809066ec275340d": 1797100571,
+    "295e55e2ccb33f684d46e9dede037150380b28c20a9c98ce8fe2144f693d8dd0c02ca4f2fc4985461c7d223d771d3d185a58be6e5c32d92a3140d88b6a927f06": 1797100571,
+    "2d10bab7a8a677eaefd48f15bdc4847bef86872d7fe1f5053c84ffc5f649d56150ecfe338720635317e425adfa24c6a760902403ddaa2e0d67235a19bc2ff80b": 1797100565,
+    "2f48b0e5f2d534c23fb88d7fc49e3027272017a3d56d9faf150c9e858fda26a2ce2d1af04c3386355ca78f9a20097aa4123028013311f5380aeeef1ecf09be0e": 1797100574,
+    "2fe7a0e6ddd5a2af25238ecfb2f2d1ebad8a46704e7987b556e2aacfd2684e58ee5d03bab2da098bb8b0d1e8fa0e2cf84c6ac10b189cac9fd2385f0adef0470b": 1797100572,
+    "35d5f29ee03ceb9784c602e1aed12b09994e5387c2bb40f8ea0b42a2f96a6a27b051eef456e018d6d51e4da440a26d0ef53c86db72075dbe78415059d0354d0f": 1797100572,
+    "3b9a03ca5c276fc6314ec4a283b2adb1380cb9e171165e9d034774e51ceb0b212a8573818a6ef80fa04c88635f9c54ce1e6f5d04dccc5df6133f79f601741707": 1797100574,
+    "434a52c52417a95b581275a61e899d20e6302d3ec91c447ba6fce8c7502b4beb5bb014faa661ba34880d1ab3b2fb0b98cef3b70abe6442b12a1353e66d2a130b": 1797100565,
+    "45d43c1b0033ba06021f4556519bd1a04770dba7ab8c5e042228b47b8882db441c61686b49647f338b7f7062eeaa3b689690ed829555173cb5ebc0e461d2fe07": 1797100571,
+    "466725394ae226b54a9280a5bdf7c4d4ea64e234c2524922eeeae80839d5c13cff7274f5c6d2df8227d5202380b356965f09c12e9d201eee71c133efac962000": 1797100565,
+    "58eb532e8ba9e18dc154d3ffaf3cad3639a741fdb5571dcd14c4371f908b5b2c5523885e847b0d3392d78d04b898667991d8db2d6f2235920b4849e76b9bb406": 1797100571,
+    "61f8963fe2961139bd1891925e47c93191ddf20016b93cbf2b2e1e4ecd5bf1e5d6494c0cb79235ae403a03174a0991bef8283206381969a0e8e5bec67fccb406": 1797100571,
+    "677510c94af73cccce5da4ecf730ec0aaf0a2cdfb159427c0a17204db28550b64554b2adb6466ced676c7e625b5a05a115e1f032625ebf5dd1560f977f6d8f0a": 1797100571,
+    "6c2d0904581d94f0d5ba5f9226190f69255a14dfd6911799225b83d8a81b97fa97d8dc70224dc4d16e71ca461d52fe4209c9f03e2408cbe50be6db681fdeb00c": 1797100572,
+    "75da014af5372f01b220fae500703ccce2b94dac2b4051554453af41234f56cb05267d52a327fc6d7764cfde13dda37c17b9f75b12156bb88abdbde7f70aa507": 1797100571,
+    "7dc2506967bc9413c0b9f09dc35a094828b6a763e6cbd8dd3e34e20bfa8012df25e4c068f7e143ac39d2b9d2a59afd4efd05f553d6bedea8b723e7fb92cf9e0c": 1797100562,
+    "81c89d80ea330632b9ff41c59d9350cd470aaef9dc08b084377b7a36bbe7d7c8339c670b68038c8b8512cd5925cb34772364dba32cb408faacfafa07c106100e": 1797100571,
+    "8a3166364f83b6c28af09b8c23a22062c4f740cda32836fbaedbfb29bb97e299128dff9cc938490793eeeb726f06d290e69f3a0013b973c300ab5e13b7d34b02": 1797100574,
+    "904da479ab2b409cfa11eeebec801109ec91cadc41cf6e899a44273e86a5c0092780b49a23ae43de638ca5f546d8432d195c29be321d81e513e6faf496d2cb00": 1797100571,
+    "92f77d23a9abca886491699f6d58a8ef9c9e00cdfeca13a0f1a352b75b85caddde1d398f326206e5f070f65289da61ec1bfb3a922ae2aac25958aa99244db800": 1797100564,
+    "973d67a708ed278705cc7b00a88f687db5b8f5f340f3dda486b192feb44670698e841b51994290ab25f76c2269cc5cdfe97cd0709d64e6dcba734bacf5b1a008": 1797100571,
+    "98655347ddf5be01c2acaf4aaf325773fa214e9a7fd5a88a7e7e175be2d84752640bb04d4551a06a071f908af234e5a8a8ffef95e2a1e214dcb77b335fd8150b": 1797100563,
+    "9b393cf3e4b6cc3065d6709259912af08122306b1da43bae1a43f94192eb45556251d8f8116566bbfcdb288f4fb08dee5d8f1af47f5a41bb8b4e78a9d3b7bd0b": 1797100564,
+    "a23092078efbdabac84868add0a967ab7063e25abd3263440101babb4933aa8e92357299500b46ac0ab08f810da9dce8a0f6468c1d7b980fb66c1df36107f105": 1797100563,
+    "a5bd56fcaaa8dbdb360a1173cb9678b68044a62f2804912d22215d6f71dfefa2cd0a599be84d002ab5d8020775cc1dca449012b43bf67f48c16776469d196a0d": 1797100565,
+    "a899ceb13034a8ed7c5d3c29c307601c254a6a0a39bfeba149a5307268777fd6b1462088cace58b458c43055c5d54c09157d037c2b2db810134d1699cf0b3e0b": 1797100572,
+    "abbd6a26634b42a318a8285d4fcb9207912499f30d7edaa479c3ae1dc319c5bab4ab652b31f9aa19cf73ac6cdf3b2216083d58022228478489b6e544fc6fc207": 1797100562,
+    "aeaab20c169c6408697b519fa50d80db1cae67041e4d09df900d2c0db1948876219d0f98ad3365d63c7f7e946b63093c0987f0e98a93e83f81b42f5bbafc8800": 1797100571,
+    "b07143412b48fc300c8c328811fe2eb6ea4a39ea9ebb31762e5863fbb861603cb116f8a7ef79b30fbe00028b8d1259bb918a0d77380dcf75cb8e9f4c0c884703": 1797100565,
+    "b548a6a981bab8eed8447a7fec3e254152e776157e5b0fd2597d09e40319e3ac6ee0ac53c3cda8bd8b04923bfc032f0360b4c249b38db7d45bb21a5793b4950d": 1797100574,
+    "b56c46c7b4c033a68ae0050986a7ddc117a82bbde6137ad433485bb52ad90844aad6e5d863d96604287e6627c2de740e3f8fa582ba556c409e154fde44955b09": 1797100571,
+    "b6e3b09a03362896aa48b0bef03403195c0fe4f33167b0b3d3070d67d7271eda3c2922c76be39064849de232c7e1cee78c3fb62722db4b72e453f39d7bd81d0a": 1797100565,
+    "c2d0d554bd297559c298762f549b959878d5949b907489472ab038fa3a4bc522ca0201be2485bfe5b2488f21d5115ceef69110ff5a8ecf865b1bf7eb9394ca09": 1797100565,
+    "c9b9453c1ed0dd35e059c4cf0e0c995574c99b8fc112c56ffc136d6fe3bcbadf0317903839ea1a1df283dbd3bbb18313cf2c6cb51a53f4a1d20c50852c0a0508": 1797100572,
+    "cd6304762f061258d66ec6b0ac0ea4d4463dedf84cfbfe89e72ee419071d44bbae64cbb2cfd1ce86891966e471a8dbea6609815a679a4a28687c2e1e00e3c905": 1797100574,
+    "d2d8926733e337291c77a6b3b1f5b0495eeca879b3963b26b42bfc935753fa371ba634f73bc6624503d7438ceea874a719f47b2a8d163ebd0de6e85cb3dd2509": 1797100565,
+    "d947f50acbe9d4161473f71d2fe88e83887df27595eb62ad4d850e5ccd836219502fdb0993e32510b12b3b64dc6cb3fa0a14f8975869dc781115f114e169560f": 1797100565,
+    "e6614878ff55d3e7cf7b9f84184674f751f42cb95e1e98920e3469e0807e8d2a36d972b9c7a45ad4b157e36717a3eb3a20f85b91a94b9a5eeefde15d97da120e": 1797100572,
+    "e68be1d109d9765e27000facd4c603d2219a578b2abaa9d6f226e51aa6e27d275a5f1ee6eaa9c34863da4f480871ec76bd089680e1d4a4586fae31cfea05890e": 1797100566,
+    "ed8ebbb6ebbfe1c819a80002f34be625503e6015ccfd704fe7dba6edbc3dfdfabd2ebbdcbbdd4ba3cf08bfe71422460a055f218b418defc85835c4187d612c0f": 1797100572,
+    "ee9bd1bfaf955e16e2c213e0213559bebdcafbc0dc6d4cf5ff7602cbd442049866d1b675536da22c4b0714d6a04a3232004737f87c33c0b208dd5aa22f2d2806": 1797100571,
+    "f12c12e077bad4fb41a278263e9fd65f651d8d01551ba11736f9eee87362dcdf6714048e1998c123a87a7299a0e6c7673978297afb6b04b7b43ca273eed7e105": 1797100565,
+    "f66245672a8e22b164bfb50d8a1d3378c4e553382a0d44a166f705e8ce8f2003d9f89a67743bbf4e3233999d003415bc836422f5698bf930d3351ec004b5cf0e": 1797100565,
+    "f98845fc787ee18497357a1d5bc21c7a3434d8f33da7d70781a11c0c3f5741700508815e2564aad573fa91f3f520971bf6d75570da02e9c8678291f25d402b0e": 1797100572,
+    "fd6dcfe352b2a8d070f0328cfc6446f9d7ade461930b7b76750303ab7d286c99fb1b876ba3cef0bc58da4cf7643898a2ff77657875ecb06e058529e95a072b09": 1797100565
+  },
+  "groups": {
+    "family": [
+      "4f068dd9232646d284a8c6499c9ded7c2fdb9623357cdf338aeeb791eb3a0672",
+      "http://127.0.0.1:7101"
+    ],
+    "friends": [
+      "cba135f91f5f3dd51ead8bbc35bdb79e5c5f7599c85afcb06be0827da7c3e491",
+      "http://127.0.0.1:7102"
+    ]
+  },
+  "dir": {
+    "anna": {
+      "nick": "anna",
+      "key": "1629f651b95a82a6f638074455b49ba955a6b19b3ec45f31f4274d877efc9528",
+      "group": "family",
+      "url": "http://127.0.0.1:7101"
+    },
+    "boris": {
+      "nick": "boris",
+      "key": "8ac8bbc02158ad47afab5d7fedbbe0ceeb92516714c797028776408928651bd8",
+      "group": "family",
+      "url": "http://127.0.0.1:7101"
+    },
+    "dina": {
+      "nick": "dina",
+      "key": "8e51b279aeda425fac0e9b6baf08d1ed940eabc4a519ea789b77c2642e7084e1",
+      "group": "friends",
+      "url": "http://127.0.0.1:7102"
+    },
+    "gleb": {
+      "nick": "gleb",
+      "key": "65ffb808db11d0cfe219200b9f9db02eb2613ad525f70ed0ba2d74f4b56b2f65",
+      "group": "family",
+      "url": "http://127.0.0.1:7101"
+    },
+    "vera": {
+      "nick": "vera",
+      "key": "241443534ee513ae31ff5014e392493e20f3800f6c5d59414bcf66bac83af023",
+      "group": "friends",
+      "url": "http://127.0.0.1:7102"
+    }
+  },
+  "posts": [
+    {
+      "id": "ac8dc729cab2e5e6d1364d7b",
+      "env": {
+        "author": "vera",
+        "key": "241443534ee513ae31ff5014e392493e20f3800f6c5d59414bcf66bac83af023",
+        "time": 1797100571,
+        "body": {
+          "title": "Как я вырастила томаты на балконе",
+          "text": "Без теплицы. Сорт черри, поливала раз в два дня, подвязывала к верёвкам.",
+          "no_ai": true
+        },
+        "sig": "4f377243113b40f6839737c308aeb2c38e49b5380e84ccedd3b3c1187fc5dfe29abc229157a3103f6dfad860bcee06c181d2f554d4129efe2ab4b3857ca2a30c"
+      },
+      "reports": 0,
+      "reactions": {
+        "❤️": [
+          "anna"
+        ],
+        "👏": [
+          "boris"
+        ]
+      }
+    },
+    {
+      "id": "3ba50d2f6276a197b9414b76",
+      "env": {
+        "author": "anna",
+        "key": "1629f651b95a82a6f638074455b49ba955a6b19b3ec45f31f4274d877efc9528",
+        "time": 1797100571,
+        "body": {
+          "title": "Стихи про осень",
+          "text": "Листья падают, а я пишу сама — без подсказок машины.",
+          "no_ai": true
+        },
+        "sig": "5eaf877b78a92f4b348a6914aa37ed51e8a8dbd797606c6478b5ce9c7b34e5a3d8377d23f9cdac3cb15f44aa376288ae6c5bfc8cbe6ca6028be0e9377bb4b501"
+      },
+      "reports": 0,
+      "reactions": {
+        "👍": [
+          "vera"
+        ]
+      }
+    },
+    {
+      "id": "2e0a12971579949806a1ba9e",
+      "env": {
+        "author": "vera",
+        "key": "241443534ee513ae31ff5014e392493e20f3800f6c5d59414bcf66bac83af023",
+        "time": 1797100571,
+        "body": {
+          "title": "Балкон весной",
+          "text": "Фото и короткое видео.",
+          "no_ai": true,
+          "attachments": [
+            {
+              "name": "photo.jpg",
+              "size": 50348,
+              "chunks": [
+                "1a4d78ae67bb1b2cbbebedd1ceb9de39682b474e3b7b1a70b443d45147437344"
+              ],
+              "hash": "1a4d78ae67bb1b2cbbebedd1ceb9de39682b474e3b7b1a70b443d45147437344"
+            },
+            {
+              "name": "video.mp4",
+              "size": 74316,
+              "chunks": [
+                "b16ed837f13b36029110b4a60dca7430f786577f94c4a033d7f02d66529b5fb0"
+              ],
+              "hash": "b16ed837f13b36029110b4a60dca7430f786577f94c4a033d7f02d66529b5fb0"
+            }
+          ]
+        },
+        "sig": "6234f4831e86cc7d4cd7a52996ad6c445e6c96bcd83f57611a38e7f4a5146ae3b4c52d2454f5223b46a88e9a10e400d3ad93e705de7d2b2ddc710e0f21599906"
+      },
+      "reports": 0,
+      "reactions": {
+        "❤️": [
+          "anna"
+        ],
+        "👏": [
+          "boris"
+        ]
+      }
+    }
+  ],
+  "comments": {},
+  "profiles": {
+    "anna": {
+      "author": "anna",
+      "key": "1629f651b95a82a6f638074455b49ba955a6b19b3ec45f31f4274d877efc9528",
+      "time": 1797100572,
+      "body": {
+        "about": "Анна из семьи.",
+        "interests": "Стихи",
+        "projects": "",
+        "avatar": {
+          "name": "avatar.png",
+          "size": 116877,
+          "chunks": [
+            "229a83663d75e084b6b44749fbab1de04fbdfb6110ed2fdd8abf859d1ddb90f4"
+          ],
+          "hash": "229a83663d75e084b6b44749fbab1de04fbdfb6110ed2fdd8abf859d1ddb90f4"
+        },
+        "html": "",
+        "css": ""
+      },
+      "sig": "1950a871318376602bafdb8fb3fe0c06c56884f224b5602adb8e348daf141ddcc22763267a1d99af048cc09aa9b1e50dbf8018f2c426d7c4a93def748e11cf0a"
+    },
+    "boris": {
+      "author": "boris",
+      "key": "8ac8bbc02158ad47afab5d7fedbbe0ceeb92516714c797028776408928651bd8",
+      "time": 1797100572,
+      "body": {
+        "about": "",
+        "interests": "",
+        "projects": "",
+        "avatar": {
+          "name": "photo.png",
+          "size": 120216,
+          "chunks": [
+            "7b4e97d6d8d9a6c76568c808439fc36e5d3ce73083277d4ee5e53730500ecae8"
+          ],
+          "hash": "7b4e97d6d8d9a6c76568c808439fc36e5d3ce73083277d4ee5e53730500ecae8"
+        },
+        "html": "",
+        "css": ""
+      },
+      "sig": "a899ceb13034a8ed7c5d3c29c307601c254a6a0a39bfeba149a5307268777fd6b1462088cace58b458c43055c5d54c09157d037c2b2db810134d1699cf0b3e0b"
+    },
+    "vera": {
+      "author": "vera",
+      "key": "241443534ee513ae31ff5014e392493e20f3800f6c5d59414bcf66bac83af023",
+      "time": 1797100572,
+      "body": {
+        "about": "Вера, люблю растения и рисовать.",
+        "interests": "Огород на балконе, акварель, походы",
+        "projects": "Каталог семян для соседей",
+        "avatar": {
+          "name": "photo.png",
+          "size": 115153,
+          "chunks": [
+            "bc25949d737eec42c5b2c08f2ffcfb7802ac30b886afa4f48cc7b28bd2d51f23"
+          ],
+          "hash": "bc25949d737eec42c5b2c08f2ffcfb7802ac30b886afa4f48cc7b28bd2d51f23"
+        },
+        "html": "<div class=\"card\"><h1>Вера</h1><p>Сад на балконе — <b>сама</b>, без ИИ.</p><ul><li>томаты</li><li>базилик</li></ul></div>",
+        "css": ".card{background:#EAF3EC;border:2px solid #2F6B4F;border-radius:12px;padding:16px;font-family:sans-serif} h1{color:#2F6B4F}"
+      },
+      "sig": "c9b9453c1ed0dd35e059c4cf0e0c995574c99b8fc112c56ffc136d6fe3bcbadf0317903839ea1a1df283dbd3bbb18313cf2c6cb51a53f4a1d20c50852c0a0508"
+    }
+  },
+  "enc_keys": {
+    "anna": {
+      "author": "anna",
+      "key": "1629f651b95a82a6f638074455b49ba955a6b19b3ec45f31f4274d877efc9528",
+      "time": 1797100565,
+      "body": {
+        "x25519": "d4fdedeaf7b630931a03261f3ed874b212e94f1ab087e713267904c9950afd4e"
+      },
+      "sig": "a5bd56fcaaa8dbdb360a1173cb9678b68044a62f2804912d22215d6f71dfefa2cd0a599be84d002ab5d8020775cc1dca449012b43bf67f48c16776469d196a0d"
+    },
+    "boris": {
+      "author": "boris",
+      "key": "8ac8bbc02158ad47afab5d7fedbbe0ceeb92516714c797028776408928651bd8",
+      "time": 1797100565,
+      "body": {
+        "x25519": "d5d10ba11470c633e21a57777a06ba9fbc1d2f430e1042c5159e1310e3efd56a"
+      },
+      "sig": "c2d0d554bd297559c298762f549b959878d5949b907489472ab038fa3a4bc522ca0201be2485bfe5b2488f21d5115ceef69110ff5a8ecf865b1bf7eb9394ca09"
+    },
+    "dina": {
+      "author": "dina",
+      "key": "8e51b279aeda425fac0e9b6baf08d1ed940eabc4a519ea789b77c2642e7084e1",
+      "time": 1797100565,
+      "body": {
+        "x25519": "b707c85d8643f71c2383671026f7c478b8ed3b5c144b3177da023ee024d95e29"
+      },
+      "sig": "f12c12e077bad4fb41a278263e9fd65f651d8d01551ba11736f9eee87362dcdf6714048e1998c123a87a7299a0e6c7673978297afb6b04b7b43ca273eed7e105"
+    },
+    "gleb": {
+      "author": "gleb",
+      "key": "65ffb808db11d0cfe219200b9f9db02eb2613ad525f70ed0ba2d74f4b56b2f65",
+      "time": 1797100565,
+      "body": {
+        "x25519": "346b3b50cb1123379167acee2cad2efc6646d74ae45bf9d8d0d65c517c334b3a"
+      },
+      "sig": "466725394ae226b54a9280a5bdf7c4d4ea64e234c2524922eeeae80839d5c13cff7274f5c6d2df8227d5202380b356965f09c12e9d201eee71c133efac962000"
+    },
+    "vera": {
+      "author": "vera",
+      "key": "241443534ee513ae31ff5014e392493e20f3800f6c5d59414bcf66bac83af023",
+      "time": 1797100565,
+      "body": {
+        "x25519": "dcbaa9e8d2800d1d532b6f3cc82288f9578ecc0ddfcfcf4199bff07a7bd77642"
+      },
+      "sig": "d2d8926733e337291c77a6b3b1f5b0495eeca879b3963b26b42bfc935753fa371ba634f73bc6624503d7438ceea874a719f47b2a8d163ebd0de6e85cb3dd2509"
+    }
+  },
+  "witnesses": {
+    "family": {
+      "author": "сервер:family",
+      "key": "4f068dd9232646d284a8c6499c9ded7c2fdb9623357cdf338aeeb791eb3a0672",
+      "time": 1797100563,
+      "body": {
+        "log_key": "095048c7631509ed526a33b5cdb543ae85326dfadb5502e67e4945b3d2dff244",
+        "size": 2,
+        "head": "2af05b69794243224b880e20eace1c72a5d9f3d3c18971c069099990527a18c1"
+      },
+      "sig": "98655347ddf5be01c2acaf4aaf325773fa214e9a7fd5a88a7e7e175be2d84752640bb04d4551a06a071f908af234e5a8a8ffef95e2a1e214dcb77b335fd8150b"
+    },
+    "friends": {
+      "author": "сервер:friends",
+      "key": "cba135f91f5f3dd51ead8bbc35bdb79e5c5f7599c85afcb06be0827da7c3e491",
+      "time": 1797100563,
+      "body": {
+        "log_key": "095048c7631509ed526a33b5cdb543ae85326dfadb5502e67e4945b3d2dff244",
+        "size": 2,
+        "head": "2af05b69794243224b880e20eace1c72a5d9f3d3c18971c069099990527a18c1"
+      },
+      "sig": "a23092078efbdabac84868add0a967ab7063e25abd3263440101babb4933aa8e92357299500b46ac0ab08f810da9dce8a0f6468c1d7b980fb66c1df36107f105"
+    }
+  },
+  "algos": {
+    "boris/подробные": {
+      "author": "boris",
+      "key": "8ac8bbc02158ad47afab5d7fedbbe0ceeb92516714c797028776408928651bd8",
+      "time": 1797100571,
+      "body": {
+        "name": "подробные",
+        "about": "Сначала длинные тексты и публикации с вложениями",
+        "code": "// Подробность: длина текста и вложения; слова запроса обязательны, если они есть.\nif words.len() > 0 && hits(title + \" \" + text, words) == 0 { return 0; }\nlength / 50 + media * 5 + 1"
+      },
+      "sig": "61f8963fe2961139bd1891925e47c93191ddf20016b93cbf2b2e1e4ecd5bf1e5d6494c0cb79235ae403a03174a0991bef8283206381969a0e8e5bec67fccb406"
+    },
+    "vera/свежее и честное": {
+      "author": "vera",
+      "key": "241443534ee513ae31ff5014e392493e20f3800f6c5d59414bcf66bac83af023",
+      "time": 1797100571,
+      "body": {
+        "name": "свежее и честное",
+        "about": "Совпадение слов, свежие выше, осуждённые за ИИ авторы скрыты",
+        "code": "// Оценка одной публикации. Чем больше число, тем выше в выдаче; 0 и меньше — не показывать.\n// Есть: title, text (строки в нижнем регистре), author, words (слова запроса),\n// age_hours (сколько часов публикации), length (букв в тексте), media (вложений),\n// rating (рейтинг автора), reports (жалоб «здесь ИИ»).\n// Помощники: hits(строка, words) — сколько слов запроса нашлось; count(строка, слово).\nlet s = hits(title, words) * 3 + hits(text, words);\nif words.len() > 0 && s == 0 { return 0; }\nif rating < 0 { return 0; }        // не показывать тех, кого суд признал виновным\ns + 10.0 / (1.0 + age_hours / 24.0) // свежие чуть выше\n"
+      },
+      "sig": "295e55e2ccb33f684d46e9dede037150380b28c20a9c98ce8fe2144f693d8dd0c02ca4f2fc4985461c7d223d771d3d185a58be6e5c32d92a3140d88b6a927f06"
+    }
+  },
+  "group_size": {
+    "family": 3,
+    "friends": 2
+  },
+  "withdrawn": [],
+  "banned_chunks": [],
+  "group_members": {
+    "family": [
+      "anna",
+      "boris",
+      "gleb"
+    ],
+    "friends": [
+      "vera",
+      "dina"
+    ]
+  },
+  "servers": {
+    "0f4db0c9a068c0679d95b417fbae0e90d2636157688fba7e479c24c18cd8ac3e": {
+      "role": "public",
+      "url": "http://127.0.0.1:7312",
+      "name": "pub2",
+      "key": "0f4db0c9a068c0679d95b417fbae0e90d2636157688fba7e479c24c18cd8ac3e",
+      "seen": 1797100564,
+      "voucher": ""
+    },
+    "4225e482c1947384dcf165f28129d7d6ee95deb6ec86ce0747cd53b09c4f02da": {
+      "role": "coord-copy",
+      "url": "http://127.0.0.1:7301",
+      "name": "mirror",
+      "key": "4225e482c1947384dcf165f28129d7d6ee95deb6ec86ce0747cd53b09c4f02da",
+      "seen": 1797100565,
+      "voucher": ""
+    },
+    "766528869e29bfb244bad275077cf3b91f2994f8a195b43a3d13a02993487325": {
+      "role": "public",
+      "url": "http://127.0.0.1:7322",
+      "name": "pub3",
+      "key": "766528869e29bfb244bad275077cf3b91f2994f8a195b43a3d13a02993487325",
+      "seen": 1797100564,
+      "voucher": ""
+    },
+    "d85b28dc5a7c620bae35a6fbff0b6b259cd8322814b634288746bc2a5f60cff2": {
+      "role": "public",
+      "url": "http://127.0.0.1:7302",
+      "name": "mirror",
+      "key": "d85b28dc5a7c620bae35a6fbff0b6b259cd8322814b634288746bc2a5f60cff2",
+      "seen": 1797100565,
+      "voucher": ""
+    }
+  },
+  "nodes": {
+    "095048c7631509ed526a33b5cdb543ae85326dfadb5502e67e4945b3d2dff244": {
+      "key": "095048c7631509ed526a33b5cdb543ae85326dfadb5502e67e4945b3d2dff244",
+      "url": "http://127.0.0.1:7000",
+      "since": 0,
+      "operator": "anna",
+      "confirmed": true,
+      "probation_until": 0,
+      "voucher": "",
+      "banned": false
+    },
+    "79d2f8e5fbd69690179cb86fdc3bb25baee8802c9302eb49d9844404076fe036": {
+      "key": "79d2f8e5fbd69690179cb86fdc3bb25baee8802c9302eb49d9844404076fe036",
+      "url": "http://127.0.0.1:7001",
+      "since": 24,
+      "operator": "boris",
+      "confirmed": true,
+      "probation_until": 1797100630,
+      "voucher": "boris",
+      "banned": false
+    },
+    "95456a5fb564fe03e782c36ae539fabf1b808fd6868150f3d9e3da124055becc": {
+      "key": "95456a5fb564fe03e782c36ae539fabf1b808fd6868150f3d9e3da124055becc",
+      "url": "http://127.0.0.1:7003",
+      "since": 25,
+      "operator": "anna",
+      "confirmed": true,
+      "probation_until": 1797100630,
+      "voucher": "anna",
+      "banned": false
+    },
+    "d8e9eade19f707d6c883f2a4709aff1533a3f6ca6bcf558a9f5d6fd69413b839": {
+      "key": "d8e9eade19f707d6c883f2a4709aff1533a3f6ca6bcf558a9f5d6fd69413b839",
+      "url": "http://127.0.0.1:7002",
+      "since": 26,
+      "operator": "vera",
+      "confirmed": true,
+      "probation_until": 1797100630,
+      "voucher": "vera",
+      "banned": false
+    }
+  },
+  "founders": 3,
+  "node_vouches": {
+    "4225e482c1947384dcf165f28129d7d6ee95deb6ec86ce0747cd53b09c4f02da": "anna",
+    "79d2f8e5fbd69690179cb86fdc3bb25baee8802c9302eb49d9844404076fe036": "boris",
+    "95456a5fb564fe03e782c36ae539fabf1b808fd6868150f3d9e3da124055becc": "anna",
+    "d8e9eade19f707d6c883f2a4709aff1533a3f6ca6bcf558a9f5d6fd69413b839": "vera"
+  },
+  "node_probation": 60,
+  "config_set": true,
+  "open_join": false
+}

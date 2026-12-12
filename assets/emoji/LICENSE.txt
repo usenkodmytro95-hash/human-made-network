@@ -1,0 +1,3 @@
+Изображения смайликов — Twemoji (https://github.com/jdecked/twemoji),
+© Twitter, Inc. и другие авторы, лицензия CC-BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Взяты без изменений (72x72 PNG) из пакета twemoji-assets.

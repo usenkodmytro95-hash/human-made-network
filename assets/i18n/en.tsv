@@ -1,0 +1,2343 @@
+# Словарь перевода интерфейса: русский<TAB>английский (экранирование как в исходниках: \n \\ \").
+# Dictionary for the UI: Russian<TAB>English. Placeholders {} {name} %d %s must match.
+сервер получателя сейчас недоступен — сообщение дойдёт само, когда он появится в сети	the recipient's server is offline right now — the message will be delivered automatically when it comes back online
+нет связи: {t}	no connection: {t}
+нет связи ни с одним узлом сети: {t}	no connection to any network node: {t}
+копия координационного сервера {m}	copy of the coordination server {m}
+у {m} ещё нет ключа шифрования — формы отправляются только зашифрованными	{m} has no encryption key yet — forms are sent only encrypted
+слишком много данных в ответе	too much data in the reply
+у {m} ещё нет ключа шифрования — ответы приложений отправляются только зашифрованными	{m} has no encryption key yet — app replies are sent only encrypted
+ВНИМАНИЕ	WARNING
+у {} ещё нет ключа шифрования — без шифрования не отправляем	{} has no encryption key yet — not sending without encryption
+ждёт ключа: у {} ещё нет ключа шифрования. Сообщение уйдёт само (зашифрованным), когда {} откроет программу.	waiting for key: {} has no encryption key yet. The message will go out by itself (encrypted) when {} opens the app.
+не увидят (ещё нет ключа шифрования): {}	won't see it (no encryption key yet): {}
+не отправлено тем, у кого сменился ключ ({}) — сверьте код безопасности	not sent to those whose key changed ({}) — compare the safety code
+нет серверов	no servers
+{b}: кусок повреждён	{b}: chunk is damaged
+хеш файла не совпал	file hash does not match
+файлов пока нет — проверять нечего	no files yet — nothing to check
+не ответил на проверку: {e}	did not answer the check: {e}
+ответил подозрительно долго — мог докачивать куски у других	answered suspiciously slowly — may have been fetching chunks from others
+кусок {}…: ответ неверный	chunk {}…: wrong answer
+кусок {}…: говорит, что хранит, но не может доказать	chunk {}…: says it stores it but cannot prove it
+кусок {}…: отвечает за него, но не хранит	chunk {}…: answers for it but does not store it
+кусок {i} повреждён	chunk {i} is damaged
+фото группы — картинка (png, jpg, gif, webp)	group photo — an image (png, jpg, gif, webp)
+публикация	post
+подпись поля	field label
+обязательное	required
+Убрать поле	Remove field
+варианты через запятую: Склад, Офис, Выезд	options separated by commas: Warehouse, Office, On site
+Кому: {}. 	To: {}. 
+Срок: {due}	Due: {due}
+Заполнить ещё раз	Fill in again
+Заполнить	Fill in
+Ответы ({})	Replies ({})
+ещё не ответили: {}	not answered yet: {}
+Отчёт: «{}»	Report: “{}”
+форма	form
+Комментарий:	Comment:
+Новая форма или задание	New form or task
+Участники заполнят форму, а ответы придут записями: их можно смотреть таблицей, ставить статусы и выгружать в Excel. Всё зашифровано: сервер не читает ни форму, ни ответы.	Members fill in the form, and replies arrive as records: you can view them as a table, set statuses and export to Excel. Everything is encrypted: the server reads neither the form nor the replies.
+Название	Title
+Описание (что сделать, как заполнять)	Description (what to do, how to fill in)
+Поля	Fields
+Поле можно показывать только при нужном ответе на поле выше (напр. «Адрес» — только если «Доставка: да»). «Повторяющийся блок» — список одинаковых пунктов: товары, люди, замеры; человек сам добавляет сколько нужно.	A field can be shown only for a certain answer to a field above (e.g. “Address” only if “Delivery: yes”). A “repeating block” is a list of identical items: goods, people, measurements; the person adds as many as needed.
+Показывать:	Show:
+всегда	always
+если «{}» =	if “{}” =
+да	yes
+нет	no
+Поля одного пункта блока, не больше	Fields of one block item, at most
+пунктов	items
++ поле пункта	+ item field
++ поле	+ field
+Задание (необязательно)	Task (optional)
+Отметьте, кому это задание. Никого — форма для всех желающих.	Mark who this task is for. Nobody — the form is for anyone.
+Срок	Due
+напр. пятница 18:00	e.g. Friday 18:00
+Отправить в чат	Send to chat
+Нужны название и хотя бы одно поле	A title and at least one field are needed
+В повторяющемся блоке нужно хотя бы одно поле	A repeating block needs at least one field
+Для выбора из списка нужно хотя бы два варианта	A choice list needs at least two options
+Заполнить: {}	Fill in: {}
+пунктов: {n} из {}	items: {n} of {}
++ добавить	+ add
+− убрать последний	− remove last
+число	number
+напр. 12.12.2026	e.g. 12.12.2026
+Заменить файл…	Replace file…
+Выбрать фото или файл…	Choose photo or file…
+Комментарий	Comment
+Отправить отчёт	Send report
+Отчёт отправлен	Report sent
+Ответы: {title}	Replies: {title}
+Ответов: {}	Replies: {}
+Сохранить таблицу (CSV для Excel)…	Save table (CSV for Excel)…
+Таблица сохранена	Table saved
+Кто	Who
+Когда	When
+Статус	Status
+Фото и файлы из отчётов открываются в чате, в самом отчёте.	Photos and files from reports open in the chat, inside the report itself.
+домашняя	home
+Приложения и права	Apps and permissions
+К группе можно подключить стороннее приложение: табель, учёт, игру, бота. Права задаёт администратор группы: писать уведомления в чат, получать ответы форм, держать свой канал данных. Читать переписку приложение не может никогда — она зашифрована для людей. Ключ приложения работает только в этой группе, даже если на сервере есть другие группы. Отключить — одной кнопкой.	A third-party app can be connected to a group: timesheet, accounting, a game, a bot. Permissions are set by the group admin: post notices to the chat, receive form replies, keep its own data channel. An app can never read the conversation — it is encrypted for people. The app key works only in this group, even if the server has other groups. Disconnect with one button.
+Группа:	Group:
+Не получилось загрузить: {e}	Could not load: {e}
+Администраторы группы: {}{}	Group admins: {}{}
+ (вы — администратор)	 (you are an admin)
+Владелец этого сервера запретил сторонние приложения: подключения не работают.	The owner of this server has banned third-party apps: connections do not work.
+Правила владельца сервера: до {} приложений в группе, до {} МБ места и {} МБ трафика в день на приложение.	Server owner's rules: up to {} apps per group, up to {} MB of space and {} MB of traffic per day per app.
+включено	enabled
+отключено	disabled
+подключил(а) {} · место {} КБ из {} МБ · трафик сегодня {} КБ из {} МБ	connected by {} · space {} KB of {} MB · traffic today {} KB of {} MB
+писать в чат	post to chat
+получать ответы форм	receive form replies
+свой канал данных	own data channel
+место, МБ	space, MB
+трафик в день, МБ	traffic per day, MB
+Отключить	Disable
+Включить	Enable
+Удалить вместе с данными	Delete with data
+Приложений нет.	No apps.
+Подключить приложение	Connect an app
+Сервер хранит данные приложения (канал, файлы) как есть, без шифрования. Секретные данные приложение должно шифровать само — это забота его разработчика.	The server stores app data (channel, files) as is, without encryption. The app must encrypt secret data itself — that is its developer's job.
+название, напр. Табель	name, e.g. Timesheet
+ответы форм	form replies
+свой канал	own channel
+Подключить и сохранить ключ…	Connect and save key…
+Впишите название	Enter a name
+ключ-{name}.json	key-{name}.json
+Подключено. Ключ сохранён в {} — передайте его приложению. Кто владеет ключом, тот действует от имени приложения, храните его как пароль.	Connected. The key is saved in {} — give it to the app. Whoever holds the key acts on behalf of the app, keep it like a password.
+Не получилось: {e}	Failed: {e}
+Сделать администратором:	Make admin:
+ник участника	member's nick
+Назначить	Appoint
+Как сделать своё приложение — README.txt, раздел «Подключение сторонних приложений».	How to make your own app — README.txt, section “Connecting third-party apps”.
+Сохранено	Saved
+Мой лок. сервер: правила для приложений	My local server: rules for apps
+Это ваш сервер. Вы решаете, можно ли группам на нём подключать сторонние приложения и в каких пределах. Запрет действует сразу для всех групп сервера.	This is your server. You decide whether groups on it may connect third-party apps and within what limits. A ban applies at once to all groups of the server.
+Сервер {}	Server {}
+Разрешить сторонние приложения на моём сервере	Allow third-party apps on my server
+не больше приложений в группе	max apps per group
+места, МБ	space, MB
+трафика в день, МБ	traffic per day, MB
+Можно давать права:	Permissions that may be granted:
+Сохранить правила сервера	Save server rules
+Правила сервера сохранены	Server rules saved
+Смайлики	Emoji
+файл	file
+{:.1} МБ	{:.1} MB
+{:.0} КБ	{:.0} KB
+[зашифровано: {e}]	[encrypted: {e}]
+[зашифровано	[encrypted
+Сегодня	Today
+Вчера	Yesterday
+Беру	On it
+Выполнено	Done
+Буду	I'll be there
+Не смогу	Can't make it
+Спасибо	Thanks
+Понял(а)	Got it
+Узел сети недоступен ({e}). Лента — с сервера пабликов {u}; подписи авторов проверены на этом устройстве.	Network node unavailable ({e}). Feed is from the public server {u}; authors' signatures were checked on this device.
+Лента: {e}	Feed: {e}
+Свой алгоритм поиска	Own search algorithm
+Пишется на маленьком языке Rhai: это формула-оценка одной публикации. Узел выполняет её в песочнице — без файлов, сети и ключей. Лимиты: {} операций на публикацию и {} мс на весь поиск. Код публикуется открыто, с вашей подписью.	Written in the small Rhai language: it is a formula scoring one post. The node runs it in a sandbox — no files, network or keys. Limits: {} operations per post and {} ms for the whole search. The code is published openly, with your signature.
+Коротко: как он ищет	In short: how it searches
+Проверить на текущем запросе	Test on the current query
+Опубликовать	Publish
+Закрыть	Close
+Уложился	Within limits
+Опубликован	Published
+{} Первые: {}	{} First: {}
+ничего	nothing
+Опубликован. Он выбран для поиска — у всех он теперь в списке алгоритмов.	Published. It is selected for search — everyone now has it in the list of algorithms.
+ (лок. сервер)	 (local server)
+{}Сеть без ИИ — прототип ({me})	{}No-AI Network — prototype ({me})
+Новое сообщение	New message
+Сохранено: {} (файл не запускается)	Saved: {} (the file is not run)
+Не сохранилось: {e}	Not saved: {e}
+Файл загружается — окно сохранения откроется само	The file is downloading — the save window will open by itself
+Ошибка загрузки: {e}	Download error: {e}
+Файл закрыт решением суда (насилие над детьми). Он не показывается и не скачивается.	The file was closed by a court decision (child abuse). It is not shown and cannot be downloaded.
+⚠ ВИРУС: суд признал файл «{}» заражённым	⚠ VIRUS: the court found the file “{}” infected
+Дело {}. Файл не показывается и не скачивается. Публикация не удалена — меняется только эта метка.	Case {}. The file is not shown and cannot be downloaded. The post is not deleted — only this mark changes.
+Всё равно сохранить (на свой риск)…	Save anyway (at your own risk)…
+Скачать всё же можно, если разрешить это в «Мой фильтр». Не советую.	You can still download it if you allow it in “My filter”. Not recommended.
+⚠ Идёт суд: этот файл, возможно, заражён вирусом. Не открывайте его вне приложения.	⚠ A court case is going on: this file may be infected. Do not open it outside the app.
+Открыть крупно	Open large
+Сохранить на компьютер	Save to computer
+Стоп	Stop
+Слушать	Listen
+Голосовое сообщение	Voice message
+Слушать в отдельном окне (если не слышно здесь)	Listen in a separate window (if you can't hear it here)
+Кружочек	Video circle
+Видео: {}	Video: {}
+Смотреть кружочек	Watch the circle
+Смотреть	Watch
+Видео загружается — откроется само	The video is downloading — it will open by itself
+Показать код	Show code
+(не текст)	(not text)
+Посмотреть в отдельном окне (без скриптов и без сети)	View in a separate window (no scripts, no network)
+Программа: {} · {}	Program: {} · {}
+Скачать (только с вашего согласия)	Download (only with your consent)
+Приложение такие файлы не запускает. Скачать можно только с вашего согласия.	The app never runs such files. You can download only with your consent.
+Файл: {} · {}	File: {} · {}
+Отчёт	Report
+Рабочая панель	Dashboard
+Инфо	Info
+Задачи	Tasks
+Расписание	Schedule
+Файлы	Files
+Сообщения	Messages
+Здесь только чужие сообщения, на которые вы ещё не ответили. Ответили или нажали «Прочитано» — сообщение уходит с панели (в чате оно остаётся). Новое сообщение — во вкладке «Чат».	Only other people's messages that you haven't answered yet are here. Answered or pressed “Read” — the message leaves the dashboard (it stays in the chat). A new message — in the “Chat” tab.
+для {t} (лично)	for {t} (private)
+для всей группы	for the whole group
+для группы «{}»	for group “{}”
+подпись верна	signature valid
+ключ {}	key {}
+зашифровано	encrypted
+Сквозное шифрование: сервер не может прочитать	End-to-end encryption: the server cannot read it
+в ответ на {q}	in reply to {q}
+[выполнено]	[done]
+✓ Прочитано	✓ Read
+Убрать с рабочей панели. В чате сообщение останется.	Remove from the dashboard. The message stays in the chat.
+Вы ответили: {a}	You replied: {a}
+Свой ответ…	Your reply…
+Ответить	Reply
+Всё отвечено. Новые сообщения от других участников появятся здесь.	All answered. New messages from other members will appear here.
+Скрыто вашим фильтром: {hidden}	Hidden by your filter: {hidden}
+Показать	Show
+Снова скрывать по фильтру	Hide by filter again
+Переписки пока нет	No conversations yet
+Переписка с близкими живёт на лок. сервере. Добавьте приглашение на сервер (или создайте свой) — и здесь появятся чаты.	Conversations with people close to you live on a local server. Add an invitation to a server (or create your own) — and chats will appear here.
+Добавить сервер	Add server
+Создать свой сервер	Create my own server
+Сообщение удалено	Message deleted
+Голосовое	Voice
+Фото	Photo
+Видео	Video
+Вы: 	You: 
+Поиск людей и групп	Search people and groups
++  Новая группа	+  New group
+Создать группу на своём сервере или вступить по приглашению	Create a group on your server or join by invitation
+вся группа	whole group
+группа	group
+Общий чат группы	Group chat
+Моя группа	My group
+НАЙДЕНО В СЕТИ	FOUND IN THE NETWORK
+написать лично	write privately
+О группе: описание, фото, участники	About the group: description, photo, members
+Открыть профиль	Open profile
+Группа «{x}»	Group “{x}”
+Моя группа «{}»	My group “{}”
+участников: {n}{}	members: {n}{}
+домашняя группа · участников: {}{}	home group · members: {}{}
+личный чат	private chat
+Ничего не нашлось	Nothing found
+Изменение сообщения	Editing message
+отмена	cancel
+Прикрепить файл или выбрать тип сообщения	Attach a file or choose message type
+Файл, фото, видео, музыка…	File, photo, video, music…
+Мои приложения	My apps
+Открыть здесь (версия {}). Ответ уйдёт в эту беседу — только после вашего подтверждения.	Open here (version {}). The reply goes to this conversation — only after your confirmation.
+Убрать из моих приложений	Remove from my apps
+Добавить приложение из папки…	Add an app from a folder…
+Папка с app.json, index.html, кодом и картинками. Код должен быть открытым. Приложение появится только у вас, в этом списке.	A folder with app.json, index.html, code and pictures. The code must be open. The app appears only for you, in this list.
+Мини-приложение не собрано: {}	Mini-app not built: {}
+Добавить приложение файлом .noaiapp…	Add an app from a .noaiapp file…
+Мини-приложение	Mini-app
+Форма или задание…	Form or task…
+Задача…	Task…
+Получатель сможет добавить её в свой задачник	The recipient can add it to their task list
+Событие в расписание…	Calendar event…
+Дата, время, место — получатель добавит в календарь	Date, time, place — the recipient adds it to the calendar
+Объявление…	Announcement…
+Важное сообщение, выделяется цветом	Important message, highlighted in color
+Запись голосового  {}:{:02}	Recording voice  {}:{:02}
+Отменить	Cancel
+Отправить голосовое	Send voice
+голосовое.wav	voice.wav
+Голосовое не записалось — {e}	Voice not recorded — {e}
+Сообщение — только своё, без ИИ	Message — only your own, no AI
+Отправить (Enter)	Send (Enter)
+Записать кружочек	Record a video circle
+Сделать фото	Take a photo
+Записать голосовое	Record voice
+Голосовое, кружочек или фото	Voice, circle or photo
+Не отправилось: {e}	Not sent: {e}
+отменено	cancelled
+Приложение ({app}) — не человек	App ({app}) — not a person
+Контекст · {n} {} · {}	Thread · {n} {} · {}
+сообщение	message
+сообщения	messages
+сообщений	messages
+Открыть контекст	Open thread
+изменено	edited
+Контекст	Thread
+Закрыть контекст	Close thread
+Здесь — отдельный разговор об этом сообщении. Главная переписка остаётся чистой.	A separate conversation about this message. The main chat stays clean.
+Пока пусто — напишите первым.	Empty so far — be the first to write.
+Ответ в контексте	Reply in thread
+Не прочитать {}: {e}	Cannot read {}: {e}
+Публикация {} закрыта: по ней идёт или прошёл суд о насилии над детьми.	Post {} is closed: a child-abuse case is going on or was decided about it.
+Суд признал: {} (автор {}, дело {}). Публикация не удалена, но скрыта.	The court decided: {} (author {}, case {}). The post is not deleted, but hidden.
+Всё равно показать	Show anyway
+Пропала с узла-связки · показана из копии вашего лок. сервера	Gone from the network node · shown from your local server's copy
+Вернуть на узел	Return to the node
+Отправить узлу ту же подписанную автором публикацию	Send the node the same post signed by the author
+Публикация возвращена на узел-связку.	The post was returned to the network node.
+Узел не принял: {e}	The node did not accept it: {e}
+Нет копии	No copy
+✓ без ИИ · подпись верна	✓ no AI · signature valid
+У автора высокий рейтинг (не ниже {}), суд не признавал ИИ в этой публикации; подпись проверена на этом устройстве	The author has a high rating (at least {}), the court has not found AI in this post; the signature was checked on this device
+Метка «без ИИ» ставится только авторам с высоким рейтингом	The “no AI” mark is given only to authors with a high rating
+Свернуть	Collapse
+Читать дальше	Read more
+Реакция. Реакции не влияют на поиск и порядок в ленте.	Reaction. Reactions do not affect search or the feed order.
+Другое нарушение…	Another violation…
+Вирус, наркотики, насилие над детьми, призывы к насилию — суд	Virus, drugs, child abuse, calls to violence — court
+Пожаловаться: здесь ИИ	Report: this is AI
+Нет	No
+Да, отозвать	Yes, withdraw
+Публикация отозвана. В журнале остаётся запись об этом, подписанная вами.	The post was withdrawn. The log keeps a record of this, signed by you.
+Отозвать? Вернуть будет нельзя.	Withdraw? It cannot be undone.
+Отозвать	Withdraw
+Удалить свою публикацию может только автор	Only the author can remove their post
+жалоб на ИИ: {}	AI reports: {}
+💬 Комментировать	💬 Comment
+💬 Комментарии ({n})	💬 Comments ({n})
+идёт	ongoing
+апелляция удовлетворена	appeal granted
+нарушение признано	violation found
+нарушение не доказано	violation not proven
+⚖ Судебные разбирательства ({}) · {state}	⚖ Court cases ({}) · {state}
+Открыть дела по этой публикации	Open the cases about this post
+Удалить мой комментарий	Delete my comment
+Ваш комментарий — своими словами	Your comment — in your own words
+Отправить	Send
+Общая лента и поиск	Shared feed and search
+Порядок — по совпадению с запросом или по выбранному алгоритму. Деньги, просмотры, лайки и реакции не учитываются: их нет даже среди данных для алгоритмов.	Order — by match with the query or by the chosen algorithm. Money, views, likes and reactions are not counted: they are not even among the data available to algorithms.
+Поиск	Search
+Найти	Find
+Обычный поиск	Standard search
+Свой алгоритм…	Own algorithm…
+показан обычный	standard shown
+Как ищет «{}» (код открыт)	How “{}” searches (open code)
+Узел-связка не показывает публикаций: {}	The network node does not show posts: {}
+Их копии с подписью автора есть на вашем лок. сервере «{home}». Автор их не отзывал, а удалить чужую публикацию не может никто, даже владелец узла. Публикации показаны ниже из копии; их можно вернуть на узел.	Their copies with the author's signature are on your local server “{home}”. The author has not withdrawn them, and nobody can delete someone else's post, not even the node owner. The posts are shown below from the copy; they can be returned to the node.
+публикация «{}»	post “{}”
+У вас есть право голоса: можно открыть суд. Опишите, почему вы считаете, что здесь ИИ.	You have voting rights: you can open a court case. Describe why you think this is AI.
+отмечено в приложении	marked in the app
+Жалоба записана в общий журнал.	The report was written to the shared log.
+(без аватара)	(no avatar)
+О себе	About me
+Интересы	Interests
+Проекты	Projects
+Отпечаток ключа: {}	Key fingerprint: {}
+Мой профиль	My profile
+Новый аватар: {}	New avatar: {}
+Аватара нет	No avatar
+Выбрать фото или картинку…	Choose a photo or picture…
+Не обязательно своё лицо — подойдёт любая картинка	Doesn't have to be your face — any picture will do
+Картинки	Pictures
+Убрать аватар	Remove avatar
+Проекты, над которыми работаю	Projects I'm working on
+Сохранить профиль	Save profile
+Профиль сохранён и подписан вашим ключом.	The profile is saved and signed with your key.
+Мои посты	My posts
+Пока нет. Опубликовать можно во вкладке «Лента и поиск».	None yet. You can publish in the “Feed and search” tab.
+Профиль: {nick}	Profile: {nick}
+подпись верна · ключ {}	signature valid · key {}
+Профиль ещё не заполнен.	The profile is not filled in yet.
+Написать	Write
+Поручиться	Vouch
+Вы ручаетесь, что это живой человек; если суд решит иначе, вы потеряете баллы	You vouch that this is a real person; if the court decides otherwise, you will lose points
+Обвинить в ИИ…	Accuse of AI…
+идёт суд	court case ongoing
+основатель	founder
+право голоса от {}	voting right from {}
+новичок	newcomer
+новичок, поручились: {}	newcomer, vouched by: {}
+Рейтинг {} · {}	Rating {} · {}
+Посты	Posts
+Постов пока нет.	No posts yet.
+Код: {title}	Code: {title}
+Копировать весь код	Copy all code
+Код скопирован	Code copied
+Скачать программу?	Download the program?
+«{}» — это программа или скрипт ({}).	“{}” is a program or script ({}).
+Сеть без ИИ её не запускает и не откроет. Запускать или нет — решаете только вы. Лучше сначала проверить антивирусом.	No-AI Network does not run or open it. Whether to run it is only your decision. Better check it with an antivirus first.
+Скачать на диск	Download to disk
+Отмена	Cancel
+Журналы событий	Event logs
+Загрузить и проверить	Load and verify
+Лок. сервер	Local server
+Узел-связка	Network node
+Каждая запись хранит хеш предыдущей. Если запись тайком изменить или удалить, проверка это покажет. Содержимое переписки в журнал не попадает — только кто, кому, тип и хеш.	Each record stores the hash of the previous one. If a record is secretly changed or deleted, the check will show it. Message contents never go into the log — only who, to whom, type and hash.
+ТРЕВОГА: узел-связка переписал журнал	ALARM: the network node rewrote the log
+Свидетели журнала узла: подтвердили {}	Witnesses of the node log: {} confirmed
+Свидетели — лок. серверы. Каждый сам скачивает журнал узла, проверяет, что старые записи не менялись, и подписывает отметку «видел N записей, последняя — такая». Если узел перепишет историю, это сразу будет видно.	Witnesses are local servers. Each one downloads the node log, checks that old records have not changed, and signs a mark “saw N records, the last one is this”. If the node rewrites history, it will be visible at once.
+Цепочка цела, записей: {}	The chain is intact, records: {}
+ОШИБКА: {e}	ERROR: {e}
+хеш {}\nпредыдущий {}	hash {}\nprevious {}
+не отвечает: {e}	not answering: {e}
+ТРЕВОГА копии: {}	COPY ALARM: {}
+копия пока пустая	the copy is empty so far
+сходится (копия видела {n} записей из {})	matches (the copy saw {n} records of {})
+у копии записей больше ({n}), чем показывает основной ({}): основной что-то скрывает или вы видите старое	the copy has more records ({n}) than the main one shows ({}): the main one is hiding something or you are seeing old data
+запись #{} у копии другая: журнал переписан	record #{} differs at the copy: the log was rewritten
+ОШИБКА журнала: {e}	LOG ERROR: {e}
+ТРЕВОГА: свидетели сообщают, что узел переписал журнал (подробно — во вкладке «Журнал»).	ALARM: witnesses report that the node rewrote the log (details in the “Log” tab).
+Пересчитано на этом устройстве по журналу ({} записей): совпадает с узлом. Свидетелей, подтвердивших журнал: {}.	Recalculated on this device from the log ({} records): matches the node. Witnesses that confirmed the log: {}.
+ВНИМАНИЕ: пересчёт по журналу не совпадает с тем, что показывает узел!	WARNING: the recalculation from the log does not match what the node shows!
+ Копий координационного сервера, где журнал сходится: {}.	 Coordination server copies where the log matches: {}.
+ ВНИМАНИЕ: копии координационного сервера не сходятся: {bad} (подробно — «Настройки сети»).	 WARNING: coordination server copies do not match: {bad} (details in “Network settings”).
+Нет связи с узлом: {e}	No connection to the node: {e}
+. Суды и метки пересчитаны по журналу с копии координационного сервера.	. Courts and marks recalculated from the log of a coordination server copy.
+Записано в общий журнал.	Written to the shared log.
+Ваш голос раскрыт вместе с мотивировкой.	Your vote is revealed together with your reasoning.
+Не удалось раскрыть голос: {e}	Could not reveal the vote: {e}
+‹ Все дела	‹ All cases
+Обновить	Refresh
+Суд о приёме	Admission case
+Апелляция	Appeal
+Обвинение: {}	Accusation: {}
+{kind} · дело {}	{kind} · case {}
+Ваша роль в деле: {my_role}	Your role in the case: {my_role}
+Разбирательство	Hearing
+Совещание судей	Judges' deliberation
+Раскрытие голосов	Revealing votes
+Решение	Decision
+ до {}	 until {}
+ Осталось {}.	 {} left.
+Идёт разбирательство: стороны выступают и представляют доказательства, свидетели дают показания, судьи задают вопросы.{} Обвиняемый может закончить раньше последним словом.	The hearing is going on: the parties speak and present evidence, witnesses testify, judges ask questions.{} The accused may end it earlier with a last word.
+Судьи совещаются и подают голоса в запечатанном виде: до раскрытия никто, даже узел, не знает, кто как решил.{}	The judges deliberate and cast sealed votes: until they are revealed nobody, not even the node, knows who decided what.{}
+Голоса раскрываются вместе с мотивировкой. Любой может проверить, что голос не подменён.{}	Votes are revealed together with reasoning. Anyone can check that a vote was not substituted.{}
+Предмет дела	Subject of the case
+{} просит первые баллы и право голоса. Поручились: {}.	{} asks for first points and voting rights. Vouched by: {}.
+{} просит пересмотреть решение: «{}»	{} asks to review the decision: “{}”
+Прежнее дело: {} — {}	Previous case: {} — {}
+Новый состав: прежние судьи и стороны в него не входят. «За» — отменить прежнее решение.	New panel: previous judges and parties are not in it. “For” means overturn the previous decision.
+Обвинение	Accusation
+{} обвиняет {}: {} — «{}»	{} accuses {}: {} — “{}”
+Публикация: {}	Post: {}
+Материал никому не показывается, даже судьям: есть только хеш файла {}… и описание обвинителя. Пока идёт дело, файл закрыт у всех.	The material is shown to nobody, not even the judges: there is only the file hash {}… and the accuser's description. While the case goes on, the file is closed for everyone.
+Хеш найден в известном списке: {l}	Hash found in a known list: {l}
+Сверка с известными списками хешей: в прототипе не подключена. Сообщение в органы: в прототипе не реализовано.	Checking against known hash lists: not connected in the prototype. Reporting to the authorities: not implemented in the prototype.
+Файл: «{}», хеш {}…	File: “{}”, hash {}…
+Приложение файлы не запускает. Судья может сохранить файл и проверить его антивирусом (на Windows Защитник проверит сам при сохранении).	The app does not run files. A judge can save the file and check it with an antivirus (on Windows, Defender checks it itself on saving).
+Сохранить для проверки…	Save for checking…
+Вина должна быть доказана. Если большинство судей не признает вину, обвинения снимаются.	Guilt must be proven. If most judges do not find guilt, the charges are dropped.
+заявитель	applicant
+обвинитель	accuser
+обвиняемый	accused
+защитник: {}	defender: {}
+судьи: {}	judges: {}
+Позвать защитника:	Call a defender:
+Сменить защитника:	Change defender:
+ник любого участника	any member's nick
+Позвать	Call
+Судья {} спрашивает вас:	Judge {} asks you:
+Ход дела ({})	Course of the case ({})
+Пока никто не выступил.	Nobody has spoken yet.
+Дело открыто до введения разбирательства: только голоса судей.	The case was opened before hearings were introduced: only the judges' votes.
+выступление	speech
+судья	judge
+свидетель	witness
+{} на слова {}: «{short}»	{} on the words of {}: “{short}”
+Ответ	Answer
+Возражение	Objection
+Отвечено	Answered
+Ждёт ответа	Awaiting answer
+Возразить	Object
+Сказать, что это неверно, и объяснить почему	Say that this is wrong and explain why
+Вопрос стороне	Question to a party
+Замечание судьи	Judge's remark
+Дать показания	Testify
+Выступление	Speech
+Доказательство	Evidence
+Последнее слово	Last word
+Ответ на вопрос	Answer to a question
+Вы не участник дела: суд открытый, можно дать показания или возразить.	You are not a party to the case: the court is open, you can testify or object.
+Выступить	Speak
+Кому:	To:
+Вопрос судьи {}: «{}»	Question from judge {}: “{}”
+Возражение на слова {}: «{}»	Objection to the words of {}: “{}”
+Нажмите «Возразить» под выступлением, с которым вы не согласны.	Press “Object” under the speech you disagree with.
+После последнего слова разбирательство закончится и судьи уйдут совещаться.	After the last word the hearing ends and the judges go to deliberate.
+Что доказывает это доказательство (файл можно приложить)	What this evidence proves (you can attach a file)
+Почему это неверно	Why this is wrong
+Что вы знаете по делу	What you know about the case
+Вопрос	Question
+Ваш ответ	Your answer
+Ваши доводы	Your arguments
+Приложить файл…	Attach file…
+Файл не загружен: {e}	File not uploaded: {e}
+Ваш голос	Your vote
+Принять	Accept
+Отказать	Refuse
+Отменить прежнее решение	Overturn the previous decision
+Оставить как есть	Leave as is
+Виновен	Guilty
+Не виновен	Not guilty
+Ваш голос раскрыт: {}.	Your vote is revealed: {}.
+Ваш голос запечатан ({mine}). Он раскроется сам вместе с мотивировкой, когда совещание закончится.	Your vote is sealed ({mine}). It will be revealed by itself together with the reasoning when deliberation ends.
+Раскрыть сейчас	Reveal now
+Голосовать можно после разбирательства. Пока слушайте стороны и задавайте вопросы.	You can vote after the hearing. For now, listen to the parties and ask questions.
+Мотивировка: почему вы так решили (обязательно)	Reasoning: why you decided so (required)
+Подать запечатанный голос	Cast a sealed vote
+Голос и мотивировка запечатываются: в журнал уходит только их хеш. Раскрываются после совещания.	The vote and reasoning are sealed: only their hash goes to the log. They are revealed after deliberation.
+Совещание закончилось, а голос не подан.	Deliberation is over, and no vote was cast.
+Голоса судей	Judges' votes
+{j}: голос запечатан	{j}: vote sealed
+{j}: ещё не голосовал(а)	{j}: has not voted yet
+Мотивировка решения: {}	Reasoning of the decision: {}
+Голоса разделились поровну: сомнения толкуются в пользу обвиняемого.	The votes split evenly: doubt is resolved in favor of the accused.
+Срок истёк: решено по раскрытым голосам; поровну или никто — в пользу обвиняемого.	Time is up: decided by the revealed votes; a tie or no votes — in favor of the accused.
+Суды и рейтинг	Courts and rating
+Пересчитано	Recalculated
+Мой рейтинг: {}   ·   право голоса: {}	My rating: {}   ·   voting right: {}
+есть	yes
+Вы — основатель сети: право голоса с самого начала.	You are a network founder: voting right from the very start.
+Вас принял суд. Право голоса передали: {}	You were admitted by the court. Voting right given by: {}
+Новичок начинает без баллов. Первые баллы даёт суд, если за вас поручится человек с правом голоса.	A newcomer starts without points. The first points are given by the court if a person with voting rights vouches for you.
+Поручители: {}	Vouchers: {}
+пока никого	nobody yet
+Ваш суд идёт — ждите решения судей. {}	Your case is going on — wait for the judges' decision. {}
+Попросить суд о первых баллах	Ask the court for first points
+Рейтинг не выше нуля: права голоса нет. Аккаунт не блокируется.	Rating not above zero: no voting right. The account is not blocked.
+Мои дела	My cases
+Ваша роль: {role}.  {}	Your role: {role}.  {}
+Судья задал вам вопрос — ответьте.	A judge asked you a question — answer it.
+Нужен ваш голос с мотивировкой.	Your vote with reasoning is needed.
+Нужно ваше решение.	Your decision is needed.
+За	For
+Против	Against
+Открыть дело	Open the case
+Решение не в вашу пользу: {} — {}	Decision not in your favor: {} — {}
+Вы подали апелляцию: {}. {}	You filed an appeal: {}. {}
+Апелляцию можно подать «через время»: с {} до {} (осталось ждать {}).	An appeal can be filed “after a while”: from {} to {} ({} left to wait).
+Пересматривать будет другой состав судей: без прежних судей и сторон дела.	A different panel of judges will review: without the previous judges and parties.
+Можно подать апелляцию до {} (осталось {}). Рассмотрит другой состав судей.	You can appeal until {} ({} left). A different panel of judges will review it.
+Почему решение надо пересмотреть	Why the decision should be reviewed
+Отправить апелляцию	Send appeal
+Подать апелляцию…	File an appeal…
+Обвинение: {who} использует ИИ	Accusation: {who} uses AI
+Почему вы так считаете	Why do you think so
+Открыть суд	Open a court case
+Нарушение в публикации {}: «{}»	Violation in post {}: “{}”
+В этой публикации нет файлов.	This post has no files.
+Файл:	File:
+файл {}	file {}
+Не пересылайте и не сохраняйте материал. Суд его не увидит: судьям передаются только хеш файла и ваше описание. Пока идёт дело, файл закрыт у всех. Сверка с известными списками хешей и сообщение в органы в прототипе не подключены.	Do not forward or save the material. The court will not see it: the judges get only the file hash and your description. While the case goes on, the file is closed for everyone. Checking against known hash lists and reporting to the authorities are not connected in the prototype.
+Опишите нарушение (без пересказа самого материала)	Describe the violation (without retelling the material itself)
+Открыть суд может только тот, у кого есть право голоса. Попросите человека с правом голоса.	Only someone with voting rights can open a court case. Ask a person with voting rights.
+Поручиться за человека или обвинить его в ИИ можно в его профиле: найдите его через поиск во вкладке «Чат».	You can vouch for a person or accuse them of AI in their profile: find them via search in the “Chat” tab.
+Поиск дел	Search cases
+Идут сейчас	Ongoing
+Архив (окончены)	Archive (closed)
+ник, причина, вид дела…	nick, reason, case type…
+Сейчас идёт дел	Cases ongoing
+В архиве дел	Cases in the archive
+{what}: {pool}. Введите ник, причину или вид дела — покажем подходящие.	{what}: {pool}. Enter a nick, reason or case type — we'll show matching ones.
+Ничего не нашлось.	Nothing found.
+Открыть дело ({})	Open case ({})
+Довод: {}	Argument: {}
+Срок голосования истёк {} — решено по поданным голосам (поровну или никто — «нет»).	Voting time expired {} — decided by the votes cast (a tie or none — “no”).
+Апелляция удовлетворена: это решение отменено.	Appeal granted: this decision is overturned.
+Апелляция отклонена: решение остаётся.	Appeal rejected: the decision stands.
+По делу подана апелляция, идёт пересмотр.	An appeal was filed in this case, review is going on.
+за	for
+против	against
+голос запечатан	vote sealed
+ждём	waiting
+Судьи: {}	Judges: {}
+Выбор судей проверен на этом устройстве: {} (зерно — хеш записи #{}: {}…, кандидаты: {})	Judge selection verified on this device: {} (seed — hash of record #{}: {}…, candidates: {})
+верно	correct
+НЕ СОВПАДАЕТ	DOES NOT MATCH
+Правила прототипа: первые трое в сети — основатели; суд даёт новичку {} баллов; за доказанный ИИ −{}, поручителям −{}; судей {} (или меньше). Порядок суда: обвинение → разбирательство {} (стороны, защитник, доказательства, возражения, показания, вопросы судей, последнее слово) → совещание {} с тайными голосами → раскрытие голосов с мотивировкой {}. Вина не доказана (поровну или нет голосов) — обвинения сняты. Апелляция — не раньше чем через {} и не позже чем через {} после решения, один раз, другим составом; её решение окончательное.	Prototype rules: the first three in the network are founders; the court gives a newcomer {} points; proven AI −{}, vouchers −{}; {} judges (or fewer). Court order: accusation → hearing {} (parties, defender, evidence, objections, testimony, judges' questions, last word) → deliberation {} with secret votes → revealing votes with reasoning {}. Guilt not proven (a tie or no votes) — charges dropped. Appeal — no earlier than {} and no later than {} after the decision, once, by a different panel; its decision is final.
+название: от 1 до 32 знаков, без / \\ # @	name: 1 to 32 characters, without / \\ # @
+группа «{name}» уже есть в сети — выберите другое название	group “{name}” already exists in the network — choose another name
+группа создана, но вступить не вышло: {e}	the group was created, but joining failed: {e}
+Группа «{name}» создана на вашем лок. сервере (порт {}). Нового сервера не понадобилось. Пригласите людей: «Скопировать» у приглашения выше.	Group “{name}” was created on your local server (port {}). No new server was needed. Invite people: “Copy” at the invitation above.
+владелец	owner
+нет такого адреса	no such address
+не получилось: {e}	failed: {e}
+Ваш лок. сервер запущен на этом компьютере, в нём группа «{name}». Следующие группы появятся на этом же сервере. Пригласите людей: «Скопировать» у приглашения выше.	Your local server is running on this computer, with group “{name}” in it. Further groups will appear on the same server. Invite people: “Copy” at the invitation above.
+Группа «{name}» создана на сервере {}. Приглашение: {}#{invite}	Group “{name}” was created on server {}. Invitation: {}#{invite}
+приглашение выглядит так: http://адрес:порт#код	an invitation looks like this: http://address:port#code
+это ваша группа — вы в ней уже состоите	this is your group — you are already a member
+Вы вступили в группу «{name}». Её общий чат — во вкладке «Чат».	You joined group “{name}”. Its group chat is in the “Chat” tab.
+Настройки сети	Network settings
+Серверы, уведомления, переезд, обход блокировок.	Servers, notifications, moving, bypassing blocks.
+Группа «{}» — {} участн.	Group “{}” — {} members
+Переезд на другой сервер	Moving to another server
+Ник и ключ живут на этом устройстве, поэтому переехать можно, не теряя себя. 1) Вступите на новый сервер (вкладка «Серверы», по приглашению). 2) Выберите её здесь — она станет домашней: личные сообщения пойдут туда. Прежняя группа останется в списке ваших групп.	Your nick and key live on this device, so you can move without losing yourself. 1) Join the new server (“Servers” tab, by invitation). 2) Choose it here — it becomes your home: private messages will go there. The previous group stays in your list of groups.
+Сначала вступите в группу на другом сервере.	First join a group on another server.
+Сделать «{}» домашней	Make “{}” home
+прежняя	previous
+Готово: домашняя группа теперь «{to}». Ник и ключ прежние.	Done: your home group is now “{to}”. Nick and key are the same.
+Обход блокировок (прокси, Tor)	Bypassing blocks (proxy, Tor)
+Если сеть блокируют, можно ходить через Tor: запустите Tor Browser или tor и впишите socks5h://127.0.0.1:9150 (Tor Browser) или socks5h://127.0.0.1:9050 (tor). Серверы могут работать по адресам .onion. Адреса этого компьютера (127.0.0.1) всегда идут напрямую. Пусто — без прокси.	If the network is blocked, you can go through Tor: start Tor Browser or tor and enter socks5h://127.0.0.1:9150 (Tor Browser) or socks5h://127.0.0.1:9050 (tor). Servers can run on .onion addresses. This computer's addresses (127.0.0.1) always go directly. Empty — no proxy.
+Сохранить	Save
+Прокси: адрес вида socks5h://127.0.0.1:9050	Proxy: an address like socks5h://127.0.0.1:9050
+Прокси сохранён.	Proxy saved.
+Мой фильтр	My filter
+Цензуры в сети нет: никто не может убрать чужое сообщение у всех. Но вы можете сами решить, что не хотите видеть. Фильтр работает только у вас, на этом устройстве, и никуда не отправляется — другие люди не узнают, кого и что вы скрыли.	There is no censorship in the network: nobody can remove someone's message for everyone. But you can decide yourself what you don't want to see. The filter works only for you, on this device, and is sent nowhere — other people won't know whom or what you hid.
+Как это работает	How it works
+1. Добавьте слово или человека ниже.	1. Add a word or a person below.
+2. Сообщения в чате и на рабочей панели, а также публикации в ленте, где встречается это слово (большие и маленькие буквы не важны, часть слова тоже считается) или которые написал этот человек, у вас перестают показываться.	2. Messages in the chat and on the dashboard, and posts in the feed, that contain this word (case doesn't matter, part of a word counts too) or were written by this person stop being shown to you.
+3. Вместо них внизу появляется строка «Скрыто вашим фильтром: N» с кнопкой «Показать» — так всегда можно посмотреть, что скрыто.	3. Instead, a line “Hidden by your filter: N” with a “Show” button appears at the bottom — so you can always see what is hidden.
+Пример: добавьте слово «реклама» — и все сообщения со словами «реклама», «Рекламу», «рекламный» спрячутся.	Example: add the word “ad” — and all messages with “ad”, “Ads”, “advert” will be hidden.
+Скрывать слова	Hide words
+например: реклама	for example: ad
+Добавить слово	Add word
+Пока ни одного слова.	No words yet.
+Убрать из фильтра	Remove from filter
+Скрывать людей	Hide people
+Все сообщения и публикации этого человека спрячутся у вас. Он об этом не узнает и сможет писать дальше — вы просто не будете видеть.	All messages and posts of this person will be hidden for you. They won't know and can keep writing — you just won't see it.
+выберите человека	choose a person
+Скрыть этого человека	Hide this person
+Загрузить список людей	Load the list of people
+Никто не скрыт.	Nobody is hidden.
+снова показывать	show again
+Метка низкого рейтинга	Low-rating mark
+Скрывать авторов с рейтингом ниже нуля (их суд признал виновными: ИИ, боты, чужой труд, вред)	Hide authors with a rating below zero (the court found them guilty: AI, bots, someone else's work, harm)
+Новички с нулём баллов сюда не попадают — скрываются только осуждённые. Рейтинг считается из открытого журнала.	Newcomers with zero points are not included — only convicted ones are hidden. The rating is calculated from the open log.
+Сейчас таких нет.	There are none now.
+Сейчас скрываются: {}	Hidden now: {}
+Заражённые файлы	Infected files
+Разрешить скачивать файлы, которые суд признал заражёнными (не советую)	Allow downloading files the court found infected (not recommended)
+Файлы, которые суд признал материалами насилия над детьми, закрыты всегда: их стирают все серверы, и разрешить их нельзя.	Files the court found to be child-abuse material are always closed: all servers delete them, and they cannot be allowed.
+Сейчас скрыто у вас: сообщений — {hm}, публикаций в загруженной ленте — {hp}.	Hidden for you now: messages — {hm}, posts in the loaded feed — {hp}.
+Сеть без ИИ	No-AI Network
+Серверы, на которых вы есть (вкладка «Серверы»)	Servers you are on (“Servers” tab)
+Чат	Chat
+Лента и поиск	Feed and search
+Журнал	Log
+Серверы	Servers
+Сообщения и файлы в чатах зашифрованы сквозным шифрованием и подписаны	Messages and files in chats are end-to-end encrypted and signed
+, узлов отвечает {alive} из {total}	, nodes answering {alive} of {total}
+● нет связи: {e}{nodes}	● no connection: {e}{nodes}
+○ серверы не добавлены	○ no servers added
+● узлы не отвечают (0 из {total})	● nodes not answering (0 of {total})
+● на связи{nodes} — меньше 2/3: записи не принимаются	● online{nodes} — less than 2/3: records are not accepted
+● на связи{nodes}	● online{nodes}
+Сеть без ИИ — прототип ({})	No-AI Network — prototype ({})
+Приём {}	Admission {}
+Апелляция {} (дело {})	Appeal {} (case {})
+{} обвиняет {}: {}	{} accuses {}: {}
+принят(а)	admitted
+отказано	refused
+прежнее решение отменено	previous decision overturned
+прежнее решение оставлено	previous decision upheld
+виновен(а)	guilty
+вина не доказана, обвинения сняты	guilt not proven, charges dropped
+принять	accept
+отказать	refuse
+отменить прежнее решение	overturn the previous decision
+оставить как есть	leave as is
+виновен	guilty
+не виновен	not guilty
+Решение: вина {} не доказана — обвинения сняты.	Decision: {}'s guilt is not proven — charges dropped.
+Решение: {} виновен(а) в использовании ИИ.	Decision: {} is guilty of using AI.
+Решение: файл «{}» заражён. Приложения предупреждают и не дают его скачать.	Decision: the file “{}” is infected. Apps warn and do not let it be downloaded.
+Решение: {} виновен(а). Файл и публикация стёрты со всех серверов и больше не принимаются.	Decision: {} is guilty. The file and the post are erased from all servers and no longer accepted.
+Решение: {} виновен(а) — {}. Публикация помечена и скрыта.	Decision: {} is guilty — {}. The post is marked and hidden.
+Решение: {} не доказано — обвинения сняты.	Decision: {} not proven — charges dropped.
+Решение: {}.	Decision: {}.
+Разбирательство до {} (осталось {}).	Hearing until {} ({} left).
+Судьи совещаются до {}.	The judges deliberate until {}.
+Раскрытие голосов до {}.	Revealing votes until {}.
+Срок голосования истёк — узел вот-вот закроет дело.	Voting time is up — the node is about to close the case.
+Голосование до {} (осталось {}).	Voting until {} ({} left).
+сегодня в {c}	today at {c}
+вчера в {c}	yesterday at {c}
+{d} в {c}	{d} at {c}
+Защитник Windows не найден — проверьте файл своим антивирусом.	Windows Defender not found — check the file with your antivirus.
+Защитник Windows: угроз не найдено ({}).	Windows Defender: no threats found ({}).
+⚠ Защитник Windows нашёл угрозу в «{}». Файл удалён. Если он из публикации — можно открыть суд «заражённый файл».	⚠ Windows Defender found a threat in “{}”. The file was deleted. If it came from a post, you can open an “infected file” court case.
+Защитник Windows не смог проверить файл (код {c:?}). Проверьте его своим антивирусом.	Windows Defender could not check the file (code {c:?}). Check it with your antivirus.
+Защитник Windows не запустился: {e}	Windows Defender did not start: {e}
+Новых сообщений: {}	New messages: {}
+{} в группе «{g}»	{} in group “{g}”
+{} (группа)	{} (group)
+Не удалось показать картинку	Could not show the picture
+Звук через окно просмотра (своё устройство вывода не открылось: {e})	Sound through the viewer window (own output device did not open: {e})
+Открываю в окне просмотра (сам не смог проиграть: {e})	Opening in the viewer window (could not play it myself: {e})
+Не открылось окно просмотра: {e}	The viewer window did not open: {e}
+нет микрофона: {e}	no microphone: {e}
+микрофон: {e}	microphone: {e}
+запись слишком короткая	the recording is too short
+микрофон записал тишину. Проверьте: Параметры Windows → Конфиденциальность → Микрофон → «Разрешить классическим приложениям доступ к микрофону», и что выбран нужный микрофон по умолчанию	the microphone recorded silence. Check: Windows Settings → Privacy → Microphone → “Let desktop apps access your microphone”, and that the right default microphone is selected
+запись не идёт	recording is not running
+микрофон не отвечает — проверьте, что он подключён и не занят другой программой	the microphone does not respond — check that it is connected and not used by another program
+запись сломалась	the recording broke
+кружочек.webm	circle.webm
+фото.jpg	photo.jpg
+Не открылось окно камеры: {e}	The camera window did not open: {e}
+Уведомления включены. Выключить можно в «Настройках».	Notifications are on. You can turn them off in “Settings”.
+уведомление не показано: {e}	notification not shown: {e}
+дата «с»: напр. 12.12.2026, 12.12 или «вчера»	“from” date: e.g. 12.12.2026, 12.12 or “yesterday”
+дата «по»: напр. 12.12.2026, 12.12 или «сегодня»	“to” date: e.g. 12.12.2026, 12.12 or “today”
+Медиа	Media
+Ссылки	Links
+Ответы	Replies
+Чем хотите поделиться?	What do you want to share?
+Публикация с фото или видео	Post with photo or video
+Публикация с файлом	Post with a file
+Фото и видео	Photos and videos
+новая публикация · видна всей сети	new post · visible to the whole network
+Свернуть (черновик сохранится)	Collapse (the draft is kept)
+Заголовок	Title
+Текст публикации — своими словами	Post text — in your own words
+Убрать	Remove
+Добавить фото или видео	Add photo or video
+Добавить файл, музыку, документ	Add a file, music, document
+{n} зн.	{n} chars
+Нужен заголовок	A title is needed
+Медиа, файлы, ссылки и ответы этой беседы	Media, files, links and replies of this conversation
+Поиск в беседе: слова, даты, фото, файлы, ссылки	Search in the conversation: words, dates, photos, files, links
+Искать в беседе	Search in conversation
+автор	author
+с: 01.12	from: 01.12
+Дата: 12.12.2026, 12.12, «вчера», «сегодня»	Date: 12.12.2026, 12.12, “yesterday”, “today”
+по: сегодня	to: today
+Закрыть поиск	Close search
+↪ к сообщению в переписке	↪ to the message in the conversation
+О беседе	About the conversation
+Видео загружается — нажмите ещё раз через пару секунд	The video is loading — press again in a couple of seconds
+Фото и видео пока нет	No photos or videos yet
+Показать в переписке	Show in the conversation
+Файлов пока нет	No files yet
+Откроется в браузере	Opens in the browser
+в переписке	in the conversation
+Ссылок пока нет	No links yet
+Отчёты по формам и ответы из мини-приложений этой беседы.	Form reports and mini-app replies of this conversation.
+Отчёт: «{t}»	Report: “{t}”
+Из приложения «{name}»	From the app “{name}”
+Ответов пока нет	No replies yet
+Мини-приложение: {}	Mini-app: {}
+{} · открытый код, без сети, ответ — только с вашего согласия	{} · open code, no network, replies only with your consent
+Добавить в мои приложения («+» в строке ввода)	Add to my apps (“+” in the input line)
+Загружается — нажмите ещё раз через секунду	Loading — press again in a second
+Не загрузилось: {e}	Did not load: {e}
+Проверить код и открыть	Check the code and open
+Мини-приложение загружается — нажмите ещё раз через секунду	The mini-app is loading — press again in a second
+{} — мини-приложение	{} — mini-app
+Не открылось окно мини-приложения: {e}	The mini-app window did not open: {e}
+Мини-приложение «{}»	Mini-app “{}”
+Это мини-приложение нельзя открыть:	This mini-app cannot be opened:
+По правилам сети мини-приложения — только открытый читаемый код с открытой лицензией, без сети и без программ.	By network rules, mini-apps are only open readable code with an open license, no network and no programs.
+Версия	Version
+Автор	Author
+не указан	not specified
+Лицензия	License
+Исходники	Source
+Файлов	Files
+Отпечаток	Fingerprint
+Что может мини-приложение: показать страницу и предложить ответ в эту беседу — каждый ответ вы подтверждаете. Чего не может: выходить в сеть, видеть ваши ключи, профиль и переписку (кроме ответов этому же приложению), запускать программы.	What a mini-app can do: show a page and offer a reply to this conversation — you confirm each reply. What it cannot do: go online, see your keys, profile and conversation (except replies to this same app), run programs.
+Посмотреть весь код	View all code
+// ===== {p} (картинка) =====\n\n	// ===== {p} (picture) =====\n\n
+Код «{}»	Code of “{}”
+код	code
+Открыть	Open
+Мини-приложение прислало плохой ответ: {e}	The mini-app sent a bad reply: {e}
+Отправить ответ в беседу?	Send the reply to the conversation?
+Мини-приложение «{}» предлагает отправить от вашего имени:	Mini-app “{}” offers to send on your behalf:
+Данные для приложения ({} байт)	Data for the app ({} bytes)
+Не отправлять	Don't send
+Ответ отправлен	Reply sent
+Не отправлено: {e}	Not sent: {e}
+Ключ для «{label}»	Key for “{label}”
+Передайте этот ключ человеку (лично или в личном чате). Он показывается один раз: сервер хранит только его отпечаток. Потеряли — выдайте новый.	Give this key to the person (in person or in a private chat). It is shown once: the server stores only its fingerprint. Lost — issue a new one.
+Или ссылка — откроет приложение сразу с этим ключом:	Or a link — it opens the app right away with this key:
+Копировать ключ	Copy key
+Копировать ссылку	Copy link
+Ответ из мини-приложения «{name}»	Reply from mini-app “{name}”
+Отпечаток приложения: {}	App fingerprint: {}
+данные	data
+своих страниц нет	no own pages
+Открыть страницу в браузере	Open the page in the browser
+Убрать эту страницу	Remove this page
+Страница «{pg}» убрана	Page “{pg}” removed
+Выложить страницу приложения (HTML с открытым кодом). Можно несколько: например, для руководителя и для работников — обмен у них общий.	Upload an app page (HTML with open code). You can have several: e.g. one for the manager and one for workers — they share the exchange.
+Страница	Page
+Страница выложена: {pname}	Page uploaded: {pname}
+Чтобы люди обменивались данными и файлами через сервер, включите право «свой канал данных».	For people to exchange data and files through the server, enable the “own data channel” permission.
+Ключи людей:	People's keys:
+Забрать ключ	Revoke key
+Ключ «{p}» больше не работает	Key “{p}” no longer works
+кому ключ: Иван, Составитель…	whose key: John, Planner…
+видит всё	sees everything
+Для руководителя или составителя: видит записи всех. Без галочки — только общие и адресованные ему.	For a manager or planner: sees everyone's records. Unchecked — only shared ones and those addressed to them.
+Выдать ключ	Issue key
+Напишите, кому ключ	Write whose key it is
+завтра	tomorrow
+сегодня	today
+мой домашний сервер {} — {}	my home server {} — {}
+мой лок. сервер на этом компьютере (порт {}) — {}	my local server on this computer (port {}) — {}
+узел сети, без лок. сервера	network node, no local server
+без серверов	no servers
+сервер «{}»	server “{}”
+сервер «{}» и ещё {}	server “{}” and {} more
+Новая группа	New group
+Создать группу	Create group
+название, например: дача	name, for example: cottage
+описание: о чём группа, для кого (по желанию)	description: what the group is about, for whom (optional)
+Фото группы	Group photo
+фото: {}	photo: {}
+фото группы (по желанию)	group photo (optional)
+На каком сервере:	On which server:
+новый лок. сервер на этом компьютере	new local server on this computer
+Группу можно создать только на своём сервере. Серверы — во вкладке «Серверы».	A group can be created only on your own server. Servers — in the “Servers” tab.
+Или вступить по приглашению	Or join by invitation
+http://адрес:порт#код	http://address:port#code
+Вступить	Join
+ Описание не сохранилось: {e}	 Description not saved: {e}
+нет сведений о группе — подождите пару секунд	no information about the group — wait a couple of seconds
+Группа «{}»	Group “{}”
+сервер {} · участников: {}	server {} · members: {}
+описание группы	group description
+Выбрать фото группы	Choose group photo
+новое фото: {}	new photo: {}
+фото группы	group photo
+Что новые участники видят из прошлой переписки	What new members see of past conversation
+Описания пока нет. Его пишет администратор группы.	No description yet. The group admin writes it.
+Новые участники видят из прошлой переписки: {label}	New members see of past conversation: {label}
+Участники	Members
+ (админ.)	 (admin)
+Срок: {}	Due: {}
+В мои задачи ещё раз	To my tasks again
+В мои задачи	To my tasks
+Текст задачи копируется, и открывается ваше приложение задач (Microsoft To Do). Вставьте текст — Ctrl+V	The task text is copied and your task app (Microsoft To Do) opens. Paste the text — Ctrl+V
+\nСрок: {}	\nDue: {}
+\nот {}	\nfrom {}
+Задача скопирована. Открываю приложение задач — вставьте её туда (Ctrl+V).	Task copied. Opening the task app — paste it there (Ctrl+V).
+✓ отправлено в ваши задачи	✓ sent to your tasks
+место: {place}	place: {place}
+Когда: {}	When: {}
+В календарь ещё раз	To calendar again
+В календарь	To calendar
+Откроется ваш календарь (Outlook, Календарь Windows…) с этим событием — останется сохранить	Your calendar (Outlook, Windows Calendar…) opens with this event — just save it
+У события нет даты — в календарь его не добавить. Попросите автора указать дату.	The event has no date — it can't be added to the calendar. Ask the author to set a date.
+Открываю ваш календарь с этим событием — нажмите там «Сохранить».	Opening your calendar with this event — press “Save” there.
+Не получилось: {err}	Failed: {err}
+✓ отправлено в календарь	✓ sent to the calendar
+Новая задача	New task
+Событие в расписание	Calendar event
+Объявление	Announcement
+что сделать, например: купить торт	what to do, for example: buy a cake
+что будет, например: сбор у бабушки	what will happen, for example: gathering at grandma's
+коротко о главном	the main point in short
+подробности (по желанию)	details (optional)
+срок: 15.12, завтра (по желанию)	due: 15.12, tomorrow (optional)
+Получатель сможет добавить задачу в свой задачник и отметить «Выполнено».	The recipient can add the task to their task list and mark it “Done”.
+дата: 14.12	date: 14.12
+время: 15:00	time: 15:00
+место (по желанию)	place (optional)
+Получатель сможет добавить событие в свой календарь.	The recipient can add the event to their calendar.
+Объявление выделяется цветом и на рабочей панели.	An announcement is highlighted in color on the dashboard too.
+Напишите, что это	Write what it is
+Дата — как 14.12, 14.12.2026, «сегодня» или «завтра»	Date — like 14.12, 14.12.2026, “today” or “tomorrow”
+Время — как 15:00	Time — like 15:00
+от {}	from {}
+«{}» добавлено в ваши приложения: «+» в строке ввода чата.	“{}” was added to your apps: “+” in the chat input line.
+у вас на устройствах	on your devices
+нигде (не храните)	nowhere (not stored)
+на своём сервере «{g}»	on your server “{g}”
+на своём сервере группы «{g}»	on your group server “{g}”
+🗄 вы храните {}	🗄 you store {}
+у себя	locally
+не хранит	not stored
+на своём сервере	on my server
+Выбрать, где вы храните эту переписку	Choose where you store this conversation
+Где вы храните переписку с {nick}	Where you store the conversation with {nick}
+Вы решаете только за себя. {nick} сам(а) выбирает за себя. Содержимое на серверах зашифровано — они видят только, кто кому и когда писал.	You decide only for yourself. {nick} decides for themselves. Contents on servers are encrypted — they see only who wrote to whom and when.
+У себя — только на моих устройствах	Locally — only on my devices
+Сервер передаст сообщения и сотрёт их, как только вы их получите. Потеряли устройство — у вас переписки нет.	The server passes messages on and erases them as soon as you receive them. Lost your device — you have no conversation.
+На моём сервере	On my server
+ (домашний)	 (home)
+Переписка восстановится на любом вашем устройстве.	The conversation is restored on any of your devices.
+Не хранить	Don't store
+Ни на сервере, ни на диске. Если собеседник хранит у себя на сервере — переписка будет приходить с его сервера.	Neither on the server nor on disk. If the other person stores it on their server, the conversation will come from their server.
+Владелец вашего сервера не разрешает убирать переписку с него — она там хранится всегда.	The owner of your server does not allow removing conversations from it — they are always stored there.
+{nick} ещё не писал(а) вам — его (её) выбор появится с первым сообщением.	{nick} hasn't written to you yet — their choice will appear with the first message.
+Сейчас: хранится и у вас, и на сервере {nick}.	Now: stored both by you and on {nick}'s server.
+Сейчас: {nick} не хранит на своём сервере — переписка будет только на вашем.	Now: {nick} does not store it on their server — the conversation will be only on yours.
+Сейчас: хранит только {nick} — переписка будет приходить с его сервера.	Now: only {nick} stores it — the conversation will come from their server.
+Сейчас никто не хранит: сообщение стирается с серверов сразу после получения.	Now nobody stores it: a message is erased from servers right after it is received.
+Переписку с {nick} вы теперь храните {l}.	You now store the conversation with {nick} {l}.
+Люди на этом сервере сами выбирают, где хранить личную переписку	People on this server choose themselves where to store private conversations
+Если выключить, вся личная переписка людей этого сервера будет храниться на нём	If turned off, all private conversations of people on this server will be stored on it
+Хранить здесь копии публикаций людей этого сервера	Keep copies of posts by people of this server here
+Основная копия публикаций — на серверах пабликов. Здесь — запасная копия для людей этого сервера, если они её выбрали (по умолчанию выбрано).	The main copy of posts is on public servers. Here — a spare copy for people of this server, if they chose it (chosen by default).
+Сохранено.	Saved.
+Ждут досылки: {q} сообщ. — серверы получателей пока недоступны, сервер дошлёт сам.	Waiting for redelivery: {q} msgs — recipients' servers are unavailable for now, the server will deliver them itself.
+↩  Ответить	↩  Reply
+↪  Переслать…	↪  Forward…
+Копировать текст	Copy text
+Обсудить в контексте	Discuss in a thread
+Изменить	Edit
+Удалить у всех	Delete for everyone
+Ответ {who}: {t}	Reply to {who}: {t}
+Не отвечать	Don't reply
+«{}» — моя группа	“{}” — my group
+«{}» — группа	“{}” — group
+Переслать сообщение	Forward message
+Найти беседу или человека	Find a conversation or a person
+{} — написать лично	{} — write privately
+Пересылается с пометкой, от кого сообщение. Личное — шифруется для нового получателя.	Forwarded with a note of who wrote the message. Private ones are encrypted for the new recipient.
+↪ Переслано от {}	↪ Forwarded from {}
+Не удалось прочитать файл	Could not read the file
+Переслано.	Forwarded.
+Не переслалось: {e}	Not forwarded: {e}
+Файл ещё загружается — перешлите через пару секунд.	The file is still loading — forward it in a couple of seconds.
+не удалось запустить программу сервера (group-server) рядом с этой программой	could not start the server program (group-server) next to this program
+сервер из копии не поднялся (копию должен делать администратор, то есть вы): {e}	the server from the backup did not start (the backup must be made by the admin, that is you): {e}
+сервер не запустился: {e}	the server did not start: {e}
+сервер запущен, но войти не вышло: {e}	the server is running, but signing in failed: {e}
+Уведомления	Notifications
+Показывать уведомления о новых сообщениях на этом компьютере — в центре уведомлений системы, даже когда окно свёрнуто?	Show notifications about new messages on this computer — in the system notification center, even when the window is minimized?
+Можно передумать в любой момент: «Настройки сети» → «Уведомления». В Windows их также можно выключить в «Параметры → Система → Уведомления».	You can change your mind at any time: “Network settings” → “Notifications”. In Windows they can also be turned off in “Settings → System → Notifications”.
+Разрешить	Allow
+Не надо	No thanks
+Показывать уведомления о новых сообщениях в системе (центр уведомлений)	Show notifications about new messages in the system (notification center)
+Уведомления приходят от имени «Сеть без ИИ». Об открытой сейчас беседе и о сообщениях со стоп-словами — не уведомляем.	Notifications come from “No-AI Network”. We don't notify about the conversation open right now or about messages with stop words.
+Мои серверы	My servers
+Сервер — место, где живут ваши группы. На сервер попадают только по приглашению; участники сервера видят друг друга и все его группы и свободно в них вступают. Личные переписки, сохранённые на сервере, зашифрованы — их читают только двое собеседников, хозяин сервера — нет.	A server is where your groups live. You get onto a server only by invitation; server members see each other and all its groups and join them freely. Private conversations stored on the server are encrypted — only the two people in them can read them, not the server owner.
+загрузка…	loading…
+не участник	not a member
+Вы состоите здесь только в группе, но не на самом сервере (так было до версии 2.3). Попросите приглашение на сервер.	You are only in a group here, not on the server itself (that's how it was before version 2.3). Ask for an invitation to the server.
+Нет связи: {e}	No connection: {e}
+группа «{}»	group “{}”
+Сервер «{}»	Server “{}”
+доступен из интернета	reachable from the internet
+только на этом компьютере	only on this computer
+доступен по адресу в своей сети	reachable at an address in your network
+администратор: {}{} · участников: {} · {reach}	admin: {}{} · members: {} · {reach}
+ (вы)	 (you)
+Администратор {} не появлялся больше {} дн. Участники могут выбрать нового: нужно больше половины голосов.	Admin {} has not appeared for more than {} days. Members can elect a new one: more than half of the votes is needed.
+Ваш голос: {my}	Your vote: {my}
+Ваши права: {}	Your permissions: {}
+все (вы администратор)	all (you are the admin)
+Правила сервера	Server rules
+Правила видит каждый перед вступлением	Everyone sees the rules before joining
+Сохранить правила	Save rules
+Правила сохранены.	Rules saved.
+Правил пока нет.	No rules yet.
+Участники ({})	Members ({})
+администратор	admin
+был(а) {}	seen {}
+Удалить с сервера	Remove from server
+{nick} удалён(а) с сервера.	{nick} was removed from the server.
+Передать роль	Hand over role
+Сделать этого человека администратором сервера	Make this person the server admin
+Теперь администратор — {nick}.	The admin is now {nick}.
+Голосовать за нового админа	Vote for a new admin
+Голос учтён.	Vote counted.
+Права новичков (по умолчанию):	Newcomers' permissions (default):
+Группы ({})	Groups ({})
+ — общая группа сервера	 — the server's common group
+{} и ещё {}	{} and {} more
+участников: {} · {who}	members: {} · {who}
+Удалить группу для всех	Delete the group for everyone
+Группа «{}» удалена.	Group “{}” deleted.
+Выйти	Leave
+Открыть чат	Open chat
+Вы вступили в группу «{}». Её чат — во вкладке «Чат».	You joined group “{}”. Its chat is in the “Chat” tab.
+Новая группа из участников сервера	New group from server members
+Название: от 1 до 32 знаков, без / \\ # @	Name: 1 to 32 characters, without / \\ # @
+Группа «{n}» создана. Остальные участники сервера могут вступить в неё сами.	Group “{n}” created. Other server members can join it themselves.
+Пригласить на сервер	Invite to the server
+Сколько человек:	How many people:
+для кого (пометка)	for whom (note)
+Создать приглашение	Create invitation
+Приглашение скопировано — отправьте его тому, кого зовёте.	Invitation copied — send it to the person you're inviting.
+Скопировать	Copy
+постоянное	permanent
+Скопировать постоянное приглашение	Copy the permanent invitation
+{} · от {} · {}{}	{} · from {} · {}{}
+осталось: {}	left: {}
+Приглашение отозвано.	Invitation revoked.
+Журнал действий ({})	Action log ({})
+Все действия администратора и людей с правами видны каждому участнику. Записи подписаны сервером и не исчезают.	All actions of the admin and people with permissions are visible to every member. Records are signed by the server and do not disappear.
+Управление сервером	Server management
+Резервная копия	Backup
+Файл с участниками, группами, журналом и ключом сервера. Из него сервер поднимается на другом компьютере («Создать сервер» → «из резервной копии») — адрес приглашений сменится, если сервер не доступен из интернета. Храните файл бережно: в нём ключ сервера. Переписка в нём зашифрована.	A file with members, groups, the log and the server key. The server can be brought up from it on another computer (“Create server” → “from backup”) — the invitation address changes if the server isn't reachable from the internet. Keep the file safe: it contains the server key. Conversations in it are encrypted.
+Сохранить резервную копию…	Save backup…
+Копия сохранена: {}	Backup saved: {}
+Удалить сервер	Delete server
+Сервер и все его группы исчезнут у всех участников. Отменить нельзя. Чтобы удалить, впишите название сервера.	The server and all its groups will disappear for all members. This cannot be undone. To delete, type the server name.
+Удалить сервер навсегда	Delete the server forever
+Сервер «{}» удалён.	Server “{}” deleted.
+Вступить на сервер по приглашению	Join a server by invitation
+вставьте приглашение	paste the invitation
+Проверить	Check
+Приглашение выглядит так: адрес#код.	An invitation looks like this: address#code.
+Сервер «{}» · администратор {} · участников {}	Server “{}” · admin {} · {} members
+Правила:	Rules:
+правил нет	no rules
+Принять правила и вступить	Accept the rules and join
+Вы на сервере «{}». Его группы — в списке выше.	You are on server “{}”. Its groups are in the list above.
+Создать сервер	Create server
+Сервер запускается на этом компьютере и сам подключается к координационному серверу — поэтому он доступен из интернета без настройки роутера. Пока компьютер выключен, сервер недоступен (сообщения дождутся в очереди у отправителя). Переписка зашифрована: ни координационный сервер, ни хозяин её не читают.	The server runs on this computer and connects to the coordination server itself — so it is reachable from the internet without router setup. While the computer is off, the server is unavailable (messages wait in the sender's queue). Conversations are encrypted: neither the coordination server nor the owner can read them.
+название сервера	server name
+Поднять из копии	Restore from backup
+копия	backup
+Сервер «{}» работает. Пригласите людей: «Пригласить на сервер» в его карточке.	Server “{}” is running. Invite people: “Invite to the server” in its card.
+из резервной копии…	from backup…
+копия сервера	server backup
+список участников общей группы	member list of the common group
+· копии коорд. сервера согласны: {n_ok}	· coordination server copies agree: {n_ok}
+Копии координационного сервера видят этот же ключ — значит, его не подменили лично для вас	Coordination server copies see the same key — so it was not substituted just for you
+Код безопасности	Safety code
+Сверьте эти цифры с собеседником при встрече или по телефону	Compare these digits with the other person in person or by phone
+ждут ключа: {n}	waiting for key: {n}
+Сообщения не уходят открытым текстом: они уйдут сами, зашифрованными, когда у собеседника появится ключ шифрования	Messages are not sent in plain text: they will go out by themselves, encrypted, when the other person has an encryption key
+⚠ Ключ {nick} сменился	⚠ {nick}'s key changed
+Это может быть подмена: кто-то выдаёт себя за {nick}. А может быть, {nick} переустановил программу или сменил устройство. Пока вы не решите, сообщения {nick} не отправляются. Встретьтесь или позвоните {nick} и сравните код безопасности.	This may be an impostor: someone pretending to be {nick}. Or {nick} reinstalled the app or changed devices. Until you decide, messages to {nick} are not sent. Meet or call {nick} and compare the safety code.
+Другой ключ показал(а): {}.	The other key was shown by: {}.
+Сверить код безопасности	Compare the safety code
+Ключ {nick} не проверен. Переписка зашифрована, но убедиться, что между вами никого нет, можно только сверив код безопасности — при встрече или по телефону. Или попросите у {nick} ссылку-ключ.	{nick}'s key is not verified. The conversation is encrypted, but you can make sure nobody is between you only by comparing the safety code — in person or by phone. Or ask {nick} for a key link.
+Сверить код	Compare code
+Напомнить через неделю	Remind me in a week
+Ключи: обмен напрямую	Keys: direct exchange
+Справочник ключей ведёт координационный сервер. Чтобы ему не нужно было доверять, обменяйтесь ссылками-ключами напрямую — через другой мессенджер, почту, флешку или на бумаге.	The key directory is kept by the coordination server. So that you don't have to trust it, exchange key links directly — via another messenger, email, a USB stick or on paper.
+Моя ссылка-ключ:	My key link:
+Копировать	Copy
+Ссылка-ключ скопирована. Отправьте её человеку сами — не через эту сеть.	Key link copied. Send it to the person yourself — not through this network.
+Вставить ссылку-ключ человека:	Paste a person's key link:
+noai-key:ник:…	noai-key:nick:…
+Запомнить ключ	Remember key
+Это не ссылка-ключ: она начинается с «noai-key:», дальше ник и 64 знака ключа.	This is not a key link: it starts with “noai-key:”, then the nick and 64 key characters.
+Это ваша собственная ссылка-ключ.	This is your own key link.
+ключ из справочника	key from the directory
+проверен лично	verified in person
+из приглашения	from an invitation
+из ссылки-ключа	from a key link
+запомнен при первом контакте	remembered at first contact
+запомненный ключ ({via})	remembered key ({via})
+новый	new
+другой ключ ({from})	another key ({from})
+ключ из списка участников группы	key from the group member list
+Код безопасности: вы и {nick}	Safety code: you and {nick}
+Ключ {nick} пока неизвестен (нет связи или человек ещё не входил).	{nick}'s key is unknown so far (no connection or the person hasn't signed in yet).
+Сейчас: {}	Now: {}
+Попросите {nick} открыть «Код безопасности» с вами и прочитать цифры вслух — при встрече или по телефону (не в этом же чате). Цифры должны совпасть полностью. Тогда между вами никто не подменил ключи.	Ask {nick} to open “Safety code” with you and read the digits aloud — in person or by phone (not in this same chat). The digits must match completely. Then nobody has substituted the keys between you.
+Источники показывают разные ключи. Совпасть может только один код — примите тот ключ, чей код совпал.	Sources show different keys. Only one code can match — accept the key whose code matched.
+Ключ {nick}: {}…	{nick}'s key: {}…
+Цифры совпали — принять этот ключ	The digits match — accept this key
+Цифры совпали — проверен лично	The digits match — verified in person
+Ключ {nick} отмечен как проверенный лично.	{nick}'s key is marked as verified in person.
+Снять отметку «проверен лично»	Remove the “verified in person” mark
+Если цифры НЕ совпали ни с одним — не принимайте ключ и ничего не отправляйте: кто-то подменяет ключи. Сообщите администратору сервера и в суд сети.	If the digits did NOT match any of them — do not accept the key and send nothing: someone is substituting keys. Tell the server admin and the network court.
+{secs} с	{secs} s
+{} мин	{} min
+{} ч	{} h
+{} дн	{} d
+ВНИМАНИЕ: узлы сети расходятся — {} (подробно: «Настройки сети» → «Узлы сети»)	WARNING: network nodes disagree — {} (details: “Network settings” → “Network nodes”)
+Узлы сети	Network nodes
+Узлы держат добровольцы, главного нет. Узлы хранят справочник ников и ключей, журнал, суды и рейтинг. Запись (ключ, публикация, голос в суде) принимается, когда её подписали 2/3 узлов, — и у всех узлов одно и то же. Если узел не отвечает, приложение само переходит на другой. Время от времени приложение спрашивает 3–5 случайных узлов и сравнивает историю записей, ключи и рейтинг.	Nodes are run by volunteers, there is no main one. Nodes keep the directory of nicks and keys, the log, courts and ratings. A record (key, post, court vote) is accepted when 2/3 of the nodes have signed it — and all nodes have the same. If a node does not answer, the app switches to another by itself. From time to time the app asks 3–5 random nodes and compares the record history, keys and ratings.
+Узлов пока нет — добавьте адрес узла в карточке «Добавить серверы» выше.	No nodes yet — add a node address in the “Add servers” card above.
+Основной узел: {} (список узлов ещё не получен).	Main node: {} (the node list has not been received yet).
+исключён: пойман на обмане	excluded: caught cheating
+испытательный срок до {}	probation until {}
+поручитель {}	voucher {}
+держит {} ◆	run by {} ◆
+держит {} (не подтверждено)	run by {} (not confirmed)
+основной	main
+⚠ ТРЕВОГА: узел видел раскол сети ({} раз) — разные записи под одним номером	⚠ ALARM: the node saw a network split ({} times) — different records under one number
+официальная сборка ✓	official build ✓
+сборка {}… (не из списка официальных)	build {}… (not in the list of official ones)
+· версия {} · работает {} · записей {}	· version {} · uptime {} · records {}
+· не отвечает	· not answering
+Сверить 3–5 случайных узлов	Compare 3–5 random nodes
+Совпадают: {} из {} опрошенных (история записей до №{}, ключи и рейтинг). Сверка: {when} назад.	Matching: {} of {} asked (record history up to No. {}, keys and ratings). Checked: {when} ago.
+Поручиться за новый узел	Vouch for a new node
+Новый узел принимают в сеть, только если за него поручился человек с правом голоса (не больше {} узлов на человека). Первые дни узел на испытательном сроке: хранит записи, но его подпись ещё не считается. Если узел поймают на обмане (две разные записи под одним номером), его исключат, а поручитель потеряет {} баллов.	A new node is accepted into the network only if a person with voting rights vouched for it (at most {} nodes per person). For the first days the node is on probation: it stores records, but its signature does not count yet. If a node is caught cheating (two different records under one number), it is excluded and the voucher loses {} points.
+ключ узла (64 знака — его покажет владелец узла)	node key (64 characters — the node owner will show it)
+Вы поручились за узел. Он войдёт в сеть сам и пройдёт испытательный срок.	You vouched for the node. It will join the network by itself and go through probation.
+Я держу узел	I run a node
+Если вы запустили узел с флагом --operator и своим ником, подтвердите это: у вас появится значок «держит узел сети». Баллов рейтинга он не даёт.	If you started a node with the --operator flag and your nick, confirm it: you will get a “runs a network node” badge. It gives no rating points.
+ключ узла (64 знака, есть в его отчёте /fed/info)	node key (64 characters, it's in its /fed/info report)
+Подтвердить	Confirm
+Готово: узел подтверждён.	Done: the node is confirmed.
+Серверы пабликов — хранят публикации ({n})	Public servers — store posts ({n})
+Заголовки публикаций есть у всех, а куски файлов — по нескольку копий на разных серверах. Приложение может проверить, что случайные куски действительно хранятся.	Everyone has the post headers, and file chunks are kept in several copies on different servers. The app can check that random chunks are really stored.
+Обновить и проверить хранение	Refresh and check storage
+Серверов пабликов пока нет: публикации хранят узлы.	No public servers yet: nodes store the posts.
+«{name}» {url} — публикаций {}, кусков {} из {} (копий на кусок {}), место {} КБ из {} МБ{}	“{name}” {url} — posts {}, chunks {} of {} (copies per chunk {}), space {} KB of {} MB{}
+, заблокированы за подделки: {}	, blocked for forgeries: {}
+«{name}» {url} — не отвечает: {e}	“{name}” {url} — not answering: {e}
+   проверка хранения: {}	   storage check: {}
+   проверка хранения: случайные куски на месте ({ok} из {n})	   storage check: random chunks are in place ({ok} of {n})
+   ⚠ проверка хранения: на месте {ok} из {n}. {}	   ⚠ storage check: in place {ok} of {n}. {}
+Копия на моих серверах:	Copy on my servers:
+Основная копия — на серверах пабликов. Запасная — на ваших серверах, которые вы отметите (если хозяин сервера не запретил).	The main copy is on public servers. A spare one is on your servers that you tick (unless the server owner forbade it).
+◆ держит узел сети	◆ runs a network node
+{nick} держит узел: {}. Это помощь сети; баллов рейтинга не даёт.	{nick} runs a node: {}. This helps the network; it gives no rating points.
+не отвечает как узел сети ({e})	does not answer as a network node ({e})
+набор серверов	server set
+все файлы	all files
+Не понял, что это. Узел — адрес вида http://…:7000; приглашение — адрес#код; набор — файл или строка noai-set:…	Didn't understand what this is. A node is an address like http://…:7000; an invitation is address#code; a set is a file or a noai-set:… line
+приглашение выглядит так: адрес#код	an invitation looks like this: address#code
+адрес узла, приглашение или ссылка набора	node address, invitation or set link
+Добавить	Add
+Открыть набор серверов…	Open server set…
+Файл, который вам прислал друг: в нём адреса узлов и приглашения на серверы	A file your friend sent you: it has node addresses and invitations to servers
+Не открылся файл: {e}	The file did not open: {e}
+узел	node
+● отвечает, записей {k}	● answering, records {k}
+сервер	server
+администратор {} · участников {}	admin {} · {} members
+Правил сервера пока нет.	No server rules yet.
+Правила: {}	Rules: {}
+приглашение	invitation
+Подключено	Connected
+Не вышло	Failed
+Строка	Line
+Никаких личных данных: только ник.	No personal data: only a nick.
+Ник	Nick
+как вас будут видеть	how others will see you
+Серверы — по желанию	Servers — optional
+Узел сети — для ленты, поиска людей, судов и рейтинга. Лок. сервер — для переписки с близкими (попасть на него можно только по приглашению). Можно добавить сразу несколько или открыть файл «набор серверов», который прислал друг. Можно и вовсе без серверов: приложение будет пустым, а серверы вы добавите потом в «Настройках сети».	A network node — for the feed, finding people, courts and ratings. A local server — for conversations with people close to you (you can get onto it only by invitation). You can add several at once or open a “server set” file a friend sent you. You can even go without servers: the app will be empty, and you'll add servers later in “Network settings”.
+На этом устройстве создаётся пара ключей. Секретный ключ никуда не отправляется: ник = ваш ключ.	A key pair is created on this device. The secret key is never sent anywhere: nick = your key.
+Войти	Sign in
+Принять правила серверов и войти	Accept the servers' rules and sign in
+Создать свой сервер на этом компьютере	Create my own server on this computer
+Свой сервер	Own server
+Сервер запустится на этом компьютере, вы станете его администратором и сможете приглашать людей. Ему нужен узел сети: впишите адрес узла (или откройте набор серверов) — иначе будет использован узел этого компьютера.	The server will start on this computer, you'll be its admin and can invite people. It needs a network node: enter a node address (or open a server set) — otherwise this computer's node will be used.
+название сервера, например: семья	server name, for example: family
+Доступен из интернета (через узел сети)	Reachable from the internet (via a network node)
+Создать сервер и войти	Create server and sign in
+Впишите ник.	Enter a nick.
+занят	taken
+Назад: войти по нику	Back: sign in with a nick
+Ник: от 1 до 32 знаков, без / \\ # @ ~ : |	Nick: 1 to 32 characters, without / \\ # @ ~ : |
+Ник «{nick}» уже занят в сети — выберите другой.	The nick “{nick}” is already taken in the network — choose another.
+Не удалось вступить ни на один сервер: {}	Could not join any server: {}
+Не на все серверы удалось вступить: {}	Could not join all servers: {}
+Пока пусто	Empty for now
+Вы вошли без серверов. Чтобы появились лента, люди и переписка, добавьте узел сети или лок. сервер —	You signed in without servers. For the feed, people and conversations to appear, add a network node or a local server —
+адрес, приглашение или файл «набор серверов» от друга.	an address, an invitation or a “server set” file from a friend.
+ваш ник в этой сети уже занят другим человеком: {e}	your nick in this network is already taken by another person: {e}
+узлов: {}	nodes: {}
+Подключено: {}. Не вышло: {}	Connected: {}. Failed: {}
+Подключено: {}.	Connected: {}.
+Нечего подключать: в списке нет отвечающих узлов и проверенных приглашений.	Nothing to connect: the list has no answering nodes or checked invitations.
+Добавить серверы	Add servers
+Адрес узла сети, приглашение на лок. сервер или набор серверов (файл или строка noai-set:…, которую прислал друг). Можно сразу несколько.	A network node address, an invitation to a local server or a server set (a file or a noai-set:… line a friend sent you). You can add several at once.
+Подключить	Connect
+Принять правила и подключить	Accept the rules and connect
+Поделиться набором серверов	Share a server set
+Соберите файл или строку с вашими узлами и приглашениями на ваши серверы — друг откроет их при входе и сразу окажется там же, где вы. Приглашения создаются новые (нужно право приглашать).	Make a file or a line with your nodes and invitations to your servers — a friend opens them at sign-in and ends up where you are. New invitations are created (you need the right to invite).
+Сервер {n} — приглашение	Server {n} — invitation
+Приглашение на сколько человек:	Invitation for how many people:
+Собрать набор	Build the set
+Узлов: {}, приглашений: {}	Nodes: {}, invitations: {}
+Скопировать строку	Copy the line
+Строка набора скопирована — отправьте её другу.	Set line copied — send it to your friend.
+Сохранить файлом…	Save as file…
+набор-серверов.txt	server-set.txt
+Сохранено: {}	Saved: {}
+приглашение на «{name}» не создано ({})	invitation to “{name}” not created ({})
+Не получилось: 	Failed: 
+Не вышло: {}. Приглашать может администратор или участник с правом приглашать.	Failed: {}. The admin or a member with the right to invite can invite.
+Набор пуст. {}	The set is empty. {}
+не могу создать папку данных	cannot create the data folder
+копия:{name}	copy:{name}
+журнал основного сервера нарушает правила: {e}	the main server's log breaks the rules: {e}
+журнал основного сервера не прошёл проверку: {e}	the main server's log failed the check: {e}
+ТРЕВОГА: {}	ALARM: {}
+ключ подписи {nick} на основном сервере сменился	{nick}'s signing key on the main server changed
+Копия координационного сервера {of} работает: {url}  (данные: {})	Coordination server copy of {of} is running: {url}  (data: {})
+это копия координационного сервера: только чтение. Писать — на основной.	this is a copy of the coordination server: read only. Write to the main one.
+запрос устарел — проверьте часы на устройстве	the request is outdated — check the clock on your device
+сервер получателя «{}» недоступен — сообщение в очереди, дошлём, когда он появится	the recipient's server “{}” is unavailable — the message is queued, we'll deliver it when the server comes back
+узел-связка не ответил вовремя	the network node did not answer in time
+дослано сообщение для «{}» (ждало {} с)	delivered a message for “{}” (waited {} s)
+сервер получателя «{}» отказал: {e} — сообщение снято с очереди	the recipient's server “{}” refused: {e} — the message was removed from the queue
+сообщение для «{}» не доставлено за 30 дней — снято с очереди	the message for “{}” was not delivered in 30 days — removed from the queue
+всей группы	the whole group
+{from} для {to}: {}	{from} to {to}: {}
+группа заполнена: мягкий предел {lim} человек. Участники могут поднять его голосованием	the group is full: soft limit of {lim} people. Members can raise it by voting
+узел-связка отказал: {e}	the network node refused: {e}
+вступление	joining
+управлять приложениями могут только администраторы группы	only group admins can manage apps
+владелец сервера запретил сторонние приложения на этом сервере	the server owner has banned third-party apps on this server
+владелец сервера не разрешает давать приложениям такое право	the server owner does not allow giving apps this permission
+на этом сервере не больше {} МБ места и {} МБ трафика в день на приложение	this server allows at most {} MB of space and {} MB of traffic per day per app
+на этом сервере не больше {} приложений в группе	this server allows at most {} apps per group
+название приложения: от 1 до 40 знаков	app name: 1 to 40 characters
+плохие ключи приложения	bad app keys
+такое приложение уже есть	such an app already exists
+{} подключил(а) приложение «{name}»: {}	{} connected the app “{name}”: {}
+нет такого приложения	no such app
+страница больше 5 МБ	the page is larger than 5 MB
+имя страницы: латиница, цифры, «-», «_»	page name: Latin letters, digits, “-”, “_”
+{} убрал(а) страницу «{pname}» приложения «{name}»	{} removed page “{pname}” of the app “{name}”
+не больше 10 страниц у приложения	at most 10 pages per app
+{} выложил(а) страницу «{pname}» приложения «{name}» ({} КБ, хеш {})	{} uploaded page “{pname}” of the app “{name}” ({} KB, hash {})
+подпись ключа: от 1 до 40 знаков	key label: 1 to 40 characters
+плохой ключ	bad key
+{} выдал(а) ключ «{label}» для приложения «{name}»{}	{} issued key “{label}” for the app “{name}”{}
+ (видит всё)	 (sees everything)
+{} забрал(а) ключ «{}» у приложения «{name}»	{} revoked key “{}” from the app “{name}”
+{} изменил(а) права приложения «{name}»: {}	{} changed the permissions of the app “{name}”: {}
+{} отключил(а) приложение «{name}»	{} disabled the app “{name}”
+{} снова включил(а) приложение «{name}»	{} re-enabled the app “{name}”
+{} удалил(а) приложение «{name}» и его данные	{} deleted the app “{name}” and its data
+нет такого участника	no such member
+{} сделал(а) {} администратором группы	{} made {} a group admin
+неизвестное действие	unknown action
+приложение	app
+нет такого приложения в этой группе (неверный ключ)	no such app in this group (wrong key)
+личный ключ годится только для обмена данными	a personal key is only for data exchange
+приложение отключено администратором группы	the app was disabled by the group admin
+дневной лимит трафика приложения исчерпан	the app's daily traffic limit is used up
+запись: от 1 байта до 20 МБ	record: from 1 byte to 20 MB
+место приложения в этой группе закончилось	the app's space in this group is used up
+слишком длинные to/kind/name	to/kind/name are too long
+не записалось	not recorded
+нет данных	no data
+эта запись не для вас	this record is not for you
+нет такой записи	no such record
+текст: от 1 до 4000 знаков	text: 1 to 4000 characters
+запись канала: от 1 байта до 1 МБ	channel record: from 1 byte to 1 MB
+у приложения нет такого права в этой группе (или владелец сервера его запретил)	the app has no such permission in this group (or the server owner forbade it)
+нет такого адреса API	no such API address
+вы не участник этой группы	you are not a member of this group
+сервер:{name}	server:{name}
+создание	creation
+создана группа {name}	group {name} created
+автор не подтверждён справочником	the author is not confirmed by the directory
+между группами — только личные сообщения	between groups — only private messages
+неверное значение «где хранить»	wrong “where to store” value
+этот ник уже есть в группе	this nick is already in the group
+в группы этого сервера входят его участники — сначала попросите приглашение на сервер	the groups of this server are for its members — first ask for an invitation to the server
+неверный код приглашения	wrong invitation code
+вступил(а) в группу	joined the group
+не все куски файла загружены	not all file chunks are uploaded
+получатель «{to}» не найден: {e}	recipient “{to}” not found: {e}
+группа «{}» не приняла: {e}	group “{}” did not accept it: {e}
+только личные сообщения	only private messages
+можно хранить только свою переписку	you can store only your own conversation
+этот участник не хранит переписку на сервере	this member does not store conversations on the server
+нет такой страницы	no such page
+страницы нет	no page
+приложение отключено	the app is disabled
+нет такого приложения со страницей в этой группе	no such app with a page in this group
+голосуют только участники группы	only group members vote
+предел: от 2 до 100000	limit: from 2 to 100000
+{} голосует за предел {}; предел группы теперь {after}	{} votes for a limit of {}; the group limit is now {after}
+{} голосует за предел {}	{} votes for a limit of {}
+предел	limit
+описание и фото группы меняют только администраторы группы	only group admins change the group description and photo
+описание — до 1000 знаков	description — up to 1000 characters
+фото группы — картинка до 10 МБ	group photo — an image up to 10 MB
+история для новичков: all, 30d, authors или none	history for newcomers: all, 30d, authors or none
+описание	description
+{} изменил(а) описание{} группы	{} changed the description{} of the group
+ и фото	 and photo
+плохой хеш	bad hash
+файл закрыт решением суда	the file is closed by a court decision
+нет куска	no chunk
+ник:{n}	nick:{n}
+адрес:{}	address:{}
+слишком много загрузок за час — попробуйте позже	too many uploads per hour — try later
+хеш куска не совпал	chunk hash does not match
+права	permissions
+удаление участника	member removal
+правила сервера	server rules
+удаление группы	group deletion
+выход из группы	leaving a group
+резервная копия	backup
+правила хранения	storage rules
+правила приложений	app rules
+без прав	no permissions
+{author} (администратор) — владелец сервера	{author} (admin) — server owner
+{nick} — новый администратор сервера ({why})	{nick} — new server admin ({why})
+постоянное приглашение администратора	admin's permanent invitation
+этот ник уже есть на сервере	this nick is already on the server
+этот код приглашения устарел — попросите личное приглашение у участника сервера	this invitation code is outdated — ask a server member for a personal invitation
+неверное или уже использованное приглашение	wrong or already used invitation
+вступил(а) на сервер	joined the server
+вступил(а) на сервер по приглашению {by}	joined the server by invitation from {by}
+{e} (сервера)	{e} (server)
+нет права: {what}	no permission: {what}
+приглашать	invite
+{me} создал(а) приглашение{} на {uses} чел.	{me} created an invitation{} for {uses} people
+{me} сменил(а) постоянное приглашение — старое больше не действует	{me} changed the permanent invitation — the old one no longer works
+нет такого приглашения	no such invitation
+{me} отозвал(а) приглашение {c}…	{me} revoked invitation {c}…
+менять права (только администратор)	change permissions (admin only)
+у администратора все права	the admin has all permissions
+{me}: права {nick} — {}	{me}: {nick}'s permissions — {}
+менять права новичков (только администратор)	change newcomers' permissions (admin only)
+{me}: права новичков — {}	{me}: newcomers' permissions — {}
+удалять участников	remove members
+администратора удалить нельзя — сначала передайте роль	the admin cannot be removed — hand over the role first
+{me} удалил(а) {nick} с сервера	{me} removed {nick} from the server
+передавать роль администратора	hand over the admin role
+передать можно другому участнику сервера	it can be handed to another server member
+{me} передал(а) роль	{me} handed over the role
+менять правила (только администратор)	change rules (admin only)
+{me} изменил(а) правила сервера	{me} changed the server rules
+нет такой группы	no such group
+{me} вышел(ла) из группы	{me} left the group
+удалять эту группу	delete this group
+{me} удалил(а) группу «{name}»	{me} deleted group “{name}”
+администратор на связи — голосовать за нового пока нельзя	the admin is online — you can't vote for a new one yet
+выберите другого участника сервера	choose another server member
+{me} голосует за {nick} новым администратором ({got} из {voters})	{me} votes for {nick} as the new admin ({got} of {voters})
+администратор {admin} долго не появлялся, большинство участников проголосовало	admin {admin} hasn't appeared for a long time, most members voted
+делать резервную копию (только администратор)	make a backup (admin only)
+{me} сделал(а) резервную копию сервера	{me} made a server backup
+удалить сервер (только администратор)	delete the server (admin only)
+для удаления повторите название сервера точно	to delete, repeat the server name exactly
+личное сообщение внутри сервера не доставлено: {e}	a private message inside the server was not delivered: {e}
+нет такой группы на этом сервере	no such group on this server
+правила хранения задаёт только владелец сервера	storage rules are set only by the server owner
+владелец сервера: люди сами выбирают, где хранить личную переписку	server owner: people choose themselves where to store private conversations
+владелец сервера: личная переписка его людей всегда хранится на этом сервере	server owner: private conversations of its people are always stored on this server
+{s}; копии публикаций людей сервера {}	{s}; copies of posts by server people {}
+здесь не хранятся	are not stored here
+хранятся здесь, если автор не выбрал иначе	are stored here unless the author chose otherwise
+правила для приложений задаёт только владелец сервера	app rules are set only by the server owner
+владелец сервера: приложения разрешены, до {} в группе, до {} МБ места и {} МБ трафика в день; права: {}	server owner: apps allowed, up to {} per group, up to {} MB of space and {} MB of traffic per day; permissions: {}
+владелец сервера запретил сторонние приложения	the server owner banned third-party apps
+создавать группы на этом сервере могут участники с таким правом (его даёт администратор)	members with this permission can create groups on this server (the admin grants it)
+такая группа на этом сервере уже есть	such a group already exists on this server
+{} создал(а) группу «{name}»	{} created group “{name}”
+отзыв	withdrawal
+моя-группа	my-group
+Сервер доступен из интернета через координационный сервер: {r}	The server is reachable from the internet via the coordination server: {r}
+группа «{n}»: узел-связка недоступен ({err})	group “{n}”: network node unavailable ({err})
+Связь с узлом-связкой {hub} есть.	Connected to the network node {hub}.
+Узел-связка {hub} недоступен ({e}). Внутри группы всё работает, между группами — нет.	The network node {hub} is unavailable ({e}). Everything works inside the group, but not between groups.
+ТРЕВОГА свидетеля: {}	WITNESS ALARM: {}
+Сервер группы «{name}» работает: {}	Group server “{name}” is running: {}
+Код приглашения: {invite}	Invitation code: {invite}
+Ещё группа на этом сервере: «{}» — {}	Another group on this server: “{}” — {}
+Сервер удалён администратором.	The server was deleted by the admin.
+Не могу прочитать резервную копию {file}	Cannot read the backup {file}
+Папка {} уже занята сервером — копия не разворачивается.	Folder {} is already used by a server — the backup is not unpacked.
+пропускаю подозрительный путь в копии: {rel}	skipping a suspicious path in the backup: {rel}
+Сервер «{}» поднят из резервной копии ({} файлов).	Server “{}” restored from backup ({} files).
+ВНИМАНИЕ: {e}	WARNING: {e}
+срок	deadline
+истёк срок голосования	voting time expired
+ (срок истёк, голосов: {} из {})	 (time expired, votes: {} of {})
+ [голоса раскрыты: за {yes}, против {}]	 [votes revealed: for {yes}, against {}]
+апелляция удовлетворена: решение по делу {} отменено	appeal granted: the decision in case {} is overturned
+{} принят(а): +{FIRST_POINTS} баллов, право голоса от {}	{} admitted: +{FIRST_POINTS} points, voting right from {}
+{}: суд отказал, нужны новые поручители	{}: the court refused, new vouchers are needed
+{} виновен(а) в использовании ИИ: −{PENALTY}{}	{} is guilty of using AI: −{PENALTY}{}
+; поручители ({v}) −{VOUCHER_PENALTY}	; vouchers ({v}) −{VOUCHER_PENALTY}
+{}: вина не доказана — обвинения сняты	{}: guilt not proven — charges dropped
+файл «{}» ({}…) признан заражённым, у {} −{PENALTY}. Приложения будут предупреждать и не дадут его скачать	file “{}” ({}…) found infected, {} −{PENALTY}. Apps will warn and won't let it be downloaded
+{} виновен(а): материалы сексуального насилия над детьми, −{PENALTY}. Файл ({}…) и публикация стёрты со всех серверов и больше не принимаются	{} is guilty: child sexual abuse material, −{PENALTY}. The file ({}…) and the post are erased from all servers and no longer accepted
+{} виновен(а): {}, −{PENALTY}. Публикация помечена решением суда	{} is guilty: {}, −{PENALTY}. The post is marked by the court decision
+{}: {} не доказано — обвинения сняты	{}: {} not proven — charges dropped
+апелляция отклонена: решение по делу {} остаётся	appeal rejected: the decision in case {} stands
+дело {}: {what}{how}	case {}: {what}{how}
+. {a} может подать апелляцию с {} до {}	. {a} can appeal from {} to {}
+решение	decision
+стёрто	erased
+по решению суда стёрто публикаций: {}	posts erased by court decision: {}
+имя группы уже занято другим сервером	the group name is already taken by another server
+ник «{}» уже занят в сети	the nick “{}” is already taken in the network
+ник «{}»: нет подписи самого человека под регистрацией (обновите приложение)	nick “{}”: no signature of the person under the registration (update the app)
+ник	nick
+{} зарегистрирован в группе {}	{} registered in group {}
+{} — основатель сети (право голоса, {} баллов)	{} — network founder (voting right, {} points)
+нет подписи под регистрацией ника	no signature under the nick registration
+ник «{nick}» уже занят в сети	the nick “{nick}” is already taken in the network
+{nick} зарегистрирован(а) (пока без сервера группы)	{nick} registered (no group server yet)
+{nick} — основатель сети (право голоса, {} баллов)	{nick} — network founder (voting right, {} points)
+нет такого ника	no such nick
+переехать может только владелец ника (тот же ключ)	only the nick owner (same key) can move
+сначала вступите в эту группу по приглашению	first join this group by invitation
+{}: домашний сервер — группа {} (выбор самого человека)	{}: home server — group {} (the person's own choice)
+{} переехал(а) из группы {} в группу {} (ник и ключ прежние)	{} moved from group {} to group {} (same nick and key)
+переезд	move
+неизвестная роль	unknown role
+плохой адрес	bad address
+сервер пабликов	public server
+копия координационного сервера	coordination server copy
+лок. сервер	local server
+такого ника нет	no such nick
+автор не зарегистрирован в сети	the author is not registered in the network
+публикация должна быть подтверждена как созданная без ИИ	the post must be confirmed as made without AI
+нужно название	a title is needed
+автор отозвал эту публикацию	the author withdrew this post
+это закрыто решением суда и не принимается	this is closed by a court decision and not accepted
+Обычный поиск: совпадение слов, потом время.	Standard search: word matches, then time.
+нет такого алгоритма	no such algorithm
+Узел сейчас занят чужими алгоритмами — для «{}» показан обычный поиск.	The node is busy with other algorithms right now — standard search shown for “{}”.
+Алгоритм «{}» от {}: {} мс.	Algorithm “{}” by {}: {} ms.
+Алгоритм «{}» {e} — показан обычный поиск.	Algorithm “{}” {e} — standard search shown.
+проверка алгоритма — только с подписью (обновите приложение)	algorithm check — only with a signature (update the app)
+поиск:{}	search:{}
+не чаще 60 проверок в час	at most 60 checks per hour
+узел сейчас занят — попробуйте через несколько секунд	the node is busy right now — try in a few seconds
+Уложился в лимиты: {} мс, найдено {}.	Within limits: {} ms, found {}.
+нет такой публикации	no such post
+отозвать публикацию может только её автор	only the author can withdraw a post
+{} отозвал(а) свою публикацию «{}»	{} withdrew their post “{}”
+такой реакции нет	no such reaction
+комментарий: от 1 до 2000 знаков	comment: 1 to 2000 characters
+комментарий	comment
+{} прокомментировал(а) «{title}»	{} commented on “{title}”
+нет такого комментария	no such comment
+удалить комментарий может только его автор	only its author can delete a comment
+комментарий удалён	comment deleted
+{} удалил(а) свой комментарий	{} deleted their comment
+алгоритм не принят: {e}. Если он нужен, но не укладывается в лимиты, его может одобрить сообщество (это будет позже).	algorithm not accepted: {e}. If it is needed but doesn't fit the limits, the community can approve it (later).
+алгоритм поиска	search algorithm
+{} опубликовал(а) алгоритм поиска «{}» (проверка: {ops} операций)	{} published the search algorithm “{}” (check: {ops} operations)
+HTML и CSS профиля — не больше 256 КБ	profile HTML and CSS — at most 256 KB
+профиль	profile
+{} обновил(а) профиль	{} updated their profile
+ключ шифрования	encryption key
+{}: ключ шифрования {}	{}: encryption key {}
+загрузка куска — только с подписью зарегистрированного ника (обновите приложение)	chunk upload — only with the signature of a registered nick (update the app)
+{} считает, что «{}» ({}) сделано с ИИ: {}	{} thinks “{}” ({}) was made with AI: {}
+жалоба-ИИ	AI report
+сервер:	server:
+свидетелем может быть только сервер группы	only a group server can be a witness
+нет такого сервера группы	no such group server
+{a} ручается за {newcomer}	{a} vouches for {newcomer}
+{a} просит суд о первых баллах	{a} asks the court for first points
+{a} обвиняет {subject} в использовании ИИ: {reason}	{a} accuses {subject} of using AI: {reason}
+судья {a} по делу {}: {}	judge {a} in case {}: {}
+ (файл {}…)	 (file {}…)
+ (файл «{file_name}», {}…)	 (file “{file_name}”, {}…)
+{a} обвиняет {subject}: {}{f}: {reason}	{a} accuses {subject}: {}{f}: {reason}
+{a} подаёт апелляцию по делу {}: {reason}	{a} appeals case {}: {reason}
+{a} зовёт защитника по делу {}: {nick}	{a} calls a defender in case {}: {nick}
+дело {}: {a}, {what}{to}: {short}{}	case {}: {a}, {what}{to}: {short}{}
+судья {a} подал(а) запечатанный голос по делу {}	judge {a} cast a sealed vote in case {}
+судья {a} раскрыл(а) голос по делу {}: {}. Мотивировка: {reason}	judge {a} revealed their vote in case {}: {}. Reasoning: {reason}
+гражданское	civic
+дело {}: судей выберет случайное число маячка drand (раунд {}, выйдет через ~{} с) из {} кандидатов — его не знает заранее никто	case {}: judges will be chosen by a drand beacon random number (round {}, out in ~{} s) from {} candidates — nobody knows it in advance
+дело {}: судьи {} — выбраны по хешу записи #{} из {} кандидатов	case {}: judges {} — chosen by the hash of record #{} from {} candidates
+ (новый состав: без прежних судей и сторон)	 (new panel: without the previous judges and parties)
+; разбирательство до {}, совещание до {}, раскрытие голосов до {}	; hearing until {}, deliberation until {}, revealing votes until {}
+; срок голосования до {}	; voting until {}
+судьи	judges
+сеть только запускается: новые узлы принимаются, когда у основателей появится право голоса и один из них поручится за узел	the network is just starting: new nodes are accepted once founders have voting rights and one of them vouches for the node
+за новый узел должен поручиться человек с правом голоса (в приложении: «Настройки сети» → «Узлы сети» → «Поручиться за новый узел»)	a person with voting rights must vouch for a new node (in the app: “Network settings” → “Network nodes” → “Vouch for a new node”)
+плохой адрес узла	bad node address
+этот узел пойман на обмане и исключён из сети	this node was caught cheating and excluded from the network
+, держит {}	, run by {}
+первый узел сети	the first network node
+, поручитель {voucher}	, voucher {voucher}
+, испытательный срок до {}	, probation until {}
+новый узел сети{v}{p}	new network node{v}{p}
+узел сети	network node
+{what}: {} (ключ {}){who}	{what}: {} (key {}){who}
+правила сети уже записаны при её запуске; поменять их можно только новым запуском сети	network rules were already recorded at its start; they can be changed only by restarting the network
+правила сети может записать только первый узел	only the first node can record network rules
+правила	rules
+сроки суда: {}голосование {}, апелляция не раньше чем через {} и не позже чем через {} после решения	court deadlines: {}voting {}, appeal no earlier than {} and no later than {} after the decision
+разбирательство {}, совещание и тайное 	hearing {}, deliberation and secret 
+{s}; раскрытие голосов {}	{s}; revealing votes {}
+поручиться за узел может только человек с правом голоса	only a person with voting rights can vouch for a node
+ключ узла — 64 знака	node key — 64 characters
+за этот узел уже поручился {old}	{old} has already vouched for this node
+один человек может поручиться не больше чем за {} узла	one person can vouch for at most {} nodes
+копию координационного сервера	a coordination server copy
+{} ручается за {what} {}	{} vouches for {what} {}
+доказательство не сходится	the proof does not add up
+нет такого узла	no such node
+узел {url} пойман на обмане: подписал две разные записи под №{} — исключён из сети{}	node {url} caught cheating: signed two different records under No. {} — excluded from the network{}
+; поручитель {voucher} −{}	; voucher {voucher} −{}
+узел-обман	cheating node
+маячок недоступен, но ещё рано выбирать судей запасным путём	the beacon is unavailable, but it's too early to choose judges the fallback way
+маячок недоступен {} — судьи по хешу дела	beacon unavailable {} — judges by the case hash
+маячок drand, раунд {}: {}…	drand beacon, round {}: {}…
+маячок	beacon
+дело {}: судьи {} — выбраны по случайному числу маячка (раунд {}) из {} кандидатов	case {}: judges {} — chosen by the beacon random number (round {}) from {} candidates
+узел назвал другого хозяина (флаг --operator при запуске узла)	the node named another owner (the --operator flag when starting the node)
+{} подтвердил(а): держит узел {url}	{} confirmed: runs node {url}
+нет такой служебной записи	no such service record
+повтор уже записанного действия	repeat of an already recorded action
+подпись действия устарела или из будущего: проверьте часы на устройстве	the action's signature is outdated or from the future: check the clock on your device
+слишком много новых ников на этом узле — попробуйте через минуту	too many new nicks on this node — try in a minute
+не все куски вложений загружены	not all attachment chunks are uploaded
+аватар не загружен	avatar not uploaded
+нет файла	no file
+узел-связка	network node
+не могу создать папку кусков	cannot create the chunks folder
+Внимание: правила сети уже записаны при её запуске — новые флаги сроков/основателей/маячка не применяются.	Note: network rules were already recorded at its start — new deadline/founder/beacon flags are not applied.
+Ключ узла (для поручительства): {}	Node key (for vouching): {}
+Узел получил состояние сети от {j} и сверил его с узлами. Ждёт, пока сеть его примет…	The node got the network state from {j} and checked it with the nodes. Waiting for the network to accept it…
+не удалось войти в сеть через {j}: {e}. Повтор через 5 с.	could not join the network via {j}: {e}. Retrying in 5 s.
+правила сети не записаны: {}	network rules not recorded: {}
+Узел-связка работает: {url}  (данные: {})	Network node is running: {url}  (data: {})
+сосед {url} заблокирован: {why}	neighbor {url} blocked: {why}
+паблики	public
+паблики:{name}	public:{name}
+Сервер пабликов «{name}» работает: {url}  (копий куска: {copies}, место: {} МБ)	Public server “{name}” is running: {url}  (chunk copies: {copies}, space: {} MB)
+{u} (не отвечает)	{u} (not answering)
+кусок сейчас не найден ни у одного соседа	the chunk is not found at any neighbor right now
+прислал не ту публикацию	sent the wrong post
+подделанная подпись: {e}	forged signature: {e}
+прислал битый кусок файла	sent a broken file chunk
+неизвестная роль «{r}». Роли: coord, coord-copy, public, groups	unknown role “{r}”. Roles: coord, coord-copy, public, groups
+мой-сервер	my-server
+Сервер «{name}». Роли:	Server “{name}”. Roles:
+координационный	coordination
+копия координационного	coordination copy
+лок. сервер групп	local group server
+не запустилось {}: {e}	did not start {}: {e}
+Остановить: закрыть это окно (или Ctrl+C).	To stop: close this window (or Ctrl+C).
+роль {role} остановилась: {s:?}	role {role} stopped: {s:?}
+Кружочек: до 60 секунд	Video circle: up to 60 seconds
+Начать запись	Start recording
+Сфотографировать	Take a photo
+использование: viewer --html F | --media F --kind video|circle|audio|image | --record photo|circle --out F	usage: viewer --html F | --media F --kind video|circle|audio|image | --record photo|circle --out F
+не могу открыть окно	cannot open the window
+нет WebView2	no WebView2
+нет webkit	no webkit
+запись {i}: нарушен порядок	record {i}: order broken
+запись {i}: разорвана цепочка	record {i}: chain broken
+запись {i}: данные не совпадают с хешем	record {i}: data does not match the hash
+запись {i}: содержимое изменено	record {i}: contents changed
+запись {i}: нет верной подписи узла	record {i}: no valid node signature
+ВНИМАНИЕ: журнал {} повреждён: {e}	WARNING: log {} is damaged: {e}
+Всё	All
+Голосовые	Voice
+Кружочки	Circles
+Музыка	Music
+Формы	Forms
+вчера	yesterday
+заражённый файл (вирус)	infected file (virus)
+файл помечается заражённым: приложения предупреждают и не дают скачать	the file is marked infected: apps warn and don't let it be downloaded
+торговля наркотиками и запрещённым	drug trafficking and illegal goods
+публикация помечается решением суда и скрывается за предупреждением	the post is marked by the court decision and hidden behind a warning
+угрозы и призывы к насилию	threats and calls to violence
+сексуальное насилие над детьми	child sexual abuse
+файл и публикация стираются со всех серверов и больше нигде не принимаются	the file and the post are erased from all servers and accepted nowhere again
+использование ИИ	use of AI
+нарушение	violation
+доказательство	evidence
+возражение	objection
+показания	testimony
+вопрос судьи	judge's question
+ответ	answer
+последнее слово	last word
+защитник	defender
+поручитель	voucher
+ключ автора не совпадает со справочником	the author's key does not match the directory
+поручиться может только тот, у кого есть право голоса	only someone with voting rights can vouch
+за себя поручиться нельзя	you cannot vouch for yourself
+этот человек уже принят	this person is already admitted
+вы уже поручились	you have already vouched
+суд по этому человеку уже идёт	a case about this person is already going on
+вы уже приняты	you are already admitted
+нужно поручителей: {MIN_VOUCHERS}	vouchers needed: {MIN_VOUCHERS}
+ваш суд уже идёт	your case is already going on
+нет судей: нужны люди с правом голоса, которые не поручались за вас	no judges: people with voting rights who did not vouch for you are needed
+опишите, почему вы считаете, что здесь ИИ	describe why you think this is AI
+обвинение может подать только тот, у кого есть право голоса	only someone with voting rights can file an accusation
+нельзя обвинить себя	you cannot accuse yourself
+дело против этого человека уже идёт	a case against this person is already going on
+нет такой категории	no such category
+опишите нарушение	describe the violation
+укажите публикацию	specify the post
+укажите файл	specify the file
+по этому уже есть решение суда	there is already a court decision on this
+такое дело уже идёт	such a case is already going on
+у вас уже идёт дело этой категории: одновременно можно вести не больше {MAX_OPEN_CSAM}. Если обвинение отклонят, вы потеряете {FALSE_CSAM_PENALTY} баллов	you already have a case of this category: at most {MAX_OPEN_CSAM} at a time. If the accusation is rejected, you will lose {FALSE_CSAM_PENALTY} points
+нет такого дела	no such case
+дело уже решено	the case is already decided
+вы не судья по этому делу	you are not a judge in this case
+в этом деле голосование тайное: голос подаётся запечатанным	voting in this case is secret: the vote is cast sealed
+вы уже вынесли решение	you have already decided
+защитника зовёт сам обвиняемый (или новичок)	the defender is called by the accused (or the newcomer)
+защитника можно позвать только во время разбирательства	a defender can be called only during the hearing
+защищать себя вы и так можете	you can defend yourself anyway
+судья или обвинитель не может быть защитником	a judge or the accuser cannot be the defender
+разбирательство уже закончилось: судьи совещаются	the hearing is over: the judges are deliberating
+в этом деле файлы прикладывать нельзя: судьи материал не видят	files cannot be attached in this case: the judges do not see the material
+пустое выступление	empty speech
+слишком длинно: не больше {MAX_NOTE_LEN} символов	too long: at most {MAX_NOTE_LEN} characters
+вы уже выступили слишком много раз в этом деле	you have spoken too many times in this case
+нет такого выступления	no such speech
+выступают стороны, защитник и судьи; остальные могут дать показания	the parties, defender and judges speak; others can testify
+доказательства представляют стороны	evidence is presented by the parties
+показания дают те, кто не участвует в деле	testimony is given by those not taking part in the case
+показания дают люди с правом голоса	testimony is given by people with voting rights
+нельзя возразить самому себе	you cannot object to yourself
+вопросы задают судьи	judges ask questions
+вопрос можно задать участнику дела или тому, кто давал показания	a question can be asked of a party to the case or someone who testified
+вопрос задаётся сторонам, а не судьям	questions are asked of the parties, not the judges
+отвечать можно только на заданный вам вопрос	you can only answer a question asked of you
+вы уже ответили на этот вопрос	you have already answered this question
+последнее слово — за обвиняемым	the last word belongs to the accused
+сначала ответьте на вопросы судей	first answer the judges' questions
+неизвестный вид выступления	unknown kind of speech
+голосовать можно после разбирательства	you can vote after the hearing
+совещание закончилось	deliberation is over
+вы уже подали голос	you have already voted
+плохой запечатанный голос	bad sealed vote
+вы не подавали запечатанный голос	you did not cast a sealed vote
+голоса раскрываются после совещания	votes are revealed after deliberation
+голос уже раскрыт	the vote is already revealed
+нужна мотивировка: почему вы так решили	reasoning is needed: why you decided so
+раскрытый голос не совпадает с запечатанным	the revealed vote does not match the sealed one
+опишите, почему решение надо пересмотреть	describe why the decision should be reviewed
+решение по апелляции окончательное	the appeal decision is final
+дело ещё не решено	the case is not decided yet
+апелляция по этому делу уже была	there has already been an appeal in this case
+апелляцию может подать только тот, против кого решено	only the one decided against can appeal
+апелляцию можно подать через {} мин после решения	you can appeal {} min after the decision
+срок апелляции прошёл	the appeal deadline has passed
+нет судей для нового состава	no judges for a new panel
+новый состав: {e}	new panel: {e}
+это дело ведётся по старым правилам, без разбирательства	this case follows the old rules, without a hearing
+нет судей	no judges
+мало возможных судей: нужно хотя бы {NEED_VOTES} человека с правом голоса, не связанных с делом	too few possible judges: at least {NEED_VOTES} people with voting rights unrelated to the case are needed
+запись {}: плохие правила	record {}: bad rules
+запись {}: плохие данные	record {}: bad data
+запись {}: основатель не зарегистрирован	record {}: founder not registered
+запись {} нарушает правила: {x}	record {} breaks the rules: {x}
+маячок недоступен — по хешу дела {}	beacon unavailable — by case hash {}
+маячок, раунд {round}: {rnd}	beacon, round {round}: {rnd}
+слишком большой ответ узла	the node's reply is too large
+узел {} подписал две разные записи под №{}: доказательство отправлено ({})	node {} signed two different records under No. {}: proof sent ({})
+запись {} — а у меня следующая {applied}	record {} — but my next one is {applied}
+хеш записи не сходится	record hash does not match
+запись не продолжает мою цепочку	the record does not continue my chain
+запись {}: старый вид подписей (большинство) после перехода на 2/3 не принимается	record {}: the old signature kind (majority) is not accepted after the switch to 2/3
+запись {}: нет подписей {} узлов	record {}: no signatures of {} nodes
+большинства	majority
+ТРЕВОГА: сеть узлов раскололась — под №{} у меня запись {:.12}, а у других узлов {:.12} (подписали {} узлов). Сообщите держателям узлов.	ALARM: the node network split — under No. {} I have record {:.12}, and other nodes have {:.12} (signed by {} nodes). Tell the node operators.
+номер уже занят	the number is already taken
+подпись предложения не сходится	the proposal signature does not match
+предлагать записи может только узел сети	only a network node can propose records
+я не узел сети	I am not a network node
+номер сменился	the number changed
+уже обещал больший раунд	already promised a higher round
+в предложении обещания {} узлов из нужных {}	the proposal has promises from {} nodes of the needed {}
+хеш	hash
+такой запрос не записывается	such a request is not recorded
+не та цепочка	wrong chain
+время записи не подходит (раньше прошлой записи или из будущего)	the record time does not fit (earlier than the previous record or from the future)
+ведущий предлагает не ту запись, которую уже подтвердили 2/3 узлов	the leader proposes a different record than the one 2/3 of nodes already confirmed
+плохой маячок	bad beacon
+у маячка другое число	the beacon has a different number
+не могу проверить маячок: {e}	cannot check the beacon: {e}
+в этом раунде я уже принял другую запись	in this round I already accepted another record
+нет подтверждения 2/3 узлов	no confirmation from 2/3 of nodes
+по указанному адресу отвечает другой узел	another node answers at the given address
+указанный адрес узла не отвечает	the given node address does not answer
+нет 2/3 узлов сети на связи: запись не принята. Попробуйте позже.	2/3 of network nodes are not online: the record was not accepted. Try later.
+узел ещё не в сети	the node is not in the network yet
+этот узел ещё не принят в сеть	this node is not accepted into the network yet
+на связи {alive} узлов сети из {} — меньше 2/3: запись не принята. Попробуйте позже.	{alive} of {} network nodes online — less than 2/3: the record was not accepted. Try later.
+№{seq}: нет обещаний 2/3 узлов ({} из {need})	No. {seq}: no promises from 2/3 of nodes ({} of {need})
+№{seq}: нет самой записи из подтверждения	No. {seq}: the record itself is missing from the confirmation
+№{seq}: нет подтверждения 2/3 узлов	No. {seq}: no confirmation from 2/3 of nodes
+№{seq}: нет подписей 2/3 узлов	No. {seq}: no signatures from 2/3 of nodes
+№{seq}: номер уже занят	No. {seq}: the number is already taken
+№{seq}: {key:.8} отказал: {why}	No. {seq}: {key:.8} refused: {why}
+№{seq}: {} подписей из нужных {need} ({path})	No. {seq}: {} signatures of the needed {need} ({path})
+не удалось догнать по снимку от {}: {e}	could not catch up from a snapshot from {}: {e}
+запись от {}: {e}	record from {}: {e}
+не указан адрес узла сети	no network node address given
+Совет: укажите через запятую 2–3 адреса узлов, которых вы знаете сами (--join a,b,c) — тогда состояние сети сверится с несколькими узлами, а не с одним.	Tip: give 2–3 comma-separated addresses of nodes you know yourself (--join a,b,c) — then the network state is checked against several nodes, not one.
+состояние от {url} не подтвердили узлы ({agree} из {})	the state from {url} was not confirmed by nodes ({agree} of {})
+не удалось начать сеть: {e}	could not start the network: {e}
+Запрос на вход в сеть узлов: {m}	Request to join the node network: {m}
+старый способ предложения записи не принимается: обновите узел до 2.8	the old way of proposing records is not accepted: update the node to 2.8
+тело запроса — не текст	the request body is not text
+маячка нет	no beacon
+маячок ответил не тем раундом	the beacon answered with the wrong round
+ни один узел не ответил	no node answered
+узел {u}: другая история записей (№{})	node {u}: different record history (No. {})
+узлы показывают разное состояние на записи №{}	nodes show different states at record No. {}
+узлы дают разные ключи для {nick}: {}	nodes give different keys for {nick}: {}
+узлы показывают разный рейтинг {nick}: {}	nodes show different ratings for {nick}: {}
+{} (сколько)	{} (how many)
+вся история	the whole history
+за последние 30 дней	the last 30 days
+только то, чем поделятся сами авторы	only what the authors share themselves
+ничего — только новые сообщения	nothing — only new messages
+пакет больше {} МБ	the package is larger than {} MB
+это не пакет мини-приложения: {e}	this is not a mini-app package: {e}
+неизвестная версия формата: {}	unknown format version: {}
+нужно название (до 60 знаков)	a name is needed (up to 60 characters)
+нужна версия	a version is needed
+нет открытой лицензии (указано «{}»). Подходят: {}	no open license (given “{}”). Suitable: {}
+нет главной страницы {}	no main page {}
+недопустимое имя файла «{path}»	invalid file name “{path}”
+{path}: картинка должна быть data:image/…;base64,…	{path}: a picture must be data:image/…;base64,…
+{path}: такие файлы нельзя — только исходный код (HTML, JS, CSS, JSON, SVG) и картинки	{path}: such files are not allowed — only source code (HTML, JS, CSS, JSON, SVG) and pictures
+{path}: код должен быть текстом, а не закодированным	{path}: code must be text, not encoded
+{path}: запрещено «{f}» — мини-приложения работают без сети и не запускают чужой код	{path}: “{f}” is forbidden — mini-apps work without network and don't run foreign code
+{path}: есть внешние адреса — они не откроются (сеть закрыта)	{path}: has external addresses — they won't open (network is closed)
+{path}, строка {}: длиннее {MAX_LINE} знаков — похоже на сжатый код. Нужен читаемый исходник.	{path}, line {}: longer than {MAX_LINE} characters — looks like minified code. Readable source is needed.
+пустой ответ	empty reply
+слишком много данных (больше {} КБ)	too much data (more than {} KB)
+в папке нет app.json с названием, версией и лицензией	the folder has no app.json with a name, version and license
+{rel}: не текст	{rel}: not text
+испорчен ключ	damaged key
+плохая подпись	bad signature
+подпись не сходится	the signature does not match
+плохой JSON: {e}	bad JSON: {e}
+строка	line
+текст	text
+выбор из списка	choice from a list
+да / нет	yes / no
+дата	date
+фото или файл	photo or file
+повторяющийся блок	repeating block
+новое	new
+в работе	in progress
+готово	done
+переделать	redo
+«{label}»: не больше {} повторов	“{label}”: at most {} repeats
+«{label}»: добавьте хотя бы один	“{label}”: add at least one
+заполните «{label}»	fill in “{label}”
+«{label}»: нужно число	“{label}”: a number is needed
+«{label}»: выберите из списка	“{label}”: choose from the list
+«{label}»: да или нет	“{label}”: yes or no
+Сообщение	Message
+Задача	Task
+Файл	File
+Правка	Edit
+Удаление	Deletion
+Реакция	Reaction
+Форма	Form
+Задание	Assignment
+Ответ приложения	App reply
+История группы	Group history
+Зашифровано	Encrypted
+идентификатор не совпал	identifier does not match
+чужой отзыв	someone else's withdrawal
+приглашать людей на сервер	invite people to the server
+создавать группы	create groups
+удалять любые группы	delete any groups
+хранить личные переписки на сервере	store private conversations on the server
+ник: от 1 до 32 знаков, без пробелов по краям и без / \\ # @ ~ : |	nick: 1 to 32 characters, no spaces at the edges and without / \\ # @ ~ : |
+слишком большой запрос	the request is too large
+плохой запрос	bad request
+чужой сервер	someone else's server
+запрос устарел — проверьте часы компьютера	the request is outdated — check the computer's clock
+повтор запроса	repeated request
+подпись	signature
+чужой ответ	someone else's reply
+сервер сейчас не в сети (его компьютер выключен или нет интернета)	the server is offline right now (its computer is off or has no internet)
+сервер сейчас перегружен — попробуйте чуть позже	the server is overloaded right now — try a bit later
+сервер не ответил вовремя	the server did not answer in time
+шифрование	encryption
+не зашифровано	not encrypted
+зашифровано не для вас	encrypted not for you
+плохой nonce	bad nonce
+ключ не подошёл	the key did not fit
+плохие данные	bad data
+ключ истории не подошёл	the history key did not fit
+недопустимое содержимое	invalid contents
+данные повреждены	data is damaged
+вложенное шифрование	nested encryption
+шифрование файла	file encryption
+файл не расшифровался	the file did not decrypt
+время вышло	time is up
+код длиннее {} КБ	code longer than {} KB
+ошибка в коде: {e}	error in the code: {e}
+не уложился в лимит: больше {TOTAL_OPS} операций на весь поиск	did not fit the limit: more than {TOTAL_OPS} operations for the whole search
+не уложился в лимит времени ({TOTAL_MS} мс на весь поиск)	did not fit the time limit ({TOTAL_MS} ms for the whole search)
+не уложился в лимит: больше {OPS_PER_POST} операций на одну публикацию	did not fit the limit: more than {OPS_PER_POST} operations per post
+ошибка при оценке «{}»: {s}	error scoring “{}”: {s}
+оценка должна быть числом	the score must be a number
+название: от 1 до 40 знаков, без «/»	name: 1 to 40 characters, without “/”
+# Набор серверов «Сеть без ИИ».\n# Откройте этот файл в приложении: при входе («Открыть набор серверов») или в «Настройках сети».\n	# “No-AI Network” server set.\n# Open this file in the app: at sign-in (“Open server set”) or in “Network settings”.\n
+ОШИБКА: не могу занять {addr}: {e}	ERROR: cannot take {addr}: {e}
+Скорее всего, этот порт уже занят: запущен старый сервер (закройте его или запустите stop.bat),	Most likely this port is already taken: an old server is running (close it or run stop.bat),
+или Windows закрыла этот порт для программ. Окно закроется через минуту.	or Windows closed this port for programs. The window will close in a minute.
+старая запись другой сети	an old record of another network
+ВНИМАНИЕ: ключ {nick} сменился. Это может быть подмена (кто-то выдаёт себя за {nick}) или {nick} переустановил программу. Сообщения {nick} не отправляются, пока вы не сверите код безопасности при встрече или по телефону и не примете новый ключ.	WARNING: {nick}'s key changed. This may be an impostor (someone pretending to be {nick}) or {nick} reinstalled the app. Messages to {nick} are not sent until you compare the safety code in person or by phone and accept the new key.
+справочник координационного сервера	coordination server directory
+ключ сменился — сверьте код безопасности	the key changed — compare the safety code
+ключ проверен лично	key verified in person
+ключ получен от самого человека	key received from the person themselves
+ключ подтверждён группой	key confirmed by the group
+ключ не проверен	key not verified
+проверка ключей выключена	key checking is off
+Ключ {nick} запомнен — получен от самого человека.	{nick}'s key remembered — received from the person themselves.
+Ключ {nick} совпал с тем, что уже известен. Отмечен как полученный от самого человека.	{nick}'s key matches the one already known. Marked as received from the person themselves.
+ссылка-ключ	key link
+ВНИМАНИЕ: ключ в ссылке не совпадает с ключом {nick}, который вы проверили лично. Сверьте код безопасности.	WARNING: the key in the link does not match {nick}'s key that you verified in person. Compare the safety code.
+ВНИМАНИЕ: справочник давал для {nick} другой ключ, чем сам человек. Запомнен ключ из ссылки; отправка {nick} остановлена, пока вы не сверите код безопасности.	WARNING: the directory gave a different key for {nick} than the person did. The key from the link is remembered; sending to {nick} is stopped until you compare the safety code.
+нет источника случайности	no source of randomness
+{d} дн	{d} d
+{h} ч	{h} h
+{m} мин	{m} min
+{s} с	{s} s
+узел-связка показывает {} записей, а раньше было {}: часть журнала удалена	the network node shows {} records, but earlier there were {}: part of the log was deleted
+узел-связка переписал журнал: запись #{i} теперь другая	the network node rewrote the log: record #{i} is different now
+Журнал узла изменился с прошлого раза: запись #{} не та, что это устройство видело раньше.	The node log changed since last time: record #{} is not the one this device saw before.
+Этот узел показывает другой журнал, чем узел, который это устройство видело раньше (другая сеть или узел отстал). Слежу за новым журналом.	This node shows a different log than the node this device saw before (another network or the node is behind). Watching the new log.
+{who}: подпись отметки не сходится — отметка не учтена.	{who}: the mark's signature does not match — mark not counted.
+{who}: ключ свидетеля сменился — отметка не учтена.	{who}: the witness key changed — mark not counted.
+{who} бьёт тревогу: {}.{}	{who} raises an alarm: {}.{}
+ Доказательство проверено: две разные записи с одним номером, обе подписаны узлом.	 Proof verified: two different records with one number, both signed by the node.
+{who} подтвердил записи #0–#{} ({ago} назад){}	{who} confirmed records #0–#{} ({ago} ago){}
+; новее отметки: {fresh}	; newer marks: {fresh}
+{who} следит за другим узлом, и его запись #{} другая — сверьте узлы («Серверы» → «Узлы сети»).	{who} watches another node, and its record #{} is different — compare the nodes (“Servers” → “Network nodes”).
+{who} видел другую запись #{} — узел показывает разным людям разный журнал!	{who} saw a different record #{} — the node shows different people different logs!
+{who} видел журнал длиннее ({} записей), чем пришёл сюда — обновите.	{who} saw a longer log ({} records) than came here — refresh.
+Свидетелей пока нет: записи журнала никто, кроме узла, не подтвердил.	No witnesses yet: nobody but the node has confirmed the log records.
+ · копии согласны: 	 · copies agree: 
+ · ждут ключа: 	 · waiting for key: 
+Код	Code
+Ключ 	Key of 
+ сменился. Это может быть подмена (кто-то выдаёт себя за 	 changed. This may be an impostor (someone pretending to be 
+) или 	) or 
+ переустановил программу. Пока вы не решите, сообщения не отправляются. Встретьтесь или позвоните и сравните код безопасности.	 reinstalled the app. Until you decide, messages are not sent. Meet or call and compare the safety code.
+Другой ключ показал(а): 	The other key was shown by: 
+ не проверен. Переписка зашифрована, но убедиться, что между вами никого нет, можно только сверив код безопасности — при встрече или по телефону. Или попросите у 	 is not verified. The conversation is encrypted, but you can make sure nobody is between you only by comparing the safety code — in person or by phone. Or ask 
+ ссылку-ключ.	 for a key link.
+Через неделю	In a week
+ пока неизвестен.	 is unknown so far.
+Источники показывают разные ключи. Совпасть может только один код.\n\n1) запомненный ключ:\n	Sources show different keys. Only one code can match.\n\n1) remembered key:\n
+\n\n2) другой ключ:\n	\n\n2) another key:\n
+\n\nПопросите 	\n\nAsk 
+ открыть «Код безопасности» с вами и прочитать цифры вслух — при встрече или по телефону. Цифры должны совпасть полностью. Тогда между вами никто не подменил ключи.	 to open “Safety code” with you and read the digits aloud — in person or by phone. The digits must match completely. Then nobody has substituted the keys between you.
+\n\nЕсли цифры НЕ совпали — не принимайте ключ и ничего не отправляйте.	\n\nIf the digits did NOT match — do not accept the key and send nothing.
+Код безопасности: вы и 	Safety code: you and 
+Совпал 1-й	The 1st matched
+Совпали — принять ключ	Matched — accept the key
+Совпали — проверен лично	Matched — verified in person
+ отмечен как проверенный лично.	 is marked as verified in person.
+Совпал 2-й	The 2nd matched
+Справочник ключей ведёт координационный сервер. Чтобы ему не нужно было доверять, обменяйтесь ссылками-ключами напрямую — через другой мессенджер, почту или на бумаге.	The key directory is kept by the coordination server. So that you don't have to trust it, exchange key links directly — via another messenger, email or on paper.
+Поделиться	Share
+Отправить ссылку-ключ	Send key link
+Вставить ссылку-ключ человека (noai-key:…)	Paste a person's key link (noai-key:…)
+Чат (	Chat (
+Показывать уведомления о новых сообщениях в шторке телефона? Передумать можно в любой момент: вкладка «Серверы» → «Уведомления».	Show notifications about new messages in the phone's notification shade? You can change your mind at any time: “Servers” tab → “Notifications”.
+ (группа)	 (group)
+Переслать…	Forward…
+Ответ на 	Reply to 
+» — группа	” — group
+Переслать	Forward
+[файл: 	[file: 
+ — файлы пересылаются с компьютера]	 — files are forwarded from the computer]
+↪ Переслано от 	↪ Forwarded from 
+Новый текст	New text
+Изменить сообщение	Edit message
+Удалить сообщение у всех?	Delete the message for everyone?
+Удалить	Delete
+узел 	node 
+ не отвечает	 not answering
+приглашение на 	invitation to 
+Узлы сети: 	Network nodes: 
+ отвечают.\n	 answering.\n
+\nСервер «	\nServer “
+» — администратор 	” — admin 
+, участников 	, members 
+\nПравила: 	\nRules: 
+пока нет	none yet
+\nНе подключится: 	\nWon't connect: 
+Узел сети — для ленты, поиска людей, судов и рейтинга. Лок. сервер — для переписки с близкими (только по приглашению). Вставьте адреса и приглашения (по строке) или откройте файл «набор серверов» от друга. Можно войти и без серверов — добавите потом во вкладке «Серверы».	A network node — for the feed, finding people, courts and ratings. A local server — for conversations with people close to you (by invitation only). Paste addresses and invitations (one per line) or open a “server set” file from a friend. You can sign in without servers too — add them later in the “Servers” tab.
+адрес узла, приглашение или строка noai-set:…	node address, invitation or a noai-set:… line
+Проверяю серверы…	Checking servers…
+Серверы не подключатся	The servers won't connect
+\nВойти без серверов? Добавить их можно потом во вкладке «Серверы».	\nSign in without servers? You can add them later in the “Servers” tab.
+Войти без серверов	Sign in without servers
+Подключить при входе	Connect at sign-in
+\nНа телефоне создаётся пара ключей. Секретный ключ никуда не отправляется: ник = ваш ключ.	\nA key pair is created on the phone. The secret key is never sent anywhere: nick = your key.
+Принять правила и войти	Accept the rules and sign in
+Ник «	The nick “
+» уже занят в сети — выберите другой.	” is already taken in the network — choose another.
+Не удалось вступить ни на один сервер: 	Could not join any server: 
+Не на все серверы удалось вступить: 	Could not join all servers: 
+Не понял, что это: узел — адрес http://…, приглашение — адрес#код	Didn't understand what this is: a node is an address http://…, an invitation is address#code
+Подключено: узлов 	Connected: nodes 
+, серверов 	, servers 
+. Не вышло: 	. Failed: 
+Панель	Dashboard
+Лента	Feed
+Суды	Courts
+Фильтр	Filter
+Вы вошли без серверов. Чтобы появились лента, люди и переписка, добавьте узел сети или лок. сервер — адрес, приглашение или файл «набор серверов» от друга.	You signed in without servers. For the feed, people and conversations to appear, add a network node or a local server — an address, an invitation or a “server set” file from a friend.
+Здесь только чужие сообщения, на которые вы ещё не ответили. Ответили — сообщение уходит с панели (в чате оно остаётся).	Only other people's messages that you haven't answered yet are here. Answered — the message leaves the dashboard (it stays in the chat).
+Скрыто вашим фильтром: 	Hidden by your filter: 
+ (нажмите, чтобы показать)	 (tap to show)
+Кому: 	To: 
+Срок: 	Due: 
+Ответы (	Replies (
+Отчёт: «	Report: “
+Комментарий: 	Comment: 
+Статус: 	Status: 
+форма повреждена	the form is damaged
+сейчас: 	now: 
+− убрать	− remove
+файл не выбран	no file chosen
+Форма повреждена: 	The form is damaged: 
+Заполните «	Fill in “
+»: нужно число	”: a number is needed
+Отправляю отчёт…	Sending the report…
+Ошибка: 	Error: 
+Форма повреждена	The form is damaged
+Ответов: 	Replies: 
+ · ещё не ответили: 	 · not answered yet: 
+Таблицу для Excel можно сохранить в приложении на компьютере.	An Excel table can be saved in the computer app.
+Ответы: 	Replies: 
+Не получилось показать ответы	Could not show the replies
+отчёт отправлен	report sent
+для группы «	for group “
+для 	for 
+ (лично)	 (private)
+подпись верна · ключ 	signature valid · key 
+ · 🔒 зашифровано	 · 🔒 encrypted
+в ответ на 	in reply to 
+Вы ответили: 	You replied: 
+Ошибка показа: 	Display error: 
+Когда: 	When: 
+Где: 	Where: 
+✓ отправлено в задачи	✓ sent to tasks
+ ещё раз	 again
+\nСрок: 	\nDue: 
+\nот 	\nfrom 
+В приложение задач	To the task app
+Нет приложения задач	No task app
+Календарь телефона недоступен	The phone calendar is unavailable
+Задачи и события из чатов — после нажатия «В мои задачи» / «В календарь». Хранятся только на этом телефоне.	Tasks and events from chats — after pressing “To my tasks” / “To calendar”. Stored only on this phone.
+Мои задачи	My tasks
+Новая задача…	New task…
+Срок: дд.мм, дд.мм.гггг, «завтра» или пусто	Due: dd.mm, dd.mm.yyyy, “tomorrow” or empty
+Пока нет задач.	No tasks yet.
+ получит отметку «Выполнено»	 will get a “Done” mark
+срок 	due 
+от 	from 
+Календарь	Calendar
+Пока нет событий.	No events yet.
+без даты	no date
+В телефон	To the phone
+Что сделать	What to do
+Название события	Event name
+Текст объявления	Announcement text
+Подробности (необязательно)	Details (optional)
+Срок: дд.мм или «завтра» (необязательно)	Due: dd.mm or “tomorrow” (optional)
+Дата: дд.мм или дд.мм.гггг	Date: dd.mm or dd.mm.yyyy
+Время, напр. 18:00	Time, e.g. 18:00
+Где (необязательно)	Where (optional)
+Получатель сможет добавить задачу в свои задачи и отметить выполненной.	The recipient can add the task to their tasks and mark it done.
+Объявление для всех в беседе.	An announcement for everyone in the conversation.
+Нужно название	A name is needed
+Срок: дд.мм, дд.мм.гггг или «завтра»	Due: dd.mm, dd.mm.yyyy or “tomorrow”
+Укажите дату: дд.мм или дд.мм.гггг	Enter a date: dd.mm or dd.mm.yyyy
+Время: чч:мм	Time: hh:mm
+Это не пакет мини-приложения	This is not a mini-app package
+Приложение не прошло проверку:\n	The app failed the check:\n
+Нельзя добавить	Cannot add
+Понятно	Got it
+» — в ваших приложениях (кнопка «+» в чате)	” — in your apps (the “+” button in chat)
+сервер 	server 
+серверы 	servers 
+Описания пока нет.	No description yet.
+Сервер: 	Server: 
+Участники (	Members (
+Описание и фото меняет администратор группы (в программе на компьютере).	The description and photo are changed by the group admin (in the computer app).
+Группа «	Group “
+^Вы: 	^You: 
+Отдельный разговор об этом сообщении. Главная переписка остаётся чистой.	A separate conversation about this message. The main chat stays clean.
+все участники моей группы	all members of my group
+ещё одна группа · общий чат	another group · group chat
+Кнопка записи	Record button
+Ничего не нашлось. Попробуйте другое слово, тип или даты.	Nothing found. Try another word, type or dates.
+Слово, имя файла или автор	Word, file name or author
+с: дд.мм или «вчера»	from: dd.mm or “yesterday”
+по: дд.мм	to: dd.mm
+Дата — как 12.12, 12.12.2026, «сегодня» или «вчера»	Date — like 12.12, 12.12.2026, “today” or “yesterday”
+🖼 Фото	🖼 Photo
+🎬 Видео	🎬 Video
+⭕ Кружочек	⭕ Circle
+🎤 Голосовое	🎤 Voice
+📋 Форма «	📋 Form “
+✅ Отчёт: 	✅ Report: 
+✅ Отчёт по форме «	✅ Report on the form “
+Пока ничего нет.	Nothing yet.
+Нажмите на строку — переписка откроется на этом сообщении.	Tap a line — the conversation opens at that message.
+Сведения о беседе	About the conversation
+пакет больше 5 МБ	the package is larger than 5 MB
+неизвестная версия формата	unknown format version
+нет открытой лицензии (указано «	no open license (given “
+нет главной страницы 	no main page 
+недопустимое имя файла «	invalid file name “
+: картинка должна быть data:image/…;base64,…	: a picture must be data:image/…;base64,…
+: такие файлы нельзя — только исходный код и картинки	: such files are not allowed — only source code and pictures
+: код должен быть текстом	: code must be text
+: запрещено «	: forbidden “
+, строка 	, line 
+: похоже на сжатый код	: looks like minified code
+это не пакет мини-приложения: 	this is not a mini-app package: 
+Приложение не прошло проверку и не будет открыто:\n	The app failed the check and will not be opened:\n
+Нельзя открыть	Cannot open
+Версия 	Version 
+ · лицензия 	 · license 
+\nАвтор: 	\nAuthor: 
+\nИсходники: 	\nSource: 
+\n\nФайлы:	\n\nFiles:
+\n\nПриложение работает без сети и не видит переписку. Ответ в чат уходит только после вашего подтверждения. Хеш: 	\n\nThe app works without network and does not see the conversation. A reply goes to the chat only after your confirmation. Hash: 
+Открыть «	Open “
+Отправить в чат?	Send to chat?
+» хочет отправить от вашего имени:\n\n	” wants to send on your behalf:\n\n
+Отправлено	Sent
+Приложение прислало непонятный ответ	The app sent an unclear reply
+Не получилось открыть: 	Could not open: 
+Общий чат	Group chat
+в сети	online
+💬 Контекст · 	💬 Thread · 
+изменено · 	edited · 
+Не нашлось приложения камеры: 	No camera app found: 
+Отправляю кружочек…	Sending the circle…
+Отправляю фото…	Sending the photo…
+камера ничего не вернула	the camera returned nothing
+Кружочек отправлен	Circle sent
+Фото отправлено	Photo sent
+Микрофон недоступен: 	Microphone unavailable: 
+Слишком короткая запись	The recording is too short
+Голосовое отправлено	Voice message sent
+● Запись %d:%02d — нажмите ➤, чтобы отправить	● Recording %d:%02d — tap ➤ to send
+Без доступа к микрофону голосовое не записать	A voice message can't be recorded without microphone access
+ Б	 B
+ КБ	 KB
+%.1f МБ	%.1f MB
+Ошибка загрузки: 	Download error: 
+⛔ Файл закрыт решением суда (	⛔ The file is closed by a court decision (
+стёрт	erased
+идёт дело	case ongoing
+). Он не показывается и не скачивается.	). It is not shown and cannot be downloaded.
+ — суд признал файл заражённым (дело 	 — the court found the file infected (case 
+Всё равно сохранить (на свой риск)	Save anyway (at your own risk)
+Скачивание запрещено. Разрешить можно во вкладке «Фильтр».	Downloading is forbidden. It can be allowed in the “Filter” tab.
+⚠ По этому файлу идёт суд: возможно, вирус. Не открывайте его.	⚠ A court case is going on about this file: possibly a virus. Do not open it.
+🧩 Мини-приложение: 	🧩 Mini-app: 
+Проверить и открыть…	Check and open…
+В мои приложения	To my apps
+Открытый код, без сети. Каждый ответ в чат — только после вашего подтверждения.	Open code, no network. Each reply to the chat — only after your confirmation.
+загрузка… 	loading… 
+ — нажмите «Сохранить»	 — tap “Save”
+▶ Слушать	▶ Listen
+▶ Смотреть кружочек	▶ Watch the circle
+▶ Смотреть видео	▶ Watch the video
+Видео: 	Video: 
+Вид	View
+Программа: 	Program: 
+Скачать…	Download…
+» — это программа или скрипт (	” is a program or script (
+).\n\nСеть без ИИ её не запускает и не откроет. Запускать или нет — решаете только вы. Лучше сначала проверить антивирусом.	).\n\nNo-AI Network does not run or open it. Whether to run it is only your decision. Better check it with an antivirus first.
+Скачать	Download
+Файл: 	File: 
+Плохое вложение: 	Bad attachment: 
+не картинка: 	not a picture: 
+Файл сверен по хешу. Выберите, куда сохранить. Приложение файлы не запускает.	The file was checked by hash. Choose where to save it. The app does not run files.
+■ Стоп	■ Stop
+Не могу проиграть: 	Cannot play: 
+Не могу показать видео: 	Cannot show the video: 
+Код: 	Code: 
+Только просмотр: скрипты, сеть и переходы отключены	View only: scripts, network and navigation are off
+Не открылся файл: 	The file did not open: 
+Отправляю 	Sending 
+Отправлено: 	Sent: 
+Сохранено. Файл не запускается автоматически.	Saved. The file is not run automatically.
+Не удалось сохранить: 	Could not save: 
+Загружаю аватар…	Uploading the avatar…
+Аватар загружен. Нажмите «Сохранить профиль».	Avatar uploaded. Tap “Save profile”.
+Нет связи: 	No connection: 
+Нет связи с группой «	No connection to group “
+Нет связи	No connection
+(нажмите, чтобы убрать все)	(tap to remove all)
+Порядок — по совпадению с запросом или по выбранному алгоритму. Деньги, просмотры и лайки не учитываются.	Order — by match with the query or by the chosen algorithm. Money, views and likes are not counted.
+Название публикации	Post title
+Текст	Text
+Подтверждаю: это сделал(а) я сам(а), без ИИ, ботов и чужого труда	I confirm: I made this myself, without AI, bots or someone else's work
+Прикрепить фото, видео или файл…	Attach a photo, video or file…
+Нужны название и подтверждение	A title and confirmation are needed
+Публикую…	Publishing…
+Опубликовано	Published
+Координационный сервер недоступен. Лента — с сервера пабликов; подписи авторов проверены на телефоне.	The coordination server is unavailable. The feed is from a public server; authors' signatures were checked on the phone.
+Узел-связка не показывает публикаций: 	The network node does not show posts: 
+Их копии с подписью автора есть на вашем лок. сервере. Автор их не отзывал, а удалить чужую публикацию не может никто, даже владелец узла. Они показаны ниже из копии; их можно вернуть на узел.	Their copies with the author's signature are on your local server. The author has not withdrawn them, and nobody can delete someone else's post, not even the node owner. They are shown below from the copy; they can be returned to the node.
+Алгоритм: 	Algorithm: 
+обычный	standard
+Как искать	How to search
+Код открыт: 	Open code: 
+Свой…	Own…
+Формула-оценка одной публикации на языке Rhai. Узел выполняет её в песочнице с лимитом времени. Код публикуется открыто.	A formula scoring one post in the Rhai language. The node runs it in a sandbox with a time limit. The code is published openly.
+Проверяю…	Checking…
+Алгоритм опубликован	Algorithm published
+⛔ Публикация закрыта: суд о сексуальном насилии над детьми. Содержимое не показывается.	⛔ The post is closed: a child sexual abuse case. The contents are not shown.
+Суд признал: 	The court decided: 
+ (автор 	 (author 
+, дело 	, case 
+✓ без ИИ	✓ no AI
+подпись автора проверена на этом телефоне	the author's signature was checked on this phone
+жалоб на ИИ: 	AI reports: 
+Отозвать свою публикацию? Вернуть будет нельзя. В журнале останется подписанная вами запись об этом.	Withdraw your post? It cannot be undone. The log will keep a record of this signed by you.
+Публикация отозвана.	The post was withdrawn.
+Жалоба: ИИ	Report: AI
+Пожаловаться, что эта публикация сделана ИИ? Жалоба попадёт в общий журнал.	Report that this post was made with AI? The report goes to the shared log.
+Пожаловаться	Report
+Нарушение…	Violation…
+Комментариев пока нет.	No comments yet.
+Комментарий удалён.	Comment deleted.
+Комментарии: 	Comments: 
+Комментарий добавлен.	Comment added.
+Что не так с публикацией «	What is wrong with the post “
+Какой файл:	Which file:
+Опишите, что не так (без самих материалов)	Describe what is wrong (without the materials themselves)
+файл 	file 
+Если вина подтвердится: 	If guilt is confirmed: 
+ Судьи материал не видят. Не прикладывайте и не пересылайте его никому.	 The judges do not see the material. Do not attach or forward it to anyone.
+Открыть суд о нарушении	Open a violation case
+Для этой категории нужен файл, а в публикации файлов нет.	This category needs a file, but the post has no files.
+Суд открыт. Он во вкладке «Суды».	The case is open. It is in the “Courts” tab.
+Каждая запись хранит хеш предыдущей. Если запись тайком изменить или удалить, проверка это покажет. Текст переписки в журнал не попадает.	Each record stores the hash of the previous one. If a record is secretly changed or deleted, the check will show it. Message text never goes into the log.
+ — цепочка цела, записей: 	 — the chain is intact, records: 
+ — ОШИБКА: 	 — ERROR: 
+Свидетели журнала: подтвердили 	Log witnesses: confirmed 
+Свидетели — лок. серверы. Каждый сам скачивает журнал узла, проверяет, что старые записи не менялись, и подписывает отметку. Если узел перепишет историю, это будет видно.	Witnesses are local servers. Each one downloads the node log, checks that old records have not changed, and signs a mark. If the node rewrites history, it will be visible.
+← Назад	← Back
+право голоса от 	voting right from 
+новичок, поручились: 	newcomer, vouched by: 
+Рейтинг 	Rating 
+Почему вы считаете, что здесь ИИ	Why do you think this is AI
+Обвинение: 	Accusation: 
+  идёт суд	  court case ongoing
+Своё оформление: 	Own design: 
+Профиль 	Profile 
+профиль 	profile 
+Отпечаток ключа: 	Key fingerprint: 
+Фото или картинка…	Photo or picture…
+Можно не показывать лицо — подойдёт любая картинка.	You don't have to show your face — any picture will do.
+▸ Своё оформление на HTML и CSS (по желанию)	▸ Own design in HTML and CSS (optional)
+ Своё оформление на HTML и CSS (по желанию)	 Own design in HTML and CSS (optional)
+Другие увидят его по кнопке «Вид» — в окне без скриптов и без сети, и смогут скопировать код по кнопке «Код». HTML можно сделать в любом своём редакторе или инструменте и загрузить файлом.	Others will see it with the “View” button — in a window with no scripts and no network, and can copy the code with the “Code” button. You can make the HTML in any editor or tool and upload it as a file.
+Загрузить HTML из файла…	Load HTML from a file…
+Предпросмотр	Preview
+Предпросмотр профиля	Profile preview
+Профиль сохранён и подписан вашим ключом	The profile is saved and signed with your key
+Выйти и удалить ключ с телефона	Sign out and delete the key from the phone
+Ключ будет удалён с телефона. Без него войти под этим ником нельзя. Продолжить?	The key will be deleted from the phone. Without it you cannot sign in with this nick. Continue?
+Адрес узла сети, приглашение на лок. сервер или набор серверов (файл или строка noai-set:…, которую прислал друг). Можно сразу несколько — по строке.	A network node address, an invitation to a local server or a server set (a file or a noai-set:… line a friend sent you). You can add several at once — one per line.
+адрес узла, приглашение или строка набора	node address, invitation or set line
+Открыть набор…	Open set…
+Узел сети: 	Network node: 
+ (и ещё 	 (and 
+ — на случай, если этот не отвечает)	 more — in case this one does not answer)
+На сервер попадают только по приглашению. Участники сервера видят друг друга и все его группы и свободно в них вступают. Личные переписки на сервере зашифрованы — их читают только двое собеседников. Права, приглашения, резервная копия и удаление сервера — в программе на компьютере.	You get onto a server only by invitation. Server members see each other and all its groups and join them freely. Private conversations on the server are encrypted — only the two people in them can read them. Permissions, invitations, backup and server deletion — in the computer app.
+Уведомления о новых сообщениях в шторке	Notifications about new messages in the shade
+Сервер 	Server 
+ — загрузка…	 — loading…
+вы здесь только в группе, но не на самом сервере (так было до 2.3) — попросите приглашение на сервер	you are only in a group here, not on the server itself (as before 2.3) — ask for an invitation to the server
+нет связи: 	no connection: 
+Приглашение (вставьте целиком)	Invitation (paste it whole)
+Приглашение выглядит так: адрес#код	An invitation looks like this: address#code
+Сервер «	Server “
+Администратор: 	Admin: 
+ · участников: 	 · members: 
+\n\nПравила:\n	\n\nRules:\n
+Вы на сервере «	You are on server “
+». Его группы — в списке.	”. Its groups are in the list.
+администратор: 	admin: 
+ · доступен из интернета	 · reachable from the internet
+Администратор давно не появлялся — участники могут выбрать нового (на компьютере, вкладка «Серверы»).	The admin hasn't appeared for a long time — members can elect a new one (on the computer, “Servers” tab).
+Правила: 	Rules: 
+Участники: 	Members: 
+Группы:	Groups:
+ (общая)	 (common)
+Вы вышли из группы «	You left group “
+Вы вступили в группу «	You joined group “
+». Её чат — во вкладке «Чат».	”. Its chat is in the “Chat” tab.
+Пригласить человека (одно приглашение)	Invite a person (one invitation)
+Приглашение скопировано	Invitation copied
+\n\nОтправьте его тому, кого зовёте. Подходит для одного человека.	\n\nSend it to the person you're inviting. It works for one person.
+Хорошо	OK
+Журнал действий (видят все):\n	Action log (visible to all):\n
+Цензуры в сети нет: никто не может убрать чужое сообщение у всех. Но вы сами решаете, что не хотите видеть. Фильтр работает только у вас, на этом телефоне, и никуда не отправляется — другие не узнают, кого и что вы скрыли.	There is no censorship in the network: nobody can remove someone's message for everyone. But you decide yourself what you don't want to see. The filter works only for you, on this phone, and is sent nowhere — others won't know whom or what you hid.
+1. Добавьте слово или человека ниже.\n2. Сообщения в чате и на панели, а также публикации в ленте, где есть это слово (большие и маленькие буквы не важны, часть слова тоже считается) или которые написал этот человек, у вас перестают показываться.\n3. Вместо них появляется строка «Скрыто вашим фильтром: N» — нажмите её, чтобы посмотреть скрытое.	1. Add a word or a person below.\n2. Messages in the chat and on the dashboard, and posts in the feed, that contain this word (case doesn't matter, part of a word counts too) or were written by this person stop being shown to you.\n3. Instead, a line “Hidden by your filter: N” appears — tap it to see what is hidden.
+Пример: слово «реклама» спрячет и «Рекламу», и «рекламный».	Example: the word “ad” hides both “Ads” and “advert”.
+убрать	remove
+Все сообщения и публикации этого человека спрячутся у вас. Он об этом не узнает.	All messages and posts of this person will be hidden for you. They won't know.
+Выбрать человека…	Choose a person…
+Кого скрыть	Whom to hide
+Разрешить сохранять файлы, которые суд признал заражёнными (на свой риск)	Allow saving files the court found infected (at your own risk)
+Загружаю рейтинги…	Loading ratings…
+Сейчас скрываются: 	Hidden now: 
+[зашифровано: 	[encrypted: 
+у себя на устройствах	on your devices
+на своём сервере «	on your server “
+🗄 вы храните 	🗄 you store 
+На моём сервере «	On my server “
+» (домашний)	” (home)
+Вы решаете только за себя, 	You decide only for yourself, 
+ — за себя. 	 — for themselves. 
+ ещё не писал(а).	 hasn't written yet.
+ хранит: 	 stores: 
+. Если вы не храните, а 	. If you don't store it, but 
+ хранит на своём сервере, переписка будет приходить с его сервера. Если не хранит никто — сообщение стирается сразу после получения.	 stores it on their server, the conversation will come from their server. If nobody stores it, a message is erased right after it is received.
+\nВладелец вашего сервера не разрешает убирать переписку с него.	\nThe owner of your server does not allow removing conversations from it.
+Где вы храните переписку с 	Where you store the conversation with 
+Готово	Done
+Переписку с 	The conversation with 
+ вы храните 	 you store 
+Решение: 	Decision: 
+ виновен(а) в использовании ИИ.	 is guilty of using AI.
+Решение: вина 	Decision: the guilt of 
+ не доказана — обвинения сняты.	 is not proven — charges dropped.
+ виновен(а). Файл и публикация стёрты со всех серверов и больше не принимаются.	 is guilty. The file and the post are erased from all servers and no longer accepted.
+ виновен(а). Файл помечен как заражённый.	 is guilty. The file is marked as infected.
+ виновен(а): 	 is guilty: 
+. Публикация помечена.	. The post is marked.
+ · дело 	 · case 
+Ваша роль в деле: 	Your role in the case: 
+ до 	 until 
+Идёт разбирательство: стороны выступают и представляют доказательства, свидетели дают показания, судьи задают вопросы. Обвиняемый может закончить раньше последним словом.	The hearing is going on: the parties speak and present evidence, witnesses testify, judges ask questions. The accused may end it earlier with a last word.
+Судьи совещаются и подают голоса в запечатанном виде: до раскрытия никто, даже узел, не знает, кто как решил.	The judges deliberate and cast sealed votes: until they are revealed nobody, not even the node, knows who decided what.
+Голоса раскрываются вместе с мотивировкой. Любой может проверить, что голос не подменён.	Votes are revealed together with reasoning. Anyone can check that a vote was not substituted.
+ просит первые баллы и право голоса. Поручились: 	 asks for first points and voting rights. Vouched by: 
+ просит пересмотреть решение: «	 asks to review the decision: “
+Прежнее дело: 	Previous case: 
+ обвиняет 	 accuses 
+Судьи материал НЕ видят и не скачивают: файл закрыт на всех серверах, пока идёт дело. Решают по описанию, доводам сторон и хешу файла	The judges do NOT see or download the material: the file is closed on all servers while the case goes on. They decide by the description, the parties' arguments and the file hash
+. Если вина подтвердится, файл и публикация будут стёрты везде и больше не будут приниматься.	. If guilt is confirmed, the file and the post will be erased everywhere and no longer accepted.
+Сверка со списками известных хешей и передача сведений в органы — пока заглушка, не сделано.	Checking against lists of known hashes and reporting to the authorities — a stub for now, not done.
+ · хеш 	 · hash 
+. Если вина подтвердится, файл получит метку «заражено» и скачать его будет нельзя.	. If guilt is confirmed, the file gets an “infected” mark and cannot be downloaded.
+Проверяйте файл только антивирусом и только сохранённым — не открывая. Приложение программы не запускает.	Check the file only with an antivirus and only after saving — without opening it. The app does not run programs.
+Если вина подтвердится, публикация будет помечена решением суда и скрыта за предупреждением.	If guilt is confirmed, the post will be marked by the court decision and hidden behind a warning.
+ в использовании ИИ: «	 of using AI: “
+заявитель: 	applicant: 
+обвинитель: 	accuser: 
+новичок: 	newcomer: 
+обвиняемый: 	accused: 
+ · защитник: 	 · defender: 
+ · судьи: 	 · judges: 
+Позвать защитника…	Call a defender…
+Сменить защитника…	Change defender…
+Ник любого участника сети	The nick of any network member
+Защитник	Defender
+Судья 	Judge 
+ спрашивает вас:	 asks you:
+Ход дела (	Course of the case (
+ на слова 	 on the words of 
+Вопрос судьи 	Question from judge 
+Возражение на слова 	Objection to the words of 
+Что доказывает это доказательство	What this evidence proves
+Напишите текст	Write the text
+Выберите, на что возражаете	Choose what you object to
+Отменить решение	Overturn the decision
+Ваш голос раскрыт: 	Your vote is revealed: 
+Ваш голос запечатан	Your vote is sealed
+. Он раскроется сам вместе с мотивировкой, когда совещание закончится.	. It will be revealed by itself together with the reasoning when deliberation ends.
+Выберите решение и напишите мотивировку	Choose a decision and write the reasoning
+Голос и мотивировка запечатываются: в журнал уходит только их хеш.	The vote and reasoning are sealed: only their hash goes to the log.
+ещё не голосовал(а)	has not voted yet
+Журнал проверен на телефоне (	The log was checked on the phone (
+ записей): цепочка, подписи узла и авторов верны.	 records): the chain, node and author signatures are valid.
+ОШИБКА журнала: 	LOG ERROR: 
+Мой рейтинг: 	My rating: 
+ · право голоса: 	 · voting right: 
+Вас принял суд. Право голоса передали: 	You were admitted by the court. Voting right given by: 
+Поручители: 	Vouchers: 
+Ваш суд идёт — ждите решения судей. 	Your case is going on — wait for the judges' decision. 
+Ваша роль: 	Your role: 
+Решение не в вашу пользу: 	Decision not in your favor: 
+Вы подали апелляцию: 	You filed an appeal: 
+Апелляцию можно подать «через время»: с 	An appeal can be filed “after a while”: from 
+ (ждать ещё 	 (wait 
+). Рассмотрит другой состав судей.	). A different panel of judges will review it.
+Можно подать апелляцию до 	You can appeal until 
+ (осталось 	 (left 
+Поручиться за человека или обвинить его в ИИ можно в его профиле: найдите его поиском во вкладке «Чат».	You can vouch for a person or accuse them of AI in their profile: find them via search in the “Chat” tab.
+Сейчас идёт дел: 	Cases ongoing: 
+В архиве дел: 	Cases in the archive: 
+. Введите ник, причину или вид дела — покажем подходящие.	. Enter a nick, reason or case type — we'll show matching ones.
+Открыть дело (	Open case (
+Довод: 	Argument: 
+Срок голосования истёк 	Voting time expired 
+ — решено по поданным голосам.	 — decided by the votes cast.
+Судьи: 	Judges: 
+Выбор судей проверен на телефоне: 	Judge selection verified on the phone: 
+ (зерно — хеш записи #	 (seed — hash of record #
+, кандидаты: 	, candidates: 
+Правила прототипа: первые трое — основатели; суд даёт новичку 10 баллов; за доказанный ИИ −20, поручителям −5; судей 3 (или меньше). Порядок суда: обвинение → разбирательство 	Prototype rules: the first three are founders; the court gives a newcomer 10 points; proven AI −20, vouchers −5; 3 judges (or fewer). Court order: accusation → hearing 
+ (стороны, защитник, доказательства, возражения, показания, вопросы судей, последнее слово) → совещание 	 (parties, defender, evidence, objections, testimony, judges' questions, last word) → deliberation 
+ с тайными голосами → раскрытие голосов с мотивировкой 	 with secret votes → revealing votes with reasoning 
+. Вина не доказана (поровну или нет голосов) — обвинения сняты. Апелляция — не раньше чем через 	. Guilt not proven (a tie or no votes) — charges dropped. Appeal — no earlier than 
+ и не позже чем через 	 and no later than 
+ после решения, один раз, другим составом; её решение окончательное.	 after the decision, once, by a different panel; its decision is final.
+Приём 	Admission 
+Апелляция 	Appeal 
+ (дело 	 (case 
+Разбирательство до 	Hearing until 
+Судьи совещаются до 	The judges deliberate until 
+Раскрытие голосов до 	Revealing votes until 
+Голосование до 	Voting until 
+ дн 	 d 
+ ч 	 h 
+ мин 	 min 
+ с	 s
+у 	 
+ ещё нет ключа шифрования — формы отправляются только зашифрованными	 has no encryption key yet — forms are sent only encrypted
+ ещё нет ключа шифрования — ответы приложений отправляются только зашифрованными	 has no encryption key yet — app replies are sent only encrypted
+запись 	record 
+: нарушен порядок	: order broken
+: разорвана цепочка	: chain broken
+: данные не совпадают с хешем	: data does not match the hash
+: содержимое изменено	: contents changed
+: нет верной подписи узла	: no valid node signature
+: подпись автора не сходится	: the author's signature does not match
+адрес 	address 
+ — в интернете, а соединение не защищено (http). Нужен адрес https://	 is on the internet, and the connection is not protected (http). An https:// address is needed
+кусок 	chunk 
+ повреждён	 is damaged
+серверов пабликов нет	no public servers
+Журнал узла изменился с прошлого раза: запись #	The node log changed since last time: record #
+ не та, что телефон видел раньше.	 is not the one the phone saw before.
+У узла-связки другой ключ, чем раньше (новая сеть?). Слежу за новым журналом.	The network node has a different key than before (a new network?). Watching the new log.
+: подпись отметки не сходится — отметка не учтена.	: the mark's signature does not match — mark not counted.
+: ключ свидетеля сменился — отметка не учтена.	: the witness key changed — mark not counted.
+ бьёт тревогу: 	 raises an alarm: 
+ следит за другим узлом-связкой.	 watches another network node.
+ видел журнал длиннее (	 saw a longer log (
+ записей), чем пришёл сюда — обновите.	 records) than came here — refresh.
+ подтвердил записи #0–#	 confirmed records #0–#
+; новее отметки: 	; newer marks: 
+ видел другую запись #	 saw a different record #
+ — узел показывает разным людям разный журнал!	 — the node shows different people different logs!
+подпись копии не сходится	the copy's signature does not match
+шифрование не удалось	encryption failed
+не расшифровалось	did not decrypt
+ВНИМАНИЕ: ключ 	WARNING: the key of 
+ переустановил программу. Сообщения 	 reinstalled the app. Messages to 
+ не отправляются, пока вы не сверите код безопасности при встрече или по телефону и не примете новый ключ.	 are not sent until you compare the safety code in person or by phone and accept the new key.
+ запомнен — получен от самого человека.	 remembered — received from the person themselves.
+ совпал с тем, что уже известен. Отмечен как полученный от самого человека.	 matches the one already known. Marked as received from the person themselves.
+ВНИМАНИЕ: ключ в ссылке не совпадает с ключом 	WARNING: the key in the link does not match the key of 
+, который вы проверили лично. Сверьте код безопасности.	, which you verified in person. Compare the safety code.
+ВНИМАНИЕ: справочник давал для 	WARNING: the directory gave for 
+ другой ключ, чем сам человек. Запомнен ключ из ссылки; отправка 	 a different key than the person did. The key from the link is remembered; sending to 
+ остановлена, пока вы не сверите код безопасности.	 is stopped until you compare the safety code.
+копия координационного сервера 	coordination server copy 
+⚠ ключ сменился — сверьте код безопасности	⚠ the key changed — compare the safety code
+✔ ключ проверен лично	✔ key verified in person
+✔ ключ получен от самого человека	✔ key received from the person themselves
+• ключ подтверждён группой	• key confirmed by the group
+• ключ не проверен	• key not verified
+ждёт ключа: у 	waiting for key: 
+ ещё нет ключа шифрования. Сообщение уйдёт само (зашифрованным), когда 	 has no encryption key yet. The message will go out by itself (encrypted) when 
+ откроет программу.	 opens the app.
+не увидят (ещё нет ключа шифрования): 	won't see it (no encryption key yet): 
+не отправлено тем, у кого сменился ключ (	not sent to those whose key changed (
+) — сверьте код безопасности	) — compare the safety code
+ ещё нет ключа шифрования	 has no encryption key yet

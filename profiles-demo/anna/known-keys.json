@@ -1,0 +1,27 @@
+{
+  "pins": {
+    "boris": {
+      "key": "8ac8bbc02158ad47afab5d7fedbbe0ceeb92516714c797028776408928651bd8",
+      "since": 1797100574,
+      "via": "first"
+    },
+    "gleb": {
+      "key": "65ffb808db11d0cfe219200b9f9db02eb2613ad525f70ed0ba2d74f4b56b2f65",
+      "since": 1797100574,
+      "via": "first"
+    },
+    "vera": {
+      "key": "241443534ee513ae31ff5014e392493e20f3800f6c5d59414bcf66bac83af023",
+      "since": 1797100574,
+      "via": "first"
+    }
+  },
+  "waiting": [],
+  "remind": {},
+  "mirrors": [
+    "http://127.0.0.1:7301",
+    "http://127.0.0.1:7001",
+    "http://127.0.0.1:7003",
+    "http://127.0.0.1:7002"
+  ]
+}
